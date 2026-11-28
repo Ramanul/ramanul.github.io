@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/ploiesti/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Ploiești pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:24:04 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 13:38:40 +0000</lastBuildDate>
+    <item>
+      <title>Ministerul Sănătății majorează tarifele pentru gărzile medicale începând din ianuarie</title>
+      <link>https://izz.ro/sanatate/ministerul-sanatatii-majoreaza-tarifele-garzile-medicale-incepand-ianuarie/</link>
+      <guid>https://izz.ro/sanatate/ministerul-sanatatii-majoreaza-tarifele-garzile-medicale-incepand-ianuarie/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:25:20 +0000</pubDate>
+      <category>sanatate</category>
+      <source url="https://www.gorjeanul.ro/ultima-ora/ministrul-sanatatii-tarifele-pentru-garzile-medicilor-actualizate-la-nivelul-anului-2026-din-ianuarie/">Gorjeanul</source>
+      <description>Ministrul Sănătății, Alexandru Rogobete, a anunțat finalizarea actului normativ care actualizează tarifele pentru gărzile din spitalele publice la nivelul anului 2026, măsura urmând să se aplice și medicilor rezidenți.</description>
+    </item>
     <item>
       <title>Trupele speciale ale poliției au spart ușa unei case din Ploiești pentru a captura un tâlhar</title>
       <link>https://izz.ro/local/trupele-speciale-ale-politiei-spart-usa-case-ploiesti-pentru-captura-talhar/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.observatorulph.ro/social/2804428-transport-public-ploiesti-trasee-tce-program-si-modificari">Observatorul Prahovean</source>
       <description>Călătorii pot verifica online noile orare și modificări aduse liniilor de autobuz, tramvai și troleibuz operate de compania TCE Ploiești pentru îmbunătățirea mobilității urbane.</description>
-    </item>
-    <item>
-      <title>Ploieștenii pot monitoriza online nivelul poluării aerului din oraș</title>
-      <link>https://izz.ro/local/ploiestenii-pot-monitoriza-online-nivelul-poluarii-aerului-oras/</link>
-      <guid>https://izz.ro/local/ploiestenii-pot-monitoriza-online-nivelul-poluarii-aerului-oras/</guid>
-      <pubDate>Wed, 18 Nov 2026 12:16:13 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.observatorulph.ro/social/2804426-calitatea-aerului-in-ploiesti-date-live-si-nivelul-poluarii">Observatorul Prahovean</source>
-      <description>Locuitorii din Ploiești au la dispoziție platforma națională oficială și rețeaua municipală de microstații pentru verificarea în timp real a calității aerului respirat.</description>
     </item>
 </channel></rss>

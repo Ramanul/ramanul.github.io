@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/nato/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre NATO pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:24:04 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 13:38:40 +0000</lastBuildDate>
+    <item>
+      <title>România cere măsuri NATO împotriva amenințărilor Rusiei la Marea Neagră</title>
+      <link>https://izz.ro/politic/romania-cere-masuri-nato-amenintarilor-rusiei-marea-neagra/</link>
+      <guid>https://izz.ro/politic/romania-cere-masuri-nato-amenintarilor-rusiei-marea-neagra/</guid>
+      <pubDate>Sat, 28 Nov 2026 11:46:00 +0000</pubDate>
+      <category>politic</category>
+      <source url="https://www.antena3.ro/actualitate/incearca-rusia-sa-copieze-iranul-si-sa-transforme-marea-neagra-intr-o-noua-stramtoare-ormuz-dan-neculaescu-da-si-asta-812967.html">Antena 3 CNN</source>
+      <description>Ministrul de externe Dan Neculăescu a declarat în presa germană că Bucureștiul solicită acțiuni comune din partea Alianței Nord-Atlantice pentru a contracara riscurile hibride generate de Moscova.</description>
+    </item>
+    <item>
+      <title>SUA amână până în 2027 decizia privind restructurarea trupelor din Europa</title>
+      <link>https://izz.ro/extern/sua-amana-pana-2027-decizia-privind-restructurarea-trupelor-europa/</link>
+      <guid>https://izz.ro/extern/sua-amana-pana-2027-decizia-privind-restructurarea-trupelor-europa/</guid>
+      <pubDate>Sat, 28 Nov 2026 07:57:56 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://cursdeguvernare.ro/sua-amana-decizia-privind-trupele-americane-din-europa-pentru-2027-pentagonul-inca-lucreaza-la-cinci-optiuni-pentru-trump-si-analizeaza-ofertele-aliatilor.html">Curs de Guvernare</source>
+      <description>Pentagonul a amânat termenul limită din decembrie pentru reorganizarea forțelor militare americane în Europa. Oficialii analizează în prezent cinci opțiuni diferite pentru administrația Trump și ofertele primite de la aliații NATO.</description>
+    </item>
     <item>
       <title>Coaliția internațională de tineret Youth Strike protestează împotriva militarizării și a politicilor NATO</title>
       <link>https://izz.ro/extern/coalitia-internationala-tineret-youth-strike-protesteaza-militarizarii/</link>
@@ -113,15 +131,6 @@
       <category>extern</category>
       <source url="https://alba24.ro/seful-nato-cere-pregatirea-populatiei-civile-a-tarilor-membre-pentru-un-eventual-razboi-cu-rusia-1169511.html">Alba24</source>
       <description>Mark Rutte a îndemnat țările membre NATO să informeze populația despre acțiunile necesare în cazul izbucnirii unui conflict cu Rusia. Liderul alianței a oferit exemplul statelor nordice privind pregătirea cetățenilor și sprijinirea autorităților.</description>
-    </item>
-    <item>
-      <title>NATO se pregătește pentru apărarea spațială împotriva amenințărilor Rusiei</title>
-      <link>https://izz.ro/extern/nato-pregateste-apararea-spatiala-amenintarilor-rusiei/</link>
-      <guid>https://izz.ro/extern/nato-pregateste-apararea-spatiala-amenintarilor-rusiei/</guid>
-      <pubDate>Tue, 24 Nov 2026 19:06:58 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://focuspress.ro/rusia-ameninta-occidentul-pe-mai-multe-fronturi-nato-se-pregateste-pentru-confruntari-inclusiv-in-spatiu-1217c6a90/">FocusPress</source>
-      <description>Alianța Nord-Atlantică ia măsuri de securitate în spațiu și pe fondul războiului hibrid, după ce au apărut informații că Rusia ar intenționa să lanseze un satelit înarmat nuclear.</description>
     </item>
     <item>
       <title>Aderarea Ucrainei la NATO și sprijinul militar aerian rămân subiecte controversate</title>
@@ -446,14 +455,5 @@
       <category>sanatate</category>
       <source url="https://www.digi24.ro/stiri/actualitate/sanatate/spitalele-europene-nu-sunt-suficient-de-pregatite-pentru-crize-majore-riscurile-biologice-sunt-pe-primul-loc-in-topul-gravitatii-4037417">Digi24 Extern</source>
       <description>Experții Comisiei Europene avertizează că sistemul sanitar din UE nu este suficient de pregătit pentru situații critice, cum ar fi conflictele sau atacurile biologice, fiind necesară suplimentarea rezervelor de medicamente și echipamente.</description>
-    </item>
-    <item>
-      <title>SUA ar putea retrage 5.000 de militari din Europa conform unei analize Bloomberg</title>
-      <link>https://izz.ro/extern/sua-putea-retrage-5-000-militari-europa-conform-analize-bloomberg/</link>
-      <guid>https://izz.ro/extern/sua-putea-retrage-5-000-militari-europa-conform-analize-bloomberg/</guid>
-      <pubDate>Sun, 15 Nov 2026 10:47:03 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://stirileprotv.ro/stiri/international/bloomberg-sua-ar-putea-retrage-5-000-de-militari-din-europa-tara-care-ar-suferi-cele-mai-mari-pierderi.html">Știrile ProTV</source>
-      <description>Administrația condusă de Donald Trump intenționează să reducă trupele americane staționate în Europa cu aproximativ 5.000 de militari. Această diminuare este considerată mult mai redusă decât temerile inițiale exprimate de aliații din NATO.</description>
     </item>
 </channel></rss>
