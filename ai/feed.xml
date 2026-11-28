@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 28 Nov 2026 13:39:34 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 22:12:27 +0000</lastBuildDate>
     <item>
       <title>Compania SAP intenționează să elimine 10.000 de posturi</title>
       <link>https://izz.ro/ai/compania-sap-intentioneaza-elimine-10-000-posturi/</link>
@@ -32,6 +32,15 @@
       <category>ai</category>
       <source url="https://www.profit.ro/povesti-cu-profit/it-c/openai-da-in-judecata-apple-23015925?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Compania OpenAI a intentat un proces împotriva rivalului Apple, acuzându-l oficial de practici comerciale neloiale și de sustragerea unor secrete industriale.</description>
+    </item>
+    <item>
+      <title>SpaceX a obținut aprobare pentru un milion de sateliți destinați procesării inteligenței artificiale</title>
+      <link>https://izz.ro/ai/spacex-obtinut-aprobare-milion-sateliti-destinati-procesarii-inteligentei/</link>
+      <guid>https://izz.ro/ai/spacex-obtinut-aprobare-milion-sateliti-destinati-procesarii-inteligentei/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://zonait.ro/spacex-starmind/">ZonaIT</source>
+      <description>Pentru a depăși constrângerile energetice ale centrelor de date terestre, SpaceX pregătește amplasarea pe orbită a unor sisteme de procesare cloud pentru inteligență artificială. Constelația aprobată va reuni un milion de sateliți alimentați cu energie solară.</description>
     </item>
     <item>
       <title>Dezvoltatorii folosesc software de protecție împotriva colectării datelor de către AI</title>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.contributors.ro/matrioska-care-ascunde-dragonul-robotii-rusiei-creierul-chinei-si-ai-ul-cu-doua-fete/">Contributors</source>
       <description>Dispozitivele inteligente precum boxa Alice pătrund masiv pe piețele din Asia Centrală, oferind asistență vocală în mai multe limbi locale. În spatele acestor gadgeturi rusești se află adesea tehnologie și componente furnizate de companii din China.</description>
-    </item>
-    <item>
-      <title>Acțiunile dezvoltatorului de inteligență artificială Anthropic au fost listate pe bursa NASDAQ</title>
-      <link>https://izz.ro/ai/actiunile-dezvoltatorului-inteligenta-artificiala-anthropic-listate-bursa-nasdaq/</link>
-      <guid>https://izz.ro/ai/actiunile-dezvoltatorului-inteligenta-artificiala-anthropic-listate-bursa-nasdaq/</guid>
-      <pubDate>Thu, 19 Nov 2026 22:07:00 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.zf.ro/burse-fonduri-mutuale/bursa-listarea-secolului-devenit-barometrul-boomului-evolutia-actiunilor-anthropic-dezvoltatorul-claude-intrate-joi-tranzactionare-nasdaq-arata-investitorii-vor-muta-mult-capital-spre-companiile-23285697">Ziarul Financiar</source>
-      <description>Intrarea la tranzacționare a companiei Anthropic oferă investitorilor o metodă directă de plasare a capitalului în domeniul inteligenței artificiale. Evoluția titlurilor pe bursă va influența percepția pieței înaintea viitoarei listări a OpenAI.</description>
     </item>
 </channel></rss>
