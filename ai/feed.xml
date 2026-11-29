@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 29 Nov 2026 11:30:12 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 20:30:49 +0000</lastBuildDate>
+    <item>
+      <title>Kremlinul folosește inteligența artificială pentru sesiunea anuală a lui Putin</title>
+      <link>https://izz.ro/ai/kremlinul-foloseste-inteligenta-artificiala-sesiunea-anuala-lui-putin/</link>
+      <guid>https://izz.ro/ai/kremlinul-foloseste-inteligenta-artificiala-sesiunea-anuala-lui-putin/</guid>
+      <pubDate>Sun, 29 Nov 2026 14:18:28 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://focuspress.ro/kremlinul-a-apelat-la-inteligenta-artificiala-pentru-a-l-ajuta-pe-putin-23db3a5f1/">FocusPress</source>
+      <description>Autoritățile ruse utilizează asistentul digital GigaChat pentru a tria și procesa întrebările cetățenilor adresate președintelui Vladimir Putin înaintea conferinței publice anuale.</description>
+    </item>
     <item>
       <title>China oferă stimulente financiare specialiștilor în inteligență artificială pentru a se muta în mediul rural</title>
       <link>https://izz.ro/ai/china-ofera-stimulente-financiare-specialistilor-inteligenta-artificiala/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://hotnews.ro/povestea-de-succes-a-lui-yasmin-razavi-tanara-nascuta-in-iran-care-a-pariat-pe-anthropic-inainte-sa-devina-una-dintre-cele-mai-valoroase-companii-2409465">HotNews</source>
       <description>Partenerul de la Spark Capital a devenit singurul reprezentant extern în consiliul de administrație al creatorului Claude, după ce a susținut financiar compania de inteligență artificială încă din stadiile incipiente.</description>
-    </item>
-    <item>
-      <title>Cercetătorul Levent Alpöge susține că a rezolvat ipoteza Riemann cu ajutorul AI</title>
-      <link>https://izz.ro/ai/cercetatorul-levent-alpoge-sustine-ca-rezolvat-ipoteza-riemann-ajutorul/</link>
-      <guid>https://izz.ro/ai/cercetatorul-levent-alpoge-sustine-ca-rezolvat-ipoteza-riemann-ajutorul/</guid>
-      <pubDate>Sat, 21 Nov 2026 08:46:43 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.digi24.ro/stiri/externe/mapamond/un-cercetator-afirma-ca-a-rezolvat-ipoteza-riemann-cu-ai-solutia-celei-mai-importante-probleme-de-matematica-are-250-000-de-pagini-4046953">Digi24 Extern</source>
-      <description>Matematicianul Levent Alpöge a anunțat rezolvarea celebrei ipoteze Riemann folosind inteligența artificială de la Anthropic, în timp ce un student de la Stanford a prezentat independent o altă demonstrație.</description>
     </item>
 </channel></rss>
