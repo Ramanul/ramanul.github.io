@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/general/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Național pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 28 Nov 2026 22:11:34 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 02:55:50 +0000</lastBuildDate>
+    <item>
+      <title>Uniunea Studenților din România semnalează abuzuri, burse întârziate și drepturi încălcate în universități</title>
+      <link>https://izz.ro/general/uniunea-studentilor-romania-semnaleaza-abuzuri-burse-intarziate-drepturi/</link>
+      <guid>https://izz.ro/general/uniunea-studentilor-romania-semnaleaza-abuzuri-burse-intarziate-drepturi/</guid>
+      <pubDate>Sat, 28 Nov 2026 23:34:25 +0000</pubDate>
+      <category>general</category>
+      <source url="https://adevarul.ro/stiri-interne/educatie/note-camine-si-realitati-nespuse-cum-arata-2575092.html">Adevărul</source>
+      <description>Un studiu realizat de Uniunea Studenților din România relevă disfuncționalități majore în mediul universitar autohton, printre care întârzieri la plata burselor, nerespectarea drepturilor studențești și sesizări privind diverse abuzuri care rămân nesoluționate de către instituțiile de învățământ.</description>
+    </item>
     <item>
       <title>Impactul unui meteorit de acum 214 milioane de ani a creat Ochiul Quebecului în Canada</title>
       <link>https://izz.ro/general/impactul-meteorit-acum-214-milioane-ani-creat-ochiul-quebecului-canada/</link>
@@ -32,6 +41,15 @@
       <category>general</category>
       <source url="https://observatornews.ro/eveniment/parada-de-1-decembrie-ultimele-repetitii-ce-vor-vedea-romanii-de-ziua-nationala-673816.html">Observator</source>
       <description>Militarii au efectuat repetiția generală din Capitală cu tancuri, blindate și lansatoare de rachete, pe o vreme dificilă. Folosirea unor huse de protecție pentru drapelele de luptă în timpul marșului a stârnit însă speculații în mediul online.</description>
+    </item>
+    <item>
+      <title>Trafic blocat pe Centura Capitalei în urma unui accident în lanț fără victime</title>
+      <link>https://izz.ro/general/trafic-blocat-centura-capitalei-urma-accident-lant-victime/</link>
+      <guid>https://izz.ro/general/trafic-blocat-centura-capitalei-urma-accident-lant-victime/</guid>
+      <pubDate>Sat, 28 Nov 2026 18:36:00 +0000</pubDate>
+      <category>general</category>
+      <source url="https://observatornews.ro/eveniment/trafic-blocat-dupa-un-accident-in-lant-pe-centura-capitalei-intre-doua-masini-un-tir-si-o-cisterna-cu-gpl-673814.html">Observator</source>
+      <description>Un accident în care au fost implicate două autoturisme, un TIR și o cisternă cu GPL a blocat circulația pe Centura Capitalei. Autoritățile au anunțat că nu există victime sau scurgeri periculoase de combustibil.</description>
     </item>
     <item>
       <title>Pământul a captat temporar un mic satelit natural botezat 2026 QQ8</title>
@@ -437,23 +455,5 @@
       <category>general</category>
       <source url="https://bistriteanul.ro/wonderland-unde-parcati-daca-aveti-chef-de-scandal-faceti-rost-si-de-o-bataie-daca-e/">Bistrițeanul.ro</source>
       <description>Un bărbat din zona Bulevardul Independenței revendică abuziv locuri de parcare de pe domeniul public, provocând dispute frecvente cu șoferii care parchează în acel perimetru.</description>
-    </item>
-    <item>
-      <title>Peste 600 de polițiști de frontieră mobilizați în vestul țării</title>
-      <link>https://izz.ro/general/peste-600-politisti-frontiera-mobilizati-vestul-tarii/</link>
-      <guid>https://izz.ro/general/peste-600-politisti-frontiera-mobilizati-vestul-tarii/</guid>
-      <pubDate>Fri, 27 Nov 2026 12:38:56 +0000</pubDate>
-      <category>general</category>
-      <source url="https://www.pressalert.ro/2026/11/peste-600-de-politisti-de-frontiera-mobilizati-zilnic-in-zona-de-vest-in-minivacanta-de-1-decembrie-recomandarile-itpf-timisoara/">PressAlert Timișoara</source>
-      <description>Inspectoratul Teritorial al Poliției de Frontieră Timișoara a suplimentat efectivele la granița cu Serbia pentru minivacanța de 1 Decembrie. Măsura vizează fluidizarea traficului și prevenirea timpilor mari de așteptare la trecerea frontierei.</description>
-    </item>
-    <item>
-      <title>Primăria Capitalei a început montarea stațiilor pentru autobuze electrice</title>
-      <link>https://izz.ro/general/primaria-capitalei-inceput-montarea-statiilor-autobuze-electrice/</link>
-      <guid>https://izz.ro/general/primaria-capitalei-inceput-montarea-statiilor-autobuze-electrice/</guid>
-      <pubDate>Fri, 27 Nov 2026 12:16:01 +0000</pubDate>
-      <category>general</category>
-      <source url="https://stirileprotv.ro/stiri/actualitate/pmb-a-inceput-montarea-statiilor-de-incarcare-pentru-autobuzele-electrice-proiectul-va-fi-gata-pana-la-finalul-anului.html">Știrile ProTV</source>
-      <description>Proiectul de infrastructură urbană derulat de PMB vizează instalarea echipamentelor de alimentare pentru transportul public ecologic, cu termen de finalizare la sfârșitul anului.</description>
     </item>
 </channel></rss>
