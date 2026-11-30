@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Galati — IZZ.ro</title>
+  <title>Galați — IZZ.ro</title>
   <link>https://izz.ro/subiect/galati/</link>
   <atom:link href="https://izz.ro/subiect/galati/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Galati pe IZZ.ro</description>
+  <description>Știri despre Galați pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:36:58 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 13:27:32 +0000</lastBuildDate>
+    <item>
+      <title>Procurorii din Galați au trimis în judecată aproape trei sute de persoane în octombrie 2026</title>
+      <link>https://izz.ro/local/procurorii-galati-trimis-judecata-aproape-trei-sute-persoane-octombrie-2026/</link>
+      <guid>https://izz.ro/local/procurorii-galati-trimis-judecata-aproape-trei-sute-persoane-octombrie-2026/</guid>
+      <pubDate>Mon, 30 Nov 2026 10:02:20 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.monitoruldegalati.ro/eveniment/aproape-300-de-persoane-trimise-in-judecata-de-procurorii-din-galati-in-octombrie-2026.html">Monitorul de Galați</source>
+      <description>În cursul lunii octombrie 2026, Parchetul de pe lângă Curtea de Apel Galați a soluționat 2.900 de dosare penale, trimițând în judecată 291 de inculpați. Totodată, procurorii au dispus reținerea a 51 de persoane și arestarea preventivă a altor 32.</description>
+    </item>
     <item>
       <title>Galațiul își sărbătorește ocrotitorul spiritual, Sfântul Andrei</title>
       <link>https://izz.ro/local/galatiul-isi-sarbatoreste-ocrotitorul-spiritual-sfantul-andrei/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.monitoruldevrancea.ro/2026/11/17/avocatului-poporului-vine-miercuri-in-vrancea/">Monitorul de Vrancea</source>
       <description>Biroul Teritorial Galați al instituției Avocatul Poporului organizează o sesiune de audiențe la Focșani, în sediul Prefecturii Vrancea. Oamenii sunt sfătuiți să aducă o petiție scrisă care să descrie problema semnalată.</description>
-    </item>
-    <item>
-      <title>Primarul Galațiului avertizează că suspendarea lucrărilor pe Faleza Dunării pune în pericol fonduri europene</title>
-      <link>https://izz.ro/local/primarul-galatiului-avertizeaza-suspendarea-lucrarilor-faleza-dunarii-pune/</link>
-      <guid>https://izz.ro/local/primarul-galatiului-avertizeaza-suspendarea-lucrarilor-faleza-dunarii-pune/</guid>
-      <pubDate>Mon, 16 Nov 2026 20:12:17 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.monitoruldegalati.ro/stirea-zilei/pucheanu-dupa-decizia-privind-faleza-dunarii-riscam-sa-pierdem-peste-40-de-milioane-de-euro.html">Monitorul de Galați</source>
-      <description>Edilul Ionuț Pucheanu susține că decizia instanței de a opri modernizarea Falezei Dunării poate duce la pierderea unei finanțări nerambursabile în valoare de peste 40 de milioane de euro.</description>
     </item>
 </channel></rss>

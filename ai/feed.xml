@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:37:30 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 13:28:31 +0000</lastBuildDate>
+    <item>
+      <title>Comisia Europeană este îndemnată să preia leadershipul în domeniul roboticii și inteligenței artificiale industriale</title>
+      <link>https://izz.ro/ai/comisia-europeana-indemnata-preia-leadershipul-domeniul-roboticii-inteligentei/</link>
+      <guid>https://izz.ro/ai/comisia-europeana-indemnata-preia-leadershipul-domeniul-roboticii-inteligentei/</guid>
+      <pubDate>Mon, 30 Nov 2026 11:17:15 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.politico.eu/article/eu-must-lead-on-robotics-commission-ai-envoy-says/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
+      <description>Jim Hagemann Snabe, consilier special al Comisiei Europene și președinte Siemens, susține că Europa trebuie să investească masiv în robotica industrială pentru a stimula inovația în sectorul sănătății, al transporturilor, al agriculturii și al producției avansate.</description>
+    </item>
     <item>
       <title>Polițiștii britanici folosesc inteligența artificială pentru redactarea documentelor juridice</title>
       <link>https://izz.ro/ai/politistii-britanici-folosesc-inteligenta-artificiala-redactarea-documentelor/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://economedia.ro/ai-va-elimina-unele-locuri-de-munca-din-banci-si-va-schimba-relatia-cu-clientii-ceo-ul-rbi-vor-exista-activitati-de-rutina-care-nu-vor-mai-exista.html">Economedia</source>
       <description>Michael Höllerer, directorul executiv al Raiffeisen Bank International, a declarat la Viena că procesele bancare de rutină vor fi preluat de inteligența artificială, iar utilizarea agenților automatizați de către clienți va schimba interacțiunea cu instituțiile financiare.</description>
-    </item>
-    <item>
-      <title>Cercetătorii avertizează că inteligența artificială poate analiza limbajul scris pentru a detecta depresia</title>
-      <link>https://izz.ro/ai/cercetatorii-avertizeaza-inteligenta-artificiala-poate-analiza-limbajul-scris/</link>
-      <guid>https://izz.ro/ai/cercetatorii-avertizeaza-inteligenta-artificiala-poate-analiza-limbajul-scris/</guid>
-      <pubDate>Sat, 21 Nov 2026 22:10:00 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://spotmedia.ro/stiri/opinii-si-analize/ce-poate-afla-ai-ul-despre-sanatatea-noastra-mintala-din-felul-in-care-scriem-cercetatoare-romana-informatiile-pot-fi-folosite-impotriva-noastra">Spotmedia</source>
-      <description>Modelele de inteligență artificială pot identifica stările depresive prin analiza tiparelor verbale folosite în text. Experții români atrag însă atenția că aceste date psihologice despre sănătatea mintală pot fi folosite abuziv împotriva utilizatorilor.</description>
     </item>
 </channel></rss>
