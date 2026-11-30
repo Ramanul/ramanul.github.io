@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 29 Nov 2026 20:30:49 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:37:30 +0000</lastBuildDate>
+    <item>
+      <title>Polițiștii britanici folosesc inteligența artificială pentru redactarea documentelor juridice</title>
+      <link>https://izz.ro/ai/politistii-britanici-folosesc-inteligenta-artificiala-redactarea-documentelor/</link>
+      <guid>https://izz.ro/ai/politistii-britanici-folosesc-inteligenta-artificiala-redactarea-documentelor/</guid>
+      <pubDate>Sun, 29 Nov 2026 22:02:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://spotmedia.ro/stiri/social/un-politist-a-folosit-ai-ca-sa-scrie-o-declaratie-care-sa-faca-judecatorul-sa-planga-cum-afecteaza-inteligenta-artificiala-justitia">Spotmedia</source>
+      <description>Zeci de dosare penale din Regatul Unit au fost afectate de utilizarea nedeclarată a instrumentelor bazate pe inteligență artificială, generând probe și declarații modificate în instanță.</description>
+    </item>
     <item>
       <title>Kremlinul folosește inteligența artificială pentru sesiunea anuală a lui Putin</title>
       <link>https://izz.ro/ai/kremlinul-foloseste-inteligenta-artificiala-sesiunea-anuala-lui-putin/</link>
@@ -23,6 +32,15 @@
       <category>ai</category>
       <source url="https://hotnews.ro/cati-bani-primesc-tinerii-care-lucreaza-cu-ai-ca-sa-se-mute-la-sat-si-sa-scape-de-programul-infernal-996-din-metropolele-celei-de-a-doua-economii-a-lumii-2416979">HotNews</source>
       <description>Autoritățile chineze au lansat un program prin care oferă recompense bănești tinerilor din domeniul inteligenței artificiale care acceptă să lucreze din satele depopulate. Proiectul își propune să revitalizeze comunitățile rurale îmbătrânite și să ofere o alternativă la programul epuizant de...</description>
+    </item>
+    <item>
+      <title>Samsung pregătește reclame pentru telefoanele flagship scăpate pe jos</title>
+      <link>https://izz.ro/ai/samsung-pregateste-reclame-telefoanele-flagship-scapate-jos/</link>
+      <guid>https://izz.ro/ai/samsung-pregateste-reclame-telefoanele-flagship-scapate-jos/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://zonait.ro/telefoane-samsung-garantie/">ZonaIT</source>
+      <description>Actualizarea One UI 9.5 pentru telefoanele Samsung de top ar putea include o funcție care afișează reclame orientate spre reparații în cazul în care senzorii detectează că dispozitivul a fost scăpat pe jos.</description>
     </item>
     <item>
       <title>Roboții umanoizi ar putea fi utilizați pentru treburile casnice în următorii doi ani</title>
@@ -437,23 +455,5 @@
       <category>ai</category>
       <source url="https://spotmedia.ro/stiri/opinii-si-analize/ce-poate-afla-ai-ul-despre-sanatatea-noastra-mintala-din-felul-in-care-scriem-cercetatoare-romana-informatiile-pot-fi-folosite-impotriva-noastra">Spotmedia</source>
       <description>Modelele de inteligență artificială pot identifica stările depresive prin analiza tiparelor verbale folosite în text. Experții români atrag însă atenția că aceste date psihologice despre sănătatea mintală pot fi folosite abuziv împotriva utilizatorilor.</description>
-    </item>
-    <item>
-      <title>Eksperții avertizează că atacurile cibernetice bazate pe inteligență artificială pot provoca decese</title>
-      <link>https://izz.ro/ai/ekspertii-avertizeaza-atacurile-cibernetice-bazate-inteligenta-artificiala-pot/</link>
-      <guid>https://izz.ro/ai/ekspertii-avertizeaza-atacurile-cibernetice-bazate-inteligenta-artificiala-pot/</guid>
-      <pubDate>Sat, 21 Nov 2026 17:17:02 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://adevarul.ro/stiri-externe/in-lume/vom-vedea-pierderi-de-vieti-omenesti-2573361.html">Adevărul</source>
-      <description>Utilizarea inteligenței artificiale de către hackeri pentru a compromite infrastructurile critice depășește simplul furt de date sau prejudiciul financiar, prezentând riscuri majore pentru viața oamenilor.</description>
-    </item>
-    <item>
-      <title>Investitoarea Yasmin Razavi a mizat pe succesul companiei Anthropic</title>
-      <link>https://izz.ro/ai/investitoarea-yasmin-razavi-mizat-succesul-companiei-anthropic/</link>
-      <guid>https://izz.ro/ai/investitoarea-yasmin-razavi-mizat-succesul-companiei-anthropic/</guid>
-      <pubDate>Sat, 21 Nov 2026 15:43:51 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://hotnews.ro/povestea-de-succes-a-lui-yasmin-razavi-tanara-nascuta-in-iran-care-a-pariat-pe-anthropic-inainte-sa-devina-una-dintre-cele-mai-valoroase-companii-2409465">HotNews</source>
-      <description>Partenerul de la Spark Capital a devenit singurul reprezentant extern în consiliul de administrație al creatorului Claude, după ce a susținut financiar compania de inteligență artificială încă din stadiile incipiente.</description>
     </item>
 </channel></rss>
