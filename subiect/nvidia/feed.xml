@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 30 Nov 2026 13:27:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 02:50:18 +0000</lastBuildDate>
+    <item>
+      <title>Compania Nvidia introduce măsuri stricte de monitorizare a cipurilor AI pentru a opri contrabanda</title>
+      <link>https://izz.ro/tech/compania-nvidia-introduce-masuri-stricte-monitorizare-cipurilor-pentru-opri/</link>
+      <guid>https://izz.ro/tech/compania-nvidia-introduce-masuri-stricte-monitorizare-cipurilor-pentru-opri/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:16:59 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://stirileprotv.ro/stiri/international/nvidia-a-anuntat-noi-masuri-de-monitorizare-a-cipurilor-pentru-inteligenta-artificiala-pentru-a-preveni-contrabanda.html">Știrile ProTV</source>
+      <description>Producătorul american de tehnologie își extinde controalele de securitate și verificare a exporturilor pentru componentele de inteligență artificială, încercând să prevină redistribuirea ilegală a produselor sale pe piețe restricționate.</description>
+    </item>
+    <item>
+      <title>Nvidia înăsprește controalele la exportul cipurilor AI înainte de audierile din Congres</title>
+      <link>https://izz.ro/tech/nvidia-inaspreste-controalele-exportul-cipurilor-inainte-audierile-congres/</link>
+      <guid>https://izz.ro/tech/nvidia-inaspreste-controalele-exportul-cipurilor-inainte-audierile-congres/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:07:41 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.digi24.ro/stiri/externe/sua/nvidia-inaspreste-controalele-asupra-exporturilor-de-cipuri-pentru-ia-inaintea-audierii-directorului-general-jensen-huang-in-congres-4059561">Digi24 Extern</source>
+      <description>Compania Nvidia a decis extinderea măsurilor de securitate și monitorizare a cipurilor destinate inteligenței artificiale, încercând să oprească redirecționarea neautorizată a tehnologiei înainte de audierile din Congresul american.</description>
+    </item>
     <item>
       <title>Nvidia este acuzată în justiție de utilizarea unor cărți piratate pentru inteligența artificială</title>
       <link>https://izz.ro/ai/nvidia-acuzata-justitie-utilizarea-carti-piratate-inteligenta-artificiala/</link>
@@ -437,23 +455,5 @@
       <category>tech</category>
       <source url="https://www.politico.eu/article/nvidia-hires-wachtell-lipton-for-jensen-huang-investigation/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
       <description>Compania americană de tehnologie a demarat o anchetă internă coordonată de fostul procuror Joon H. Kim, pentru a verifica informațiile privind o operațiune a serviciilor de informații din China ce îl viza pe directorul Jensen Huang.</description>
-    </item>
-    <item>
-      <title>UE cere parteneri de încredere pentru tehnologia cipurilor AI</title>
-      <link>https://izz.ro/extern/ue-cere-parteneri-de-incredere-pentru-tehnologia-cipurilor-ai/</link>
-      <guid>https://izz.ro/extern/ue-cere-parteneri-de-incredere-pentru-tehnologia-cipurilor-ai/</guid>
-      <pubDate>Tue, 10 Nov 2026 14:57:49 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.politico.eu/article/eu-trusted-partners-ai-chips-henna-virkkunen-nvidia-crisis/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>Un oficial de rang înalt al Uniunii Europene a declarat că blocul comunitar trebuie să colaboreze strict cu parteneri extrem de siguri în domeniul semiconductorilor și al inteligenței artificiale, după scandalul Nvidia.</description>
-    </item>
-    <item>
-      <title>Google lansează două acceleratoare hardware pentru inteligența artificială</title>
-      <link>https://izz.ro/ai/google-lanseaza-doua-acceleratoare-hardware-pentru-inteligenta-artificiala/</link>
-      <guid>https://izz.ro/ai/google-lanseaza-doua-acceleratoare-hardware-pentru-inteligenta-artificiala/</guid>
-      <pubDate>Tue, 10 Nov 2026 14:28:34 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/google-lanseaza-doua-noi-procesoare-ai-si-provoaca-nvidia-pe-piata-acceleratoarelor-pentru-inteligenta-artificiala.html">Monitorul de Galați</source>
-      <description>Gigantul american a introdus modelele TPU 8tx și TPU 8i Max pentru a concura direct cu Nvidia, oferind companiilor putere suplimentară de calcul pentru dezvoltarea modelelor avansate de AI.</description>
     </item>
 </channel></rss>
