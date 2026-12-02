@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 01 Dec 2026 19:58:47 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 16:33:35 +0000</lastBuildDate>
+    <item>
+      <title>Nvidia a confirmat transferul neautorizat de cipuri către China</title>
+      <link>https://izz.ro/ai/nvidia-confirmat-transferul-neautorizat-cipuri-catre-china/</link>
+      <guid>https://izz.ro/ai/nvidia-confirmat-transferul-neautorizat-cipuri-catre-china/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:56:47 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.digi24.ro/stiri/externe/acuzatii-grave-la-adresa-nvidia-deturnari-spre-china-relatii-suspecte-si-implicarea-administratiei-trump-in-scandal-4062363">Digi24 Extern</source>
+      <description>Directorul executiv Jensen Huang a recunoscut în fața parlamentarilor americani că o parte din cipurile produse de companie au ajuns în China, stârnind acuzații legate de securitatea națională.</description>
+    </item>
     <item>
       <title>Șeful Nvidia Jensen Huang a negat furnizarea de informații confidențiale în fața Congresului SUA</title>
       <link>https://izz.ro/tech/seful-nvidia-jensen-huang-negat-furnizarea-informatii-confidentiale-congresului/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://stirileprotv.ro/stiri/international/cnn-trump-ar-fi-fost-informat-despre-suspiciunile-de-spionaj-legate-de-seful-nvidia-desi-a-negat-ca-stia.html">Știrile ProTV</source>
       <description>Secretarul de stat Marco Rubio i-a comunicat președintelui american datele serviciilor de informații despre relația dintre directorul Nvidia, Jensen Huang, și o femeie suspectată de spionaj în favoarea Chinei.</description>
-    </item>
-    <item>
-      <title>Nvidia a angajat o casă de avocatură pentru a investiga posibile acțiuni de spionaj chinezesc</title>
-      <link>https://izz.ro/tech/nvidia-a-angajat-o-casa-de-avocatura-pentru-a-investiga-posibile-actiuni-de/</link>
-      <guid>https://izz.ro/tech/nvidia-a-angajat-o-casa-de-avocatura-pentru-a-investiga-posibile-actiuni-de/</guid>
-      <pubDate>Tue, 10 Nov 2026 20:58:00 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.politico.eu/article/nvidia-hires-wachtell-lipton-for-jensen-huang-investigation/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>Compania americană de tehnologie a demarat o anchetă internă coordonată de fostul procuror Joon H. Kim, pentru a verifica informațiile privind o operațiune a serviciilor de informații din China ce îl viza pe directorul Jensen Huang.</description>
     </item>
 </channel></rss>

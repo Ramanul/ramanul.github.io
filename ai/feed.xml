@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 01 Dec 2026 19:59:33 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 16:34:35 +0000</lastBuildDate>
+    <item>
+      <title>Uniunea Europeană interzice aplicațiile de deepfake nud fără consimțământ</title>
+      <link>https://izz.ro/ai/uniunea-europeana-interzice-aplicatiile-deepfake-nud-consimtamant/</link>
+      <guid>https://izz.ro/ai/uniunea-europeana-interzice-aplicatiile-deepfake-nud-consimtamant/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:02:33 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.g4media.ro/aplicatiile-care-permit-dezbracarea-persoanelor-fara-consimtamantul-acestora-sunt-interzise-de-miercuri-in-uniunea-europeana.html">G4Media</source>
+      <description>Platformele și programele care generează imagini de dezbrăcare a persoanelor prin inteligență artificială sunt interzise oficial în UE. Măsura vine în urma scandalului provocat de funcții similare integrate în asistentul Grok.</description>
+    </item>
+    <item>
+      <title>Nvidia a confirmat transferul neautorizat de cipuri către China</title>
+      <link>https://izz.ro/ai/nvidia-confirmat-transferul-neautorizat-cipuri-catre-china/</link>
+      <guid>https://izz.ro/ai/nvidia-confirmat-transferul-neautorizat-cipuri-catre-china/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:56:47 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.digi24.ro/stiri/externe/acuzatii-grave-la-adresa-nvidia-deturnari-spre-china-relatii-suspecte-si-implicarea-administratiei-trump-in-scandal-4062363">Digi24 Extern</source>
+      <description>Directorul executiv Jensen Huang a recunoscut în fața parlamentarilor americani că o parte din cipurile produse de companie au ajuns în China, stârnind acuzații legate de securitatea națională.</description>
+    </item>
     <item>
       <title>OpenAI și Anthropic cer reglementarea strictă și limitarea nivelului inteligenței artificiale</title>
       <link>https://izz.ro/ai/openai-anthropic-cer-reglementarea-stricta-limitarea-nivelului-inteligentei/</link>
@@ -437,23 +455,5 @@
       <category>ai</category>
       <source url="https://stirileprotv.ro/stiri/international/cursa-contra-cronometru-pentru-controlul-ai-apelul-de-ultima-ora-al-onu.html">Știrile ProTV</source>
       <description>Secretarul General al ONU, Antonio Guterres, a solicitat comunității internaționale adoptarea urgentă, în decurs de un an, a unor reguli stricte privind controlul tehnologiei IA.</description>
-    </item>
-    <item>
-      <title>Noile modele chatbot bazate pe inteligență artificială folosesc limbaj licențios</title>
-      <link>https://izz.ro/ai/noile-modele-chatbot-bazate-inteligenta-artificiala-folosesc-limbaj-licentios/</link>
-      <guid>https://izz.ro/ai/noile-modele-chatbot-bazate-inteligenta-artificiala-folosesc-limbaj-licentios/</guid>
-      <pubDate>Mon, 23 Nov 2026 12:33:35 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://zonait.ro/de-ce-injura-chatbotii-atat-de-mult/">ZonaIT</source>
-      <description>Versiunile recente de chatbot dezvoltate pe modele avansate de inteligență artificială manifestă tendința de a folosi înjurături și comportamente frustrate în discuții. Fenomenul ridică semne de întrebare privind reacțiile lingvistice ale sistemelor fără conștiință.</description>
-    </item>
-    <item>
-      <title>Investitorii români au tranzacționat acțiuni de zeci de milioane de dolari la compania Anthropic</title>
-      <link>https://izz.ro/ai/investitorii-romani-tranzactionat-actiuni-zeci-milioane-dolari-compania/</link>
-      <guid>https://izz.ro/ai/investitorii-romani-tranzactionat-actiuni-zeci-milioane-dolari-compania/</guid>
-      <pubDate>Sun, 22 Nov 2026 22:08:00 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.zf.ro/burse-fonduri-mutuale/romanii-au-mizat-claude-40-50-milioane-dolari-listarea-secolului-anthropic-platforme-bursiere-interne-internationale-bt-capital-partners-raportat-tranzactii-anthropic-4-mil-dolari-23286981">Ziarul Financiar</source>
-      <description>Clienții bursieri din România au plasat zeci de milioane de dolari în titlurile dezvoltatorului de inteligență artificială Anthropic în primele zile de la listare, brokerul BT Capital Partners raportând tranzacții individuale de peste patru milioane de dolari.</description>
     </item>
 </channel></rss>

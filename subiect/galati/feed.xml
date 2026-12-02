@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Galați — IZZ.ro</title>
+  <title>Galaţi — IZZ.ro</title>
   <link>https://izz.ro/subiect/galati/</link>
   <atom:link href="https://izz.ro/subiect/galati/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Galați pe IZZ.ro</description>
+  <description>Știri despre Galaţi pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 01 Dec 2026 19:58:47 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 16:33:35 +0000</lastBuildDate>
+    <item>
+      <title>Teatrul Dramatic „Fani Tardini” din Galați programează premiera spectacolului „D’ale carnavalului”</title>
+      <link>https://izz.ro/local/teatrul-dramatic-fani-tardini-galati-programeaza-premiera-spectacolului-dale/</link>
+      <guid>https://izz.ro/local/teatrul-dramatic-fani-tardini-galati-programeaza-premiera-spectacolului-dale/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:16:43 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.monitoruldegalati.ro/cultura/premiera-dale-carnavalului-si-spectacole-lectura-in-aceasta-saptamana-la-teatrul-dramatic-fani-tardini.html">Monitorul de Galați</source>
+      <description>Instituția teatrală gălățeană organizează o serie de evenimente culturale între 2-6 decembrie 2026, incluzând spectacole-lectură, reprezentații comunitare și avanpremiera comediei scrise de I.L. Caragiale, regizată de Theodor Cristian Popescu.</description>
+    </item>
     <item>
       <title>Compania D.Trading cumpără energie verde din Galați</title>
       <link>https://izz.ro/local/compania-d-trading-cumpara-energie-verde-galati/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.monitoruldegalati.ro/mica-publicitate/imobiliare/schimburi.html">Monitorul de Galați</source>
       <description>Un proprietar oferă o garsonieră situată în cartierul Micro 39A la schimb cu un apartament decomandat cu două camere, oferind și o diferență de preț, conform unui anunț publicat recent.</description>
-    </item>
-    <item>
-      <title>Anunțuri de cumpărare a unor apartamente în Galați</title>
-      <link>https://izz.ro/local/anunturi-cumparare-unor-apartamente-galati/</link>
-      <guid>https://izz.ro/local/anunturi-cumparare-unor-apartamente-galati/</guid>
-      <pubDate>Tue, 17 Nov 2026 14:31:44 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.monitoruldegalati.ro/mica-publicitate/imobiliare/cumparari.html">Monitorul de Galați</source>
-      <description>Mai mulți cumpărători privați caută apartamente cu două camere în zone precum IC Frimu, Țiglina II sau Casa Roșie, oferind plata pe loc și excluzând intermedierea agențiilor imobiliare.</description>
     </item>
 </channel></rss>
