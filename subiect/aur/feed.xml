@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/aur/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre AUR pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 02 Dec 2026 16:33:35 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 19:01:56 +0000</lastBuildDate>
+    <item>
+      <title>Consiliul Local Arad a menținut taxele locale pentru anul 2027</title>
+      <link>https://izz.ro/local/consiliul-local-arad-mentinut-taxele-locale-anul-2027/</link>
+      <guid>https://izz.ro/local/consiliul-local-arad-mentinut-taxele-locale-anul-2027/</guid>
+      <pubDate>Thu, 03 Dec 2026 17:10:00 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.criticarad.ro/taxe-locale-arad-2027-aur/">Critic Arad</source>
+      <description>Impozitarea locală rămâne la nivelul din 2026, fără indexare cu inflația, excepție făcând vehiculele de mare tonaj. Consilierii AUR s-au abținut de la vot.</description>
+    </item>
     <item>
       <title>Manifestări politice și proteste de 1 Decembrie la Alba Iulia</title>
       <link>https://izz.ro/local/manifestari-politice-proteste-1-decembrie-alba-iulia/</link>
@@ -446,14 +455,5 @@
       <category>politic</category>
       <source url="https://bizbrasov.ro/2026/11/16/sondaj-inscop-aur-scadere/">BizBrașov</source>
       <description>Conform celui mai recent sondaj INSCOP, AUR înregistrează o scădere de cinci procente, ajungând la 35.7% din intențiile de vot. Alianța PNL-USR este cotată cu 28.2%, iar PSD obține 23%.</description>
-    </item>
-    <item>
-      <title>Un sondaj INSCOP indică scăderea AUR la 34,6% și creșterea PSD la 24,6%</title>
-      <link>https://izz.ro/politic/sondaj-inscop-aur-scade-intentiile-vot-timp-psd-inregistreaza-crestere/</link>
-      <guid>https://izz.ro/politic/sondaj-inscop-aur-scade-intentiile-vot-timp-psd-inregistreaza-crestere/</guid>
-      <pubDate>Mon, 16 Nov 2026 09:13:52 +0000</pubDate>
-      <category>politic</category>
-      <source url="https://cursdeguvernare.ro/aur-scade-5-pp-psd-avanseaza-6-pp-pana-la-24.html">Curs de Guvernare, Express de Banat, Alba24, News Brașov</source>
-      <description>Potrivit unui sondaj realizat de INSCOP, intenția de vot pentru AUR a scos o diminuare până la 34,6%, în timp ce PSD a urcat la 24,6%.</description>
     </item>
 </channel></rss>

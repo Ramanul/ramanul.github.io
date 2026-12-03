@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/sua/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre SUA pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 02 Dec 2026 16:33:35 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 19:01:56 +0000</lastBuildDate>
+    <item>
+      <title>Jensen Huang recunoaște că cipurile Nvidia ajung ilegal în China</title>
+      <link>https://izz.ro/tech/jensen-huang-recunoaste-cipurile-nvidia-ajung-ilegal-china/</link>
+      <guid>https://izz.ro/tech/jensen-huang-recunoaste-cipurile-nvidia-ajung-ilegal-china/</guid>
+      <pubDate>Thu, 03 Dec 2026 18:15:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://observatornews.ro/extern/jensen-huang-admite-ca-tehnologia-nvidia-ar-ajunge-ilegal-in-china-ce-stia-despre-contrabanda-cu-cipuri-674338.html">Observator</source>
+      <description>CEO-ul Nvidia a declarat în Senatul SUA că produsele companiei ajung prin contrabandă în China, încălcând embargoul american. Audierea a abordat și o presupusă legătură amoroasă cu o angajată implicată în transferuri.</description>
+    </item>
     <item>
       <title>Autoritățile au anihilat o rețea IT din Chișinău folosită de mii de escroci</title>
       <link>https://izz.ro/extern/autoritatile-anihilat-retea-it-chisinau-folosita-mii-escroci/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://www.antena3.ro/externe/cum-face-china-rost-de-cipurile-ai-interzise-de-sua-spionii-lui-xi-jinping-implicati-in-contrabanda-cu-cipuri-nvidia-812143.html">Antena 3 CNN</source>
       <description>Serviciile secrete ale Chinei conduc de cel puțin doi ani o operațiune secretă prin care facilitează achiziția ilegală și contrabanda de microprocesoare avansate Nvidia, restricționate la export de Washington.</description>
-    </item>
-    <item>
-      <title>Analiștii leagă construcția misterioaselor baraje iraniene de infrastructura militară secretă</title>
-      <link>https://izz.ro/extern/analistii-leaga-constructia-misterioaselor-baraje-iraniene-infrastructura/</link>
-      <guid>https://izz.ro/extern/analistii-leaga-constructia-misterioaselor-baraje-iraniene-infrastructura/</guid>
-      <pubDate>Sun, 22 Nov 2026 14:21:53 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.digi24.ro/stiri/externe/razboiul-ar-putea-oferi-un-raspuns-la-enigma-de-lunga-durata-a-barajelor-iraniene-construite-fara-un-motiv-clar-4038517">Digi24 Extern</source>
-      <description>Specialiștii au descoperit că numeroase baraje și rețele de apă construite în zone aride din Iran coincid amplasamentelor unor baze secrete de rachete care au fost recent vizate de atacurile aeriene ale SUA și Israelului.</description>
     </item>
 </channel></rss>
