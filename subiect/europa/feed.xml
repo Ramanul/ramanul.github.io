@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/europa/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Europa pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 03 Dec 2026 19:01:56 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:07:26 +0000</lastBuildDate>
+    <item>
+      <title>Supraaglomerarea penitenciarelor determină mai multe state europene să elibereze deținuții înainte de termen</title>
+      <link>https://izz.ro/extern/supraaglomerarea-penitenciarelor-determina-mai-multe-state-europene-elibereze/</link>
+      <guid>https://izz.ro/extern/supraaglomerarea-penitenciarelor-determina-mai-multe-state-europene-elibereze/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:09:00 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-eu-2092-rdf">DW Europe</source>
+      <description>Din cauza lipsei de spațiu din închisori, autoritățile din diverse țări ale Europei recurg la eliberări anticipate ale condamnaților. Măsura stârnește însă îngrijorări privind siguranța publică, respectarea drepturilor victimelor și riscul ca persoanele eliberate să comită noi infracțiuni.</description>
+    </item>
     <item>
       <title>Prețurile energiei electrice în Europa ating maximul ultimilor patru ani din cauza frigului și a lipsei vântului</title>
       <link>https://izz.ro/economic/preturile-energiei-electrice-europa-ating-maximul-ultimilor-patru-ani-cauza/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://spotmedia.ro/stiri/eveniment/alerta-de-securitate-pentru-cetatenii-americani-aflati-in-romania">Spotmedia, HotNews, Dobrogea Online</source>
       <description>Statele Unite au emis o alertă de securitate pentru cetățenii americani care călătoresc în Europa în perioada premergătoare Crăciunului. România se numără printre țările vizate de avertismentul diplomatic.</description>
-    </item>
-    <item>
-      <title>Înmatriculările de mașini electrice în Europa au crescut cu peste 60% în octombrie</title>
-      <link>https://izz.ro/auto/inmatricularile-masini-electrice-europa-crescut-peste-60-octombrie/</link>
-      <guid>https://izz.ro/auto/inmatricularile-masini-electrice-europa-crescut-peste-60-octombrie/</guid>
-      <pubDate>Wed, 18 Nov 2026 17:49:06 +0000</pubDate>
-      <category>auto</category>
-      <source url="https://economedia.ro/inmatricularile-de-masini-electrice-pe-baterii-in-europa-au-crescut-cu-peste-60-in-octombrie.html">Economedia</source>
-      <description>Piața autovehiculelor pur electrice a înregistrat o expansiune semnificativă pe fondul subvențiilor guvernamentale, al prețurilor ridicate la carburanți și al lansării unor modele mai ieftine pentru consumatori.</description>
     </item>
 </channel></rss>
