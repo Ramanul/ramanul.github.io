@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 04 Dec 2026 20:12:39 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 02:44:11 +0000</lastBuildDate>
+    <item>
+      <title>Acțiunile Nvidia și indicele Nasdaq au scăzut după ce OpenAI a ratat obiectivele</title>
+      <link>https://izz.ro/ai/actiunile-nvidia-indicele-nasdaq-scazut-dupa-openai-ratat-obiectivele/</link>
+      <guid>https://izz.ro/ai/actiunile-nvidia-indicele-nasdaq-scazut-dupa-openai-ratat-obiectivele/</guid>
+      <pubDate>Fri, 04 Dec 2026 22:12:44 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://adevarul.ro/stiri-externe/sua/lovitura-pentru-gigantii-ai-nvidia-se-prabuseste-2576699.html">Adevărul</source>
+      <description>Bursa americană a înregistrat o depreciere de peste două procente pe indicele tehnologic Nasdaq la finalul săptămânii. Declinul a fost declanșat de vânzările masive pe titlurile Nvidia și de datele financiare sub așteptări raportate de OpenAI.</description>
+    </item>
     <item>
       <title>Compania Anthropic va fi inclusă în indicele bursier Nasdaq 100 pe 21 decembrie</title>
       <link>https://izz.ro/ai/compania-anthropic-va-inclusa-indicele-bursier-nasdaq-100-21-decembrie/</link>
@@ -23,15 +32,6 @@
       <category>ai</category>
       <source url="https://www.connect.ro/2026/12/04/instagram-continut-ai-neetichetat/">Connect.ro</source>
       <description>Postările foto, video și audio generate cu inteligență artificială fără etichetare vor fi excluse din recomandările Instagram și Facebook. Meta avertizează că omiterea repetată a marcajului poate duce la restricționarea întregului cont.</description>
-    </item>
-    <item>
-      <title>Progresele inteligenței artificiale în matematică ridică riscuri privind securitatea criptării</title>
-      <link>https://izz.ro/ai/progresele-inteligentei-artificiale-matematica-ridica-riscuri-privind/</link>
-      <guid>https://izz.ro/ai/progresele-inteligentei-artificiale-matematica-ridica-riscuri-privind/</guid>
-      <pubDate>Fri, 04 Dec 2026 09:01:41 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://stirileprotv.ro/stiri/ilikeit/inteligenta-artificiala-face-progrese-spectaculoase-in-matematica-ce-riscuri-apar-pentru-criptare.html">Știrile ProTV</source>
-      <description>Evoluția rapidă a algoritmilor de inteligență artificială în rezolvarea problemelor matematice complexe are implicații directe asupra tehnologiei și securității datelor, subiect analizat într-un dialog cu fondatorul organizației RO AI Alliance.</description>
     </item>
     <item>
       <title>OpenAI lansează în Europa agenții virtuali autonomi Dots</title>

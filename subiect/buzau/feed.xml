@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/buzau/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Buzău pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 04 Dec 2026 20:11:48 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 02:43:21 +0000</lastBuildDate>
+    <item>
+      <title>Un incendiu a distrus un garaj și o mașină în localitatea buzoiană Fundeni</title>
+      <link>https://izz.ro/local/incendiu-distrus-garaj-si-masina-localitatea-buzoiana-fundeni/</link>
+      <guid>https://izz.ro/local/incendiu-distrus-garaj-si-masina-localitatea-buzoiana-fundeni/</guid>
+      <pubDate>Fri, 04 Dec 2026 11:13:12 +0000</pubDate>
+      <category>local</category>
+      <source url="https://stiridebuzau.ro/incendiu-la-fundeni-un-garaj-si-o-masina-au-fost-distruse-de-flacari/">Știri de Buzău</source>
+      <description>Flăcările au mistuit în totalitate anexa gospodărească și autovehiculul aflat în interior, provocând avarii și la geamurile casei învecinate, pompierii buzoieni intervenind cu două autospeciale pentru limitarea extinderii dezastrului.</description>
+    </item>
     <item>
       <title>Spitalul Municipal Buzău se apropie de finalizarea studiului de fezabilitate</title>
       <link>https://izz.ro/local/spitalul-municipal-buzau-apropie-finalizarea-studiului-fezabilitate/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://stiridebuzau.ro/expozitia-victor-brauner-opera-de-hartie-organizata-la-galeriile-de-arta-de-cjasc-george-ciprian-in-colaborare-cu-consiliul-judetean-buzau/">Știri de Buzău</source>
       <description>Iubitorii de artă pot vizita la Buzău o expoziție dedicată unuia dintre cei mai importanți reprezentanți ai suprarealismului. Evenimentul este organizat în colaborare cu instituțiile județene de cultură.</description>
-    </item>
-    <item>
-      <title>Operațiune româno-italiană împotriva unei rețele de hoți de utilaje agricole</title>
-      <link>https://izz.ro/local/operatiune-romano-italiana-retele-hoti-utilaje-agricole/</link>
-      <guid>https://izz.ro/local/operatiune-romano-italiana-retele-hoti-utilaje-agricole/</guid>
-      <pubDate>Thu, 19 Nov 2026 12:24:50 +0000</pubDate>
-      <category>local</category>
-      <source url="https://cronicaolteniei.ro/retea-de-hoti-de-utilaje-agricole-vizata-de-o-operatiune-romano-italiana-cinci-persoane-depistate-in-romania/">Cronica Olteniei</source>
-      <description>Polițiștii din România și autoritățile din Italia au destructurat o grupare criminală specializată în furtul de utilaje. Cinci mandate europene de arestare au fost puse în aplicare în județele Dolj, Iași, Buzău și Brăila.</description>
     </item>
 </channel></rss>
