@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anaf/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANAF pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 02:43:21 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 12:13:51 +0000</lastBuildDate>
+    <item>
+      <title>Doar 20% dintre antreprenori estimează creșteri reale ale afacerilor în bugetele pe 2027</title>
+      <link>https://izz.ro/economic/doar-20-dintre-antreprenori-estimeaza-cresteri-reale-ale-afacerilor-bugetele/</link>
+      <guid>https://izz.ro/economic/doar-20-dintre-antreprenori-estimeaza-cresteri-reale-ale-afacerilor-bugetele/</guid>
+      <pubDate>Sat, 05 Dec 2026 09:52:50 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://cursdeguvernare.ro/cum-pregatesc-antreprenorii-bugetele-2027-20-asteapta-crestere-reala-15-anticipeaza-scadere.html">Curs de Guvernare</source>
+      <description>Potrivit unui studiu Trusted, doar 20% dintre antreprenori estimează o creștere reală a afacerilor în 2027, majoritatea păstrând bugetele la nivelul din 2026 ajustat cu inflația. Totodată, 65% nu au încredere că digitalizarea ANAF va diminua birocrația.</description>
+    </item>
     <item>
       <title>Compania AETA SA solicită din nou intrarea în insolvență pe fondul scăderii veniturilor</title>
       <link>https://izz.ro/economic/compania-aeta-solicita-nou-intrarea-insolventa-fondul-scaderii-veniturilor/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://economedia.ro/video-fiscul-testeaza-un-sistem-propriu-de-inteligenta-artificiala.html">Economedia</source>
       <description>Instituția fiscală dezvoltă o aplicație proprie de inteligență artificială menită să proceseze legislația, documentele de control și jurisprudența instanțelor, pentru a sprijini activitatea inspectorilor ANAF.</description>
-    </item>
-    <item>
-      <title>ANAF vrea ca toate controalele pentru rambursarea TVA să fie online din 2027</title>
-      <link>https://izz.ro/economic/anaf-vrea-toate-controalele-rambursarea-tva-fie-online-2027/</link>
-      <guid>https://izz.ro/economic/anaf-vrea-toate-controalele-rambursarea-tva-fie-online-2027/</guid>
-      <pubDate>Wed, 11 Nov 2026 17:40:18 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://economedia.ro/video-anaf-vrea-sa-faca-online-toate-controalele-pentru-rambursarile-de-tva-din-primul-trimestru-al-anului-viitor.html">Economedia</source>
-      <description>Președintele ANAF a anunțat că instituția urmărește ca, începând din primul trimestru al anului viitor, toate procedurile de control aferente rambursărilor de TVA să se desfășoare exclusiv în format digital.</description>
     </item>
 </channel></rss>
