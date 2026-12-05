@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/usr/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre USR pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:13:51 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 20:18:43 +0000</lastBuildDate>
+    <item>
+      <title>Primăria Arad a plantat sute de arbori exotici pe timp de ger</title>
+      <link>https://izz.ro/local/primaria-arad-plantat-sute-arbori-exotici-timp-ger/</link>
+      <guid>https://izz.ro/local/primaria-arad-plantat-sute-arbori-exotici-timp-ger/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:33:00 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.criticarad.ro/arbori-de-matase-parcul-marului/">Critic Arad</source>
+      <description>Firma contractată de municipalitate a început sădierea a sute de arbori de mătase în parcul Mărului, în ciuda temperaturilor negative. Viceprimarul Sergiu Vlad susține că riscurile pentru puieți sunt minime.</description>
+    </item>
     <item>
       <title>Ministrul Economiei salută deblocarea hidrocentralei de la Bumbești-Jiu printr-o replică adresată ecologiștilor</title>
       <link>https://izz.ro/local/ministrul-economiei-saluta-deblocarea-hidrocentralei-bumbesti-jiu/</link>
@@ -446,14 +455,5 @@
       <category>politic</category>
       <source url="https://www.gorjeanul.ro/politic/radu-miruta-proiect-pentru-corectarea-pensiilor-militare-de-unde-ar-putea-veni-banii/">Gorjeanul</source>
       <description>Proiectul de lege depus de parlamentarul USR prevede constituirea unui fond special din despăgubirile obținute de Ministerul Apărării din contractele de achiziții publice neexecutate, banii urmând să fie folosiți pentru recalcularea pensiilor cadrelor militare.</description>
-    </item>
-    <item>
-      <title>Sondaj INSCOP: Alianța PNL-USR ajunge la 32%, în timp ce AUR scade la 34%</title>
-      <link>https://izz.ro/politic/sondaj-inscop-alianta-pnl-usr-ajunge-32-timp-aur-scade-34/</link>
-      <guid>https://izz.ro/politic/sondaj-inscop-alianta-pnl-usr-ajunge-32-timp-aur-scade-34/</guid>
-      <pubDate>Wed, 11 Nov 2026 15:18:41 +0000</pubDate>
-      <category>politic</category>
-      <source url="https://cursdeguvernare.ro/remus-stefureac-inscop-alianta-pnl-usr-32-sondaje.html">Curs de Guvernare</source>
-      <description>O eventuală alianță electorală între PNL și USR înregistrează o intenție de vot de 32% în rândul alegătorilor mobilizați, situându-se aproape de AUR, partid aflat la prima scădere din ultimele 18 luni.</description>
     </item>
 </channel></rss>

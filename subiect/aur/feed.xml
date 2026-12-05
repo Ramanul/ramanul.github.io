@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/aur/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre AUR pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:13:51 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 20:18:43 +0000</lastBuildDate>
+    <item>
+      <title>AUR respinge proiectul ordonanței de urgență pentru creșterea impozitelor pe locuințe</title>
+      <link>https://izz.ro/politic/aur-respinge-proiectul-ordonantei-urgenta-cresterea-impozitelor-locuinte/</link>
+      <guid>https://izz.ro/politic/aur-respinge-proiectul-ordonantei-urgenta-cresterea-impozitelor-locuinte/</guid>
+      <pubDate>Sat, 05 Dec 2026 17:17:45 +0000</pubDate>
+      <category>politic</category>
+      <source url="https://www.economica.net/aur-anunta-ca-se-opune-oug-privind-majorarea-impozitelor-locale_1002170.html">Economica</source>
+      <description>Partidul de opoziție a anunțat că nu susține noile măsuri fiscale ale Executivului, susținând că majorarea taxelor pe proprietate reprezintă o povară nejustificată pentru cetățenii care plătesc deja dări consistente din venituri.</description>
+    </item>
     <item>
       <title>Petrișor Peiu acuză PSD și PNL că au câștigat alegerile cu promisiuni false privind pensiile</title>
       <link>https://izz.ro/politic/petrisor-peiu-acuza-psd-pnl-castigat-alegerile-promisiuni-false-privind-pensiile/</link>
@@ -446,14 +455,5 @@
       <category>politic</category>
       <source url="https://argesulonline.ro/sondaj-inscop-partidul-aur-pe-primul-loc-in-intentiile-de-vot-pentru-parlamentare-psd-da-semne-ca-si-revine-pnl-si-usr-stagneaza/">Argeș Online</source>
       <description>Cercetarea sociologică realizată de INSCOP plasează formațiunea AUR pe primul loc cu peste treizeci și patru la sută, urmată de PSD care înregistrează o creștere importantă, în timp ce PNL și USR rămân la niveluri constante.</description>
-    </item>
-    <item>
-      <title>Barometrul INSCOP indică scăderi pentru AUR și o revenire a PSD în opțiunile de vot</title>
-      <link>https://izz.ro/politic/barometrul-inscop-indica-scaderi-aur-si-revenire-psd-optiunile-vot/</link>
-      <guid>https://izz.ro/politic/barometrul-inscop-indica-scaderi-aur-si-revenire-psd-optiunile-vot/</guid>
-      <pubDate>Mon, 16 Nov 2026 10:12:04 +0000</pubDate>
-      <category>politic</category>
-      <source url="https://cronicaolteniei.ro/sondaj-inscop-aur-pierde-teren-psd-recupereaza-masiv-alianta-pnl-usr-ameninta-primul-loc/">Cronica Olteniei</source>
-      <description>Ultimul sondaj realizat de INSCOP arată că partidul AUR a pierdut aproximativ 5 procente, în timp ce PSD a urcat la peste 21%. De asemenea, o ipotetică alianță între PNL și USR s-ar clasa pe locul doi.</description>
     </item>
 </channel></rss>

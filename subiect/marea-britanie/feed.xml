@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/marea-britanie/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Marea Britanie pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:13:51 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 20:18:43 +0000</lastBuildDate>
+    <item>
+      <title>Șefa serviciului britanic MI6 avertizează asupra riscurilor catastrofale aduse de inteligența artificială</title>
+      <link>https://izz.ro/extern/sefa-serviciului-britanic-mi6-avertizeaza-asupra-riscurilor-catastrofale-aduse/</link>
+      <guid>https://izz.ro/extern/sefa-serviciului-britanic-mi6-avertizeaza-asupra-riscurilor-catastrofale-aduse/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:49:14 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning">The Guardian</source>
+      <description>Blaise Metreweli, conducătoarea agenției de spionaj extern din Marea Britanie, atrage atenția că inteligența artificială și războiul cognitiv rusesc mută liniile de front spre civili, cerând menținerea controlului uman asupra noilor tehnologii.</description>
+    </item>
     <item>
       <title>Kievul a fost bombardat din nou, în timp ce armata ucraineană raportează teritorii eliberate</title>
       <link>https://izz.ro/extern/kievul-fost-bombardat-nou-timp-armata-ucraineana-raporteaza-teritorii-eliberate/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://www.antena3.ro/externe/un-sat-din-suffolk-a-votat-sa-iasa-din-marea-britanie-din-cauza-planurilor-de-a-i-caza-pe-solicitanti-de-azil-in-apropiere-812101.html">Antena 3 CNN</source>
       <description>Un referendum local organizat într-o comunitate din regiunea Suffolk a marcat protestul cetățenilor față de decizia guvernului britanic de a amplasa aproximativ 930 de solicitanți de azil într-o fostă bază militară din apropiere.</description>
-    </item>
-    <item>
-      <title>Acord de relansare a relațiilor între UE și Marea Britanie</title>
-      <link>https://izz.ro/extern/acord-relansare-relatiilor-intre-ue-marea-britanie/</link>
-      <guid>https://izz.ro/extern/acord-relansare-relatiilor-intre-ue-marea-britanie/</guid>
-      <pubDate>Sat, 21 Nov 2026 17:31:10 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://stirileprotv.ro/stiri/international/acord-major-intre-ue-si-marea-britanie-la-10-ani-dupa-brexit-londra-pare-a-tatona-terenul-pentru-o-intoarcere-in-uniune.html">Știrile ProTV</source>
-      <description>Uniunea Europeană și autoritățile de la Londra au convenit asupra unui pact bilateral. Înțelegerea vine la zece ani după referendumul prin care Regatul Unit a decis ieșirea din blocul comunitar.</description>
     </item>
 </channel></rss>
