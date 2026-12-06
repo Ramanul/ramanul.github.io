@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 06 Dec 2026 02:16:21 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 11:53:19 +0000</lastBuildDate>
+    <item>
+      <title>Micii comercianți protestează împotriva platformei Etsy și își închid magazinele online înaintea sărbătorilor de iarnă</title>
+      <link>https://izz.ro/ai/micii-comercianti-protesteaza-platformei-etsy-isi-inchid-magazinele-online/</link>
+      <guid>https://izz.ro/ai/micii-comercianti-protesteaza-platformei-etsy-isi-inchid-magazinele-online/</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:50 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy">The Guardian</source>
+      <description>Artizanii de pe platforma online își sistează activitatea de Crăciun din cauza noilor reglementări privind inteligența artificială. Vânzătorii se tem că produsele lor vor fi utilizate fără permisiune pentru antrenarea modelelor digitale, riscând să fie copiate.</description>
+    </item>
     <item>
       <title>Hackeri asociați Chinei au accesat rețele guvernamentale americane folosind inteligența artificială</title>
       <link>https://izz.ro/ai/hackeri-asociati-chinei-accesat-retele-guvernamentale-americane-folosind/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://hotnews.ro/sefa-bce-mesaj-pentru-liderii-europeni-in-spatele-usilor-inchise-despre-rolul-neasteptat-al-ai-in-fata-preturilor-mari-la-energie-2415054">HotNews</source>
       <description>Președinta Băncii Centrale Europene le-a transmis liderilor europeni că tehnologiile bazate pe inteligență artificială ajută economia continentului să facă față prețurilor ridicate la energie.</description>
-    </item>
-    <item>
-      <title>Ghid cu șapte metode pentru verificarea corectitudinii răspunsurilor generate de AI</title>
-      <link>https://izz.ro/ai/ghid-sapte-metode-verificarea-corectitudinii-raspunsurilor-generate/</link>
-      <guid>https://izz.ro/ai/ghid-sapte-metode-verificarea-corectitudinii-raspunsurilor-generate/</guid>
-      <pubDate>Thu, 26 Nov 2026 17:10:38 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://cursdeguvernare.ro/cum-poti-sa-verifici-ai-ul-7-metode-ca-sa-testezi-chatbotii.html">Curs de Guvernare</source>
-      <description>Instrumentele de inteligență artificială pot comite erori frecvente în calcule sau texte, motiv pentru care specialiștii recomandă utilizarea a șapte metode practice pentru validarea informațiilor primite.</description>
     </item>
 </channel></rss>
