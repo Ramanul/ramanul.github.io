@@ -1613,6 +1613,24 @@ a.chip:hover { border-color: var(--ink-3); color: var(--ink); }
   color: var(--ink-2); font-size: var(--fs-xs); cursor: pointer;
 }
 .izz-citire button[aria-pressed="true"] { border-color: var(--navy); color: var(--navy); }
+.ranit-form { max-width: var(--measure); margin: var(--sp-20) 0; }
+.ranit-form p { margin: 0 0 var(--sp-12); }
+.ranit-form label { display: inline-block; font-weight: 600; color: var(--ink); margin-bottom: var(--sp-4); }
+.ranit-hint { display: block; font-size: var(--fs-xs); color: var(--ink-2); margin-bottom: var(--sp-4); }
+.ranit-form input, .ranit-form textarea {
+  width: 100%; font: inherit; font-size: max(1rem, 1em); color: var(--ink);
+  background: var(--paper-2); border: 1px solid var(--line-strong); border-radius: var(--radius);
+  padding: var(--sp-8) var(--sp-12); min-height: 48px;
+}
+.ranit-form input[aria-invalid="true"], .ranit-form textarea[aria-invalid="true"] { border-color: var(--danger); }
+.ranit-form button[type="submit"] {
+  font: inherit; font-weight: 700; cursor: pointer; min-height: 48px;
+  padding: var(--sp-8) var(--sp-20); border-radius: var(--radius);
+  background: var(--navy); color: var(--paper-2); border: 1px solid var(--navy);
+}
+.ranit-form button[type="submit"]:disabled { opacity: .65; cursor: wait; }
+.ranit-eroare { color: var(--danger); font-weight: 600; }
+.ranit-ok { color: var(--ok); font-weight: 600; }
 html[data-text="mare"] { font-size: 112.5%; }
 html[data-text="spatiu"] { --lh-body: 1.85; }
 @media print {

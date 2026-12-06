@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 06 Dec 2026 11:53:19 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 20:13:01 +0000</lastBuildDate>
+    <item>
+      <title>Un jurnalist BBC a testat un asistent AI timp de o lună</title>
+      <link>https://izz.ro/ai/jurnalist-bbc-testat-asistent-timp-de-luna/</link>
+      <guid>https://izz.ro/ai/jurnalist-bbc-testat-asistent-timp-de-luna/</guid>
+      <pubDate>Sun, 06 Dec 2026 19:02:35 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://adevarul.ro/stiri-externe/europa/un-jurnalist-bbc-a-testat-un-asistent-ai-timp-de-2576995.html">Adevărul</source>
+      <description>Tristan Redman a folosit un program bazat pe inteligență artificială pentru a-și ușura sarcinile zilnice, însă modul în care asistentul digital a gestionat datele personale ale familiei sale i-a stârnit îngrijorare.</description>
+    </item>
+    <item>
+      <title>OpenAI și Anthropic își sporesc măsurile de securitate contra atacurilor criptografice</title>
+      <link>https://izz.ro/ai/openai-anthropic-isi-sporesc-masurile-securitate-contra-atacurilor-criptografice/</link>
+      <guid>https://izz.ro/ai/openai-anthropic-isi-sporesc-masurile-securitate-contra-atacurilor-criptografice/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:42:50 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.digi24.ro/stiri/sci-tech/lumea-digitala/openai-si-anthropic-anunta-ca-si-intensifica-eforturile-pentru-a-preveni-atacurile-asupra-criptografiei-4067619">Digi24 Extern</source>
+      <description>Companiile OpenAI și Anthropic au anunțat intensificarea protocoalelor de siguranță pentru modelele lor de inteligență artificială, vizând prevenirea utilizării acestora în atacuri cibernetice asupra criptografiei.</description>
+    </item>
     <item>
       <title>Micii comercianți protestează împotriva platformei Etsy și își închid magazinele online înaintea sărbătorilor de iarnă</title>
       <link>https://izz.ro/ai/micii-comercianti-protesteaza-platformei-etsy-isi-inchid-magazinele-online/</link>
@@ -14,6 +32,15 @@
       <category>ai</category>
       <source url="https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy">The Guardian</source>
       <description>Artizanii de pe platforma online își sistează activitatea de Crăciun din cauza noilor reglementări privind inteligența artificială. Vânzătorii se tem că produsele lor vor fi utilizate fără permisiune pentru antrenarea modelelor digitale, riscând să fie copiate.</description>
+    </item>
+    <item>
+      <title>Un matematician de la Anthropic a anunțat demonstrația Ipotezei Riemann cu ajutorul AI</title>
+      <link>https://izz.ro/ai/matematician-anthropic-anuntat-demonstratia-ipotezei-riemann-ajutorul/</link>
+      <guid>https://izz.ro/ai/matematician-anthropic-anuntat-demonstratia-ipotezei-riemann-ajutorul/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.criticarad.ro/ipoteza-riemann-demonstratie-claude-lean/">Critic Arad</source>
+      <description>Levent Alpöge a utilizat sistemul Claude pentru a genera șaptesprezece milioane de linii de cod Lean. Comunitatea matematică a certificat corectitudinea, deși explicația detaliată pentru oameni încă lipsește.</description>
     </item>
     <item>
       <title>Hackeri asociați Chinei au accesat rețele guvernamentale americane folosind inteligența artificială</title>
@@ -77,6 +104,15 @@
       <category>ai</category>
       <source url="https://hotnews.ro/youtube-vrea-sa-impuna-restrictii-pentru-muzica-realizata-cu-ajutorul-ai-solutie-sustinuta-de-marile-case-de-discuri-2423273">HotNews</source>
       <description>Platforma video pregătește un sistem de detecție pentru vocile clonate și ia în calcul tăierea cotelor din abonamente pentru producțiile muzicale sintetice. Decizia vine în contextul presiunilor exercitate de marile case de discuri internaționale.</description>
+    </item>
+    <item>
+      <title>Șefa spionajului britanic cere măsuri urgente împotriva amenințărilor armelor cu inteligență artificială</title>
+      <link>https://izz.ro/ai/sefa-spionajului-britanic-cere-masuri-urgente-amenintarilor-armelor-inteligenta/</link>
+      <guid>https://izz.ro/ai/sefa-spionajului-britanic-cere-masuri-urgente-amenintarilor-armelor-inteligenta/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:45:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-eu-2092-rdf">DW Europe</source>
+      <description>Vorbind la un forum de securitate din Qatar, lidera MI6, Blaise Metreweli, a solicitat acțiuni internaționale rapide și a avertizat că urmează o etapă de perturbări cibernetice ample și complexe la nivel mondial.</description>
     </item>
     <item>
       <title>Un investitor în Anthropic avertizează guvernele că subestimează impactul inteligenței artificiale</title>
@@ -419,41 +455,5 @@
       <category>ai</category>
       <source url="https://stirileprotv.ro/stiri/international/dostoievski-inviat-de-inteligen-a-artificiala-pentru-a-face-propaganda-kremlinului-expert-politic-permanent-la-rt.html">Știrile ProTV</source>
       <description>Postul de televiziune Russia Today utilizează inteligența artificială pentru a genera un avatar virtual al scriitorului clasic Feodor Dostoievski, utilizat ca comentator politic în sprijinul mesajelor de propagandă promovate de Kremlin.</description>
-    </item>
-    <item>
-      <title>Șeful Anthropic, Dario Amodei, respinge afirmațiile că ar susține cedarea liberului arbitru către inteligența artificială</title>
-      <link>https://izz.ro/ai/seful-anthropic-dario-amodei-respinge-afirmatiile-sustine-cedarea-liberului/</link>
-      <guid>https://izz.ro/ai/seful-anthropic-dario-amodei-respinge-afirmatiile-sustine-cedarea-liberului/</guid>
-      <pubDate>Thu, 26 Nov 2026 20:20:20 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.g4media.ro/seful-anthropic-neaga-ca-ar-sustine-renuntarea-oamenilor-la-liberul-arbitru-in-favoarea-ai.html">G4Media</source>
-      <description>Directorul executiv al companiei Anthropic, Dario Amodei, a declarat că acuzațiile privind renunțarea oamenilor la liberul arbitru în favoarea inteligenței artificiale sunt absurde, după ce mai mulți lideri din domeniul tehnologiei i-au criticat poziția.</description>
-    </item>
-    <item>
-      <title>Nvidia este acuzată în justiție de utilizarea unor cărți piratate pentru inteligența artificială</title>
-      <link>https://izz.ro/ai/nvidia-acuzata-justitie-utilizarea-carti-piratate-inteligenta-artificiala/</link>
-      <guid>https://izz.ro/ai/nvidia-acuzata-justitie-utilizarea-carti-piratate-inteligenta-artificiala/</guid>
-      <pubDate>Thu, 26 Nov 2026 19:14:00 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.profit.ro/povesti-cu-profit/it-c/nvidia-acuzata-ca-si-a-antrenat-ai-ul-cu-carti-piratate-23011778?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
-      <description>Mai mulți autori au dat în judecată compania Nvidia, susținând că gigantul tehnologic a folosit volume protejate de drepturi de autor, obținute ilegal prin piraterie, pentru a antrena modelele lingvistice de inteligență artificială.</description>
-    </item>
-    <item>
-      <title>Postul Russia Today a utilizat un avatar generat prin inteligență artificială în locul lui Fiodor Dostoievski pentru propagandă politică</title>
-      <link>https://izz.ro/ai/postul-russia-today-utilizat-avatar-generat-inteligenta-artificiala-locul/</link>
-      <guid>https://izz.ro/ai/postul-russia-today-utilizat-avatar-generat-inteligenta-artificiala-locul/</guid>
-      <pubDate>Thu, 26 Nov 2026 18:47:31 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://hotnews.ro/dostoievski-inviat-cu-ai-la-postul-russia-today-ca-sa-faca-propaganda-kremlinului-2415083">HotNews, Digi24 Extern</source>
-      <description>Postul de televiziune Russia Today a creat o dublură digitală a scriitorului Fiodor Dostoievski folosind inteligența artificială pentru a transmite pozițiile Kremlinului. Scriitorul rus a decedat în anul 1881. Margarita Simonian a anunțat că avatarul lui Dostoievski va fi expert politic permanent la postul Russia Today. Redactorul-șef a prezentat alter ego-ul digital într-un videoclip publicat pe Telegram.</description>
-    </item>
-    <item>
-      <title>Christine Lagarde susține rolul inteligenței artificiale în criza energetică</title>
-      <link>https://izz.ro/ai/christine-lagarde-sustine-rolul-inteligentei-artificiale-criza-energetica/</link>
-      <guid>https://izz.ro/ai/christine-lagarde-sustine-rolul-inteligentei-artificiale-criza-energetica/</guid>
-      <pubDate>Thu, 26 Nov 2026 17:44:15 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://hotnews.ro/sefa-bce-mesaj-pentru-liderii-europeni-in-spatele-usilor-inchise-despre-rolul-neasteptat-al-ai-in-fata-preturilor-mari-la-energie-2415054">HotNews</source>
-      <description>Președinta Băncii Centrale Europene le-a transmis liderilor europeni că tehnologiile bazate pe inteligență artificială ajută economia continentului să facă față prețurilor ridicate la energie.</description>
     </item>
 </channel></rss>

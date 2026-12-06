@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/china/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre China pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 06 Dec 2026 11:52:27 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 20:12:22 +0000</lastBuildDate>
+    <item>
+      <title>Șefa MI6 avertizează asupra riscurilor majore aduse de inteligența artificială</title>
+      <link>https://izz.ro/extern/sefa-mi6-avertizeaza-asupra-riscurilor-majore-aduse-inteligenta-artificiala/</link>
+      <guid>https://izz.ro/extern/sefa-mi6-avertizeaza-asupra-riscurilor-majore-aduse-inteligenta-artificiala/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:44:23 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://cursdeguvernare.ro/sefa-mi6-avertisment-asupra-pericolului-reprezentat-de-inteligenta-artificiala-si-spune-ca-conflictul-cu-rusia-nu-este-inevitabil.html">Curs de Guvernare</source>
+      <description>Șefa serviciului britanic de informații semnalează pericolele majore generate de dezvoltarea inteligenței artificiale și solicită o cooperare strânsă între Occident și China pentru a asigura controlul uman asupra acestei tehnologii.</description>
+    </item>
     <item>
       <title>Uniunea Europeană pregătește un compromis pentru relaxarea țintelor de emisii ale industriei auto</title>
       <link>https://izz.ro/auto/uniunea-europeana-pregateste-compromis-relaxarea-tintelor-emisii-ale-industriei/</link>
@@ -23,6 +32,15 @@
       <category>tech</category>
       <source url="https://www.zf.ro/business-hi-tech/video-scandalul-nvidia-jensen-huang-ceo-ul-gigantului-nvidia-audiere-dura-senatul-sua-unde-alesi-ambele-partide-l-au-acuzat-aroganta-minciuna-vreti-credem-atat-naiv-suparare-credeti-elvis-traieste-23296365">Ziarul Financiar</source>
       <description>Pe 3 decembrie, CEO-ul Nvidia, Jensen Huang, a recunoscut în Senatul SUA contrabanda cu sisteme dotate cu cipuri spre China și o relație cu reprezentanta unui client suspectată de spionaj, fiind contestat de senatori.</description>
+    </item>
+    <item>
+      <title>Avertismentul fostului director Volkswagen privind deprecierea mașinilor electrice chinezești</title>
+      <link>https://izz.ro/auto/avertismentul-fostului-director-volkswagen-privind-deprecierea-masinilor/</link>
+      <guid>https://izz.ro/auto/avertismentul-fostului-director-volkswagen-privind-deprecierea-masinilor/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>auto</category>
+      <source url="https://piataauto.md/Stiri/2026/12/Fostul-sef-VW-ii-atentioneaza-cumparatorii-masini-chinezesti-ca-unele-din-ele-ar-putea-sa-nu-mai-valoreze-nimic-peste-5-ani-dezvaluie-greselile/">Piata Auto MD</source>
+      <description>Industria auto germană traversează o criză structurală profundă, iar oficialii avertizează că unele automobile importate din China și-ar putea pierde valoarea în câțiva ani, afectând planurile de dezvoltare ale constructorilor.</description>
     </item>
     <item>
       <title>China depinde în continuare de procesoarele americane pentru dezvoltarea inteligenței artificiale</title>
@@ -437,23 +455,5 @@
       <category>auto</category>
       <source url="https://www.economica.net/cota-piata-masini-chinezesti-romania-2026_998135.html">Economica</source>
       <description>Vânzările de autoturisme chinezești pe piața românească au depășit media înregistrată la nivelul Uniunii Europene în primele zece luni ale anului 2026.</description>
-    </item>
-    <item>
-      <title>Honor lansează seria 700 cu camere de 200 MP și baterii masive</title>
-      <link>https://izz.ro/tech/honor-lanseaza-seria-700-camere-200-mp-baterii-masive/</link>
-      <guid>https://izz.ro/tech/honor-lanseaza-seria-700-camere-200-mp-baterii-masive/</guid>
-      <pubDate>Mon, 23 Nov 2026 12:10:35 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.connect.ro/2026/11/23/honor-700-700s-lansare-ecran-spate/">Connect.ro</source>
-      <description>Producătorul Honor a prezentat în China smartphone-urile Honor 700 și 700S, dotate cu ecran secundar pe spate, senzor foto principal de 200 MP și acumulatori de 9.000 mAh. Momentan, dispozitivele sunt disponibile doar pe piața chineză.</description>
-    </item>
-    <item>
-      <title>Beijingul critică decizia SUA privind companiile de telecomunicații și amenință cu măsuri de retorsiune</title>
-      <link>https://izz.ro/extern/beijingul-critica-decizia-sua-privind-companiile-telecomunicatii-ameninta/</link>
-      <guid>https://izz.ro/extern/beijingul-critica-decizia-sua-privind-companiile-telecomunicatii-ameninta/</guid>
-      <pubDate>Mon, 23 Nov 2026 11:01:03 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.digi24.ro/stiri/externe/amenintarea-beijingului-dupa-masurile-luate-de-sua-impotriva-companiilor-chineze-4048683">Digi24 Extern</source>
-      <description>Autoritățile chineze acuză Washingtonul de rea-credință după restricționarea accesului operatorilor chinezi la rețeaua telefonică americană și promit că vor adopta măsuri ferme ca răspuns.</description>
     </item>
 </channel></rss>

@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/alba/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Alba pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 06 Dec 2026 11:52:28 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 20:12:22 +0000</lastBuildDate>
+    <item>
+      <title>Vreme mai caldă temporar și ninsori prognozate în județul Alba</title>
+      <link>https://izz.ro/judetean/vreme-mai-calda-temporar-ninsori-prognozate-judetul-alba/</link>
+      <guid>https://izz.ro/judetean/vreme-mai-calda-temporar-ninsori-prognozate-judetul-alba/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:36 +0000</pubDate>
+      <category>judetean</category>
+      <source url="https://alba24.ro/vremea-in-alba-in-saptamana-7-13-decembrie-se-incalzeste-usor-dar-minimele-raman-negative-ninsori-in-weekend-1171485.html">Alba24</source>
+      <description>Prognoza meteo pentru perioada 7-13 decembrie indică o ușoară creștere a temperaturilor până vineri, urmată de o răcire accentuată în weekend, când sunt așteptate ninsori, în special în zonele montane.</description>
+    </item>
     <item>
       <title>Un bărbat din Alba a fost reținut după ce a agresat o femeie în Florești</title>
       <link>https://izz.ro/local/barbat-alba-fost-retinut-dupa-ce-agresat-femeie-floresti/</link>
@@ -446,14 +455,5 @@
       <category>judetean</category>
       <source url="https://alba24.ro/judetul-alba-pe-primul-loc-in-romania-la-scaderea-numarului-de-firme-si-pfa-nou-infiintate-minus-3355-in-2026-1166652.html">Alba24</source>
       <description>Numărul companiilor și PFA-urilor nou-înmatriculate în județul Alba s-a redus cu peste treizeci la sută în primele nouă luni, marcând cel mai slab indicator din România la acest capitol.</description>
-    </item>
-    <item>
-      <title>Județul Alba va fi afectat de temperaturi de până la -5 grade</title>
-      <link>https://izz.ro/local/judetul-alba-va-fi-afectat-de-temperaturi-de-pana-la-5-grade/</link>
-      <guid>https://izz.ro/local/judetul-alba-va-fi-afectat-de-temperaturi-de-pana-la-5-grade/</guid>
-      <pubDate>Sat, 07 Nov 2026 19:00:12 +0000</pubDate>
-      <category>local</category>
-      <source url="https://alba24.ro/vine-frigul-in-alba-temperaturi-de-pana-la-5-grade-in-noaptea-de-sambata-spre-duminica-localitatile-in-care-va-fi-cel-mai-frig-1166610.html">Alba24</source>
-      <description>Meteorologii anunță un episod de frig sever în județul Alba, cu minime de până la -5 grade Celsius în nopțile următoare, cele mai scăzute valori urmând să se înregistreze în zone precum Abrud și Câmpeni.</description>
     </item>
 </channel></rss>
