@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/guvernul-romaniei/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Guvernul României pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 20:18:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 02:15:28 +0000</lastBuildDate>
+    <item>
+      <title>Guvernul alocă SRI încă 16 milioane de lei din fondul de rezervă</title>
+      <link>https://izz.ro/politic/guvernul-aloca-sri-inca-16-milioane-lei-fondul-rezerva/</link>
+      <guid>https://izz.ro/politic/guvernul-aloca-sri-inca-16-milioane-lei-fondul-rezerva/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:10:00 +0000</pubDate>
+      <category>politic</category>
+      <source url="https://www.pandurul.ro/articol/sri-primeste-16-milioane-de-lei-in-plus-de-la-guve_199133.html">Pandurul</source>
+      <description>Executivul a decis suplimentarea bugetului Serviciului Român de Informații cu suma de 16 milioane de lei pentru anul în curs. Banii provin din Fondul de rezervă bugetară și sunt destinați cheltuielilor operaționale și administrative.</description>
+    </item>
     <item>
       <title>Desemnarea unui magistrat într-o funcție de conducere din Guvern stârnește dispute privind legalitatea</title>
       <link>https://izz.ro/politic/desemnarea-magistrat-intr-functie-conducere-guvern-starneste-dispute-privind/</link>
@@ -16,15 +25,6 @@
       <description>Numirea temporară a unui magistrat de legătură într-o poziție cheie din aparatul guvernamental a generat critici în sistemul de justiție. Decizia este contestată de specialiști, care invocă posibile incompatibilități profesionale.</description>
     </item>
     <item>
-      <title>PNL cere Guvernului să anuleze ordonanța de indexare a taxelor locale cu 7,3%</title>
-      <link>https://izz.ro/politic/pnl-cere-guvernului-anuleze-ordonanta-indexare-taxelor-locale-73/</link>
-      <guid>https://izz.ro/politic/pnl-cere-guvernului-anuleze-ordonanta-indexare-taxelor-locale-73/</guid>
-      <pubDate>Sat, 05 Dec 2026 17:44:12 +0000</pubDate>
-      <category>politic</category>
-      <source url="https://szekelyhon.ro/aktualis/a-helyi-adok-inflaciokoveto-emelesenek-visszavonasat-koveteli-a-kormanytol-a-pnl">Székelyhon</source>
-      <description>Partidul Național Liberal solicită revocarea actului normativ adoptat recent de Executiv, act care impune o majorare a impozitelor și taxelor locale cu rata inflației de 7,3% începând cu anul 2027.</description>
-    </item>
-    <item>
       <title>AUR respinge proiectul ordonanței de urgență pentru creșterea impozitelor pe locuințe</title>
       <link>https://izz.ro/politic/aur-respinge-proiectul-ordonantei-urgenta-cresterea-impozitelor-locuinte/</link>
       <guid>https://izz.ro/politic/aur-respinge-proiectul-ordonantei-urgenta-cresterea-impozitelor-locuinte/</guid>
@@ -32,6 +32,15 @@
       <category>politic</category>
       <source url="https://www.economica.net/aur-anunta-ca-se-opune-oug-privind-majorarea-impozitelor-locale_1002170.html">Economica</source>
       <description>Partidul de opoziție a anunțat că nu susține noile măsuri fiscale ale Executivului, susținând că majorarea taxelor pe proprietate reprezintă o povară nejustificată pentru cetățenii care plătesc deja dări consistente din venituri.</description>
+    </item>
+    <item>
+      <title>Primarul din Satu Mare cere Guvernului să renunțe la indexarea automată a taxelor locale</title>
+      <link>https://izz.ro/local/primarul-satu-mare-cere-guvernului-renunte-indexarea-automata-taxelor-locale/</link>
+      <guid>https://izz.ro/local/primarul-satu-mare-cere-guvernului-renunte-indexarea-automata-taxelor-locale/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:16:00 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.presasm.ro/kereskenyi-nemultumit-de-planul-guvernului-privind-impozitele-locale-este-profund-incorect/54610">PresaSM</source>
+      <description>Edilul Kereskényi Gábor critică intenția executivului de a impune corelarea obligatorie a impozitelor municipale cu rata inflației. Acesta susține că primăriile trebuie să își păstreze autonomia de a stabili fiscalitatea locală.</description>
     </item>
     <item>
       <title>Județul Timiș ar putea pierde aproape 30 de comune prin viitoarea reformă administrativă</title>
@@ -446,14 +455,5 @@
       <category>politic</category>
       <source url="https://spotmedia.ro/stiri/opinii-si-analize/comasarea-imposibila-sensul-reformei-si-de-ce-castiga-aur">Spotmedia</source>
       <description>Ministerul Dezvoltării a lansat în dezbatere publică proiectul ordonanței de urgență care vizează comasarea voluntară a unităților administrativ-teritoriale mici, măsură menită să reformeze administrația publică, deși eficiența financiară rămâne incertă.</description>
-    </item>
-    <item>
-      <title>USR acuză Guvernul de întârzierea lucrărilor la Autostrada A7 până la Pașcani</title>
-      <link>https://izz.ro/local/usr-acuza-guvernul-intarzierea-lucrarilor-autostrada-a7-pana-pascani/</link>
-      <guid>https://izz.ro/local/usr-acuza-guvernul-intarzierea-lucrarilor-autostrada-a7-pana-pascani/</guid>
-      <pubDate>Mon, 23 Nov 2026 10:49:21 +0000</pubDate>
-      <category>local</category>
-      <source url="https://economedia.ro/senatorul-usr-marius-bodea-acuza-guvernul-psd-ca-pune-in-pericol-autostrada-pana-la-pascani-nimeni-nu-mai-poate-spune-cand-mergem-pe-autostrada.html">Economedia</source>
-      <description>Senatorul Marius Bodea critică executivul pentru reducerea bugetului Ministerului Transporturilor și avertizează că termenul de finalizare pentru autostrada spre Pașcani este pus în pericol.</description>
     </item>
 </channel></rss>

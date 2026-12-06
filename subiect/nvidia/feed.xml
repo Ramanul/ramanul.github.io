@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 20:18:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 02:15:28 +0000</lastBuildDate>
+    <item>
+      <title>China depinde în continuare de procesoarele americane pentru dezvoltarea inteligenței artificiale</title>
+      <link>https://izz.ro/tech/china-depinde-continuare-procesoarele-americane-dezvoltarea-inteligentei/</link>
+      <guid>https://izz.ro/tech/china-depinde-continuare-procesoarele-americane-dezvoltarea-inteligentei/</guid>
+      <pubDate>Sat, 05 Dec 2026 21:42:12 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.digi24.ro/stiri/externe/mapamond/china-in-cursa-pentru-independenta-tehnologica-de-ce-nu-poate-renunta-inca-la-cipurile-americane-pentru-inteligenta-artificiala-4063737">Digi24 Extern</source>
+      <description>Măsurile restrictive impuse de Statele Unite companiilor precum Nvidia îngreunează demersurile Beijingului spre autonomia tehnologică. În ciuda fondurilor substanțiale investite intern, industria chineză rămâne condiționată de lanțul mondial de producție pentru componentele AI de ultimă generație.</description>
+    </item>
     <item>
       <title>Apropiați ai lui Donald Trump discută posibilitatea susținerii unei proceduri de impeachment</title>
       <link>https://izz.ro/extern/apropiati-donald-trump-discuta-posibilitatea-sustinerii-proceduri-impeachment/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://hotnews.ro/elon-musk-dispus-sa-l-angajeze-pe-seful-demisionar-de-la-nvidia-ar-fi-onoare-2402909">HotNews, Antena 3 CNN</source>
       <description>Elon Musk a afirmat că ar fi o onoare să-l angajeze pe Jensen Huang. Jensen Huang și-a anunțat ulterior demisia din funcția de conducere.</description>
-    </item>
-    <item>
-      <title>Impactul scandalurilor personale ale directorilor generali asupra valorii bursiere a companiilor</title>
-      <link>https://izz.ro/economic/impactul-scandalurilor-personale-ale-directorilor-generali-asupra-valorii/</link>
-      <guid>https://izz.ro/economic/impactul-scandalurilor-personale-ale-directorilor-generali-asupra-valorii/</guid>
-      <pubDate>Thu, 12 Nov 2026 17:31:22 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://economedia.ro/cat-costa-pe-bursa-un-scandal-de-ceo-claudiu-cazacu-xtb-ce-arata-cazurile-nvidia-amazon-google-si-microsoft.html">Economedia</source>
-      <description>Scandalurile personale ale directorilor executivi generează reacții bursiere variabile. În timp ce marile companii tehnologice depășesc ușor volatilitatea, situația de la Nvidia ridică probleme majore de securitate națională, conform analizei XTB.</description>
     </item>
 </channel></rss>

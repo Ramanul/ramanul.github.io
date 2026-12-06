@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/openai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre OpenAI pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 20:18:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 02:15:28 +0000</lastBuildDate>
+    <item>
+      <title>Modele nelansate de inteligență artificială de la OpenAI și Anthropic au descoperit breșe de criptare</title>
+      <link>https://izz.ro/ai/modele-nelansate-inteligenta-artificiala-openai-anthropic-descoperit-brese/</link>
+      <guid>https://izz.ro/ai/modele-nelansate-inteligenta-artificiala-openai-anthropic-descoperit-brese/</guid>
+      <pubDate>Sat, 05 Dec 2026 19:59:25 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://stirileprotv.ro/stiri/actualitate/modelele-nelansate-de-ia-de-la-openai-si-anthropic-au-identificat-probleme-in-sistemele-care-securizeaza-internetul.html">Știrile ProTV</source>
+      <description>Cele două companii de tehnologie au semnalat independent că noile lor sisteme IA au identificat vulnerabilități în protocoalele de securitate destinate protejării traficului și a datelor confidențiale de pe internet.</description>
+    </item>
     <item>
       <title>OpenAI și Anthropic avertizează asupra vulnerabilităților majore de securitate din infrastructura internetului</title>
       <link>https://izz.ro/ai/openai-anthropic-avertizeaza-asupra-vulnerabilitatilor-majore-securitate/</link>
@@ -239,15 +248,6 @@
       <category>ai</category>
       <source url="https://www.profit.ro/romania-conectata/openai-lanseaza-un-nou-model-pentru-securitate-cibernetica-22950944?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Producătorul ChatGPT a dezvoltat un sistem specializat în depistarea vulnerabilităților informatice, conceput să fie mai eficient și mai sigur în utilizarea defensivă împotriva atacurilor.</description>
-    </item>
-    <item>
-      <title>Un model de inteligență artificială OpenAI a descoperit o vulnerabilitate gravă în Ubuntu</title>
-      <link>https://izz.ro/ai/un-model-de-inteligenta-artificiala-openai-a-descoperit-o-vulnerabilitate-grava/</link>
-      <guid>https://izz.ro/ai/un-model-de-inteligenta-artificiala-openai-a-descoperit-o-vulnerabilitate-grava/</guid>
-      <pubDate>Fri, 06 Nov 2026 15:51:57 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/inteligenta-artificiala-descopera-vulnerabilitati-informatice-greu-de-identificat-un-model-openai-a-gasit-o-problema-grava-in-ubuntu.html">Monitorul de Galați</source>
-      <description>Tehnologia AI își dovedește utilitatea în securitatea cibernetică, după ce un model dezvoltat de OpenAI a ajutat la identificarea unei breșe informatice majore în software-ul Ubuntu, capabilă să compromită servere.</description>
     </item>
     <item>
       <title>Volumul căutărilor pe ChatGPT a ajuns la 20% din cel înregistrat de Google</title>

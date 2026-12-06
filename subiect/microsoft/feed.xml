@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 20:18:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 02:15:28 +0000</lastBuildDate>
     <item>
       <title>Microsoft elimină din Windows 11 suportul pentru perifericele USB și Bluetooth vechi</title>
       <link>https://izz.ro/tech/microsoft-elimina-windows-11-suportul-perifericele-usb-bluetooth-vechi/</link>
@@ -14,6 +14,15 @@
       <category>tech</category>
       <source url="https://zonait.ro/drivere-windows-11/">ZonaIT</source>
       <description>Compania Microsoft renunță la driverele învechite pentru porturi USB, accesorii Bluetooth și dispozitive FireWire pentru a bloca atacurile cibernetice asistate de inteligență artificială. Măsura vizează înlăturarea breșelor de securitate din noul sistem de operare.</description>
+    </item>
+    <item>
+      <title>Microsoft a lansat o actualizare DirectX 12 ce integrează tehnologii de procesare neurală</title>
+      <link>https://izz.ro/tech/microsoft-lansat-actualizare-directx-12-integreaza-tehnologii-procesare-neurala/</link>
+      <guid>https://izz.ro/tech/microsoft-lansat-actualizare-directx-12-integreaza-tehnologii-procesare-neurala/</guid>
+      <pubDate>Thu, 03 Dec 2026 10:10:42 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/directx-12-1-621/">ZonaIT</source>
+      <description>Noua versiune a API-ului DirectX 12 oferă dezvoltatorilor de jocuri instrumente avansate de randare neuronală. Tehnologiile incluse în Shader Model 6.10 pot crește de până la zece ori viteza motoarelor grafice moderne.</description>
     </item>
     <item>
       <title>ASUS consideră că 8GB RAM sunt suficienți pentru laptopurile din gama de buget</title>

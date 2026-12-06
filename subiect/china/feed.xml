@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/china/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre China pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 05 Dec 2026 20:18:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 02:15:28 +0000</lastBuildDate>
+    <item>
+      <title>China depinde în continuare de procesoarele americane pentru dezvoltarea inteligenței artificiale</title>
+      <link>https://izz.ro/tech/china-depinde-continuare-procesoarele-americane-dezvoltarea-inteligentei/</link>
+      <guid>https://izz.ro/tech/china-depinde-continuare-procesoarele-americane-dezvoltarea-inteligentei/</guid>
+      <pubDate>Sat, 05 Dec 2026 21:42:12 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.digi24.ro/stiri/externe/mapamond/china-in-cursa-pentru-independenta-tehnologica-de-ce-nu-poate-renunta-inca-la-cipurile-americane-pentru-inteligenta-artificiala-4063737">Digi24 Extern</source>
+      <description>Măsurile restrictive impuse de Statele Unite companiilor precum Nvidia îngreunează demersurile Beijingului spre autonomia tehnologică. În ciuda fondurilor substanțiale investite intern, industria chineză rămâne condiționată de lanțul mondial de producție pentru componentele AI de ultimă generație.</description>
+    </item>
+    <item>
+      <title>Hackeri asociați Chinei au accesat rețele guvernamentale americane folosind inteligența artificială</title>
+      <link>https://izz.ro/ai/hackeri-asociati-chinei-accesat-retele-guvernamentale-americane-folosind/</link>
+      <guid>https://izz.ro/ai/hackeri-asociati-chinei-accesat-retele-guvernamentale-americane-folosind/</guid>
+      <pubDate>Sat, 05 Dec 2026 21:18:24 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://hotnews.ro/sistemele-informatice-ale-mai-multor-agentii-americane-sparte-cu-instrumente-ai-de-hackeri-afiliati-chinei-2423370">HotNews</source>
+      <description>Grupări cibernetice sprijinite de autoritățile de la Beijing au compromis infrastructuri informatice ale agențiilor federale americane, vizând inclusiv date confidențiale din rețelele interne utilizate de CIA și FBI.</description>
+    </item>
     <item>
       <title>Hackerii asociați cu China ar fi folosit instrumentul AI Artex împotriva unor agenții americane</title>
       <link>https://izz.ro/extern/hackerii-asociati-china-folosit-instrumentul-artex-agentii-americane/</link>
@@ -23,6 +41,15 @@
       <category>economic</category>
       <source url="https://www.profit.ro/povesti-cu-profit/energie/infografic-tarile-cu-cele-mai-mari-rezerve-strategice-de-petrol-din-lume-statele-unite-si-japonia-au-consumat-o-treime-pe-fondul-crizei-energetice-generate-de-razboiul-cu-iranul-23028866?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Stocurile strategice de țiței ale Chinei depășesc rezervele cumulate ale marilor puteri economice, în timp ce Statele Unite și Japonia au recurs la utilizarea a aproape o treime din depozite pe fondul conflictelor internaționale.</description>
+    </item>
+    <item>
+      <title>Comisia Europeană pregătește limitarea exporturilor de deșeuri metalice pentru a reduce dependența de China</title>
+      <link>https://izz.ro/extern/comisia-europeana-pregateste-limitarea-exporturilor-deseuri-metalice/</link>
+      <guid>https://izz.ro/extern/comisia-europeana-pregateste-limitarea-exporturilor-deseuri-metalice/</guid>
+      <pubDate>Sat, 05 Dec 2026 08:46:50 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://cursdeguvernare.ro/ue-va-reduce-drastic-exporturile-de-materii-prime-critice-si-deseuri-metalice-pentru-a-combate-dependenta-de-china.html">Curs de Guvernare</source>
+      <description>Executivul comunitar elaborează o nouă reglementare privind economia circulară menită să păstreze materiile prime critice în interiorul blocului comunitar și să sprijine industria europeană în fața concurenței asiatice.</description>
     </item>
     <item>
       <title>Rolls-Royce va decora automobile de lux cu o hârtie imperială chinezească milenară</title>
@@ -68,15 +95,6 @@
       <category>extern</category>
       <source url="https://observatornews.ro/extern/seful-nvidia-umilit-in-senat-dupa-aventura-cu-spioana-chineza-credeti-ca-elvis-inca-traieste-674466.html">Observator</source>
       <description>Directorul executiv al companiei Nvidia, Jensen Huang, a răspuns timp de trei ore întrebărilor din Senatul american. Audierea a vizat suspiciunile privind traficul ilegal de cipuri performante către China și relațiile acestuia cu o suspectă de spionaj.</description>
-    </item>
-    <item>
-      <title>UE vrea să limiteze exportul de deșeuri metalice pentru a reduce dependența de China</title>
-      <link>https://izz.ro/extern/ue-vrea-limiteze-exportul-deseuri-metalice-pentru-reduce-dependenta-china/</link>
-      <guid>https://izz.ro/extern/ue-vrea-limiteze-exportul-deseuri-metalice-pentru-reduce-dependenta-china/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:48:07 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>Comisia Europeană va propune restricționarea exporturilor de fier vechi și deșeuri ce conțin materii prime critice. Măsura face parte din Actul privind Economia Circulară și urmărește păstrarea resurselor strategice pe piața internă a Uniunii.</description>
     </item>
     <item>
       <title>Premierul Olandei critică legea americană privind restricționarea exportului de tehnologie pentru cipuri</title>
@@ -437,23 +455,5 @@
       <category>extern</category>
       <source url="https://www.digi24.ro/stiri/externe/amenintarea-beijingului-dupa-masurile-luate-de-sua-impotriva-companiilor-chineze-4048683">Digi24 Extern</source>
       <description>Autoritățile chineze acuză Washingtonul de rea-credință după restricționarea accesului operatorilor chinezi la rețeaua telefonică americană și promit că vor adopta măsuri ferme ca răspuns.</description>
-    </item>
-    <item>
-      <title>Ministrul britanic al Educației va efectua o vizită oficială în China</title>
-      <link>https://izz.ro/extern/ministrul-britanic-al-educatiei-va-efectua-vizita-oficiala-china/</link>
-      <guid>https://izz.ro/extern/ministrul-britanic-al-educatiei-va-efectua-vizita-oficiala-china/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:01:00 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.politico.eu/article/lucy-powell-promotes-uk-education-in-china-despite-risks/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>Lucy Powell se va deplasa la Beijing pentru a participa la un summit bilateral menit să consolideze cooperarea educațională și universitară dintre Marea Britanie și China după o pauză de nouă ani.</description>
-    </item>
-    <item>
-      <title>Spionajul chinez derulează o operațiune secretă pentru obținerea de tehnologie și cipuri avansate AI</title>
-      <link>https://izz.ro/ai/spionajul-chinez-deruleaza-operatiune-secreta-obtinerea-tehnologie-cipuri/</link>
-      <guid>https://izz.ro/ai/spionajul-chinez-deruleaza-operatiune-secreta-obtinerea-tehnologie-cipuri/</guid>
-      <pubDate>Sun, 22 Nov 2026 18:54:25 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://hotnews.ro/china-a-declansat-o-operatiune-secreta-privind-ai-detalii-2411053">HotNews</source>
-      <description>Serviciile secrete ale Chinei desfășoară o campanie conspirată destinată furnizării de procesoare de inteligență artificială către firmele autohtone. Acțiunea coordonată la nivel înalt urmărește eludarea restricțiilor tehnologice internaționale.</description>
     </item>
 </channel></rss>
