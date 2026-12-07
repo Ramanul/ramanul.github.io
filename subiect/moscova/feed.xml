@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/moscova/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Moscova pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 06 Dec 2026 20:12:22 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 03:02:00 +0000</lastBuildDate>
+    <item>
+      <title>Un avion guvernamental al Statelor Unite a aterizat pe aeroportul din Moscova</title>
+      <link>https://izz.ro/extern/avion-guvernamental-al-statelor-unite-aterizat-aeroportul-moscova/</link>
+      <guid>https://izz.ro/extern/avion-guvernamental-al-statelor-unite-aterizat-aeroportul-moscova/</guid>
+      <pubDate>Sun, 06 Dec 2026 18:37:00 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://observatornews.ro/extern/un-avion-al-departamentului-de-justitie-al-sua-a-aterizat-duminica-la-moscova-fara-a-fi-anuntata-vreo-vizita-674599.html">Observator</source>
+      <description>Datele de monitorizare a zborurilor arată că o aeronavă aparținând Departamentului de Justiție al Statelor Unite a sosit duminică seară în capitala Rusiei, fără ca autoritățile să fi oferit detalii oficiale despre această misiune.</description>
+    </item>
     <item>
       <title>O aeronavă guvernamentală americană a zburat neanunțat la Moscova</title>
       <link>https://izz.ro/extern/aeronava-guvernamentala-americana-zburat-neanuntat-moscova/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://spotmedia.ro/stiri/eveniment/ziua-1724-aproape-1-200-de-drone-au-intrat-in-rusia-moscova-paralizata-inca-o-rafinarie-in-flacari-video-putin-primeste-europa-la-negocieri">Spotmedia, Profit.ro</source>
       <description>O mașină a explodat la Moscova, rezultând rănirea unei persoane. Autoritățile ruse au anunțat interceptarea a aproape 1.200 de drone ucrainene pe teritoriul Rusiei. Volodimir Zelenski a anunțat cel mai mare schimb de prizonieri de război.</description>
-    </item>
-    <item>
-      <title>Tineri reținuți la Moscova pentru înrolare forțată, în timp ce Putin avertizează trupele străine</title>
-      <link>https://izz.ro/extern/tineri-retinuti-moscova-inrolare-fortata-timp-putin-avertizeaza-trupele-straine/</link>
-      <guid>https://izz.ro/extern/tineri-retinuti-moscova-inrolare-fortata-timp-putin-avertizeaza-trupele-straine/</guid>
-      <pubDate>Thu, 12 Nov 2026 19:24:51 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.digi24.ro/stiri/externe/ue/sute-de-tineri-retinuti-la-moscova-si-impinsi-sa-se-inroleze-in-armata-rusa-putin-avertizeaza-ca-trupele-straine-din-ucraina-sunt-ti-4034031">Digi24 Extern</source>
-      <description>Autoritățile ruse au desfășurat o acțiune de recrutare forțată printre tineri, pe fondul deficitului de soldați, iar liderul de la Kremlin a amenințat că orice forță străină în Ucraina va fi atacată.</description>
     </item>
 </channel></rss>

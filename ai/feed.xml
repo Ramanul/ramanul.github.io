@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 06 Dec 2026 20:13:01 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 03:03:09 +0000</lastBuildDate>
+    <item>
+      <title>Consumatorii români evită produsele ale căror reclame folosesc imagini create de inteligența artificială</title>
+      <link>https://izz.ro/ai/consumatorii-romani-evita-produsele-ale-caror-reclame-folosesc-imagini-create/</link>
+      <guid>https://izz.ro/ai/consumatorii-romani-evita-produsele-ale-caror-reclame-folosesc-imagini-create/</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:25 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://adevarul.ro/stiri-interne/societate/romanii-au-inceput-sa-refuze-produsele-promovate-2575809.html">Adevărul</source>
+      <description>Firma care apelează la conținut vizual generat prin tehnologie AI pentru a reduce bugetele de publicitate obține efecte contraproductive, determinând cumpărătorii să respingă mărfurile astfel promovate.</description>
+    </item>
     <item>
       <title>Un jurnalist BBC a testat un asistent AI timp de o lună</title>
       <link>https://izz.ro/ai/jurnalist-bbc-testat-asistent-timp-de-luna/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.politico.eu/article/metas-uk-rollout-for-muse-ai-agent-exposes-it-to-more-liability/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
       <description>Conform noilor termeni stabiliți cu autoritățile de reglementare, gigantul Meta oferă utilizatorilor britanici drepturi mai mari la despăgubiri pentru erorile comise de agentul AI Muse, comparativ cu piața din SUA.</description>
-    </item>
-    <item>
-      <title>Rusia folosește o versiune AI a lui Dostoievski pentru propagandă la televiziunea de stat RT</title>
-      <link>https://izz.ro/ai/rusia-foloseste-versiune-ai-lui-dostoievski-propaganda-televiziunea-stat-rt/</link>
-      <guid>https://izz.ro/ai/rusia-foloseste-versiune-ai-lui-dostoievski-propaganda-televiziunea-stat-rt/</guid>
-      <pubDate>Thu, 26 Nov 2026 21:09:29 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://stirileprotv.ro/stiri/international/dostoievski-inviat-de-inteligen-a-artificiala-pentru-a-face-propaganda-kremlinului-expert-politic-permanent-la-rt.html">Știrile ProTV</source>
-      <description>Postul de televiziune Russia Today utilizează inteligența artificială pentru a genera un avatar virtual al scriitorului clasic Feodor Dostoievski, utilizat ca comentator politic în sprijinul mesajelor de propagandă promovate de Kremlin.</description>
     </item>
 </channel></rss>
