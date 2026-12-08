@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 08 Dec 2026 02:47:30 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 14:21:09 +0000</lastBuildDate>
+    <item>
+      <title>Andi Cristea avertizează că inteligența artificială poate compromite securitatea cibernetică europeană</title>
+      <link>https://izz.ro/ai/andi-cristea-avertizeaza-inteligenta-artificiala-poate-compromite-securitatea/</link>
+      <guid>https://izz.ro/ai/andi-cristea-avertizeaza-inteligenta-artificiala-poate-compromite-securitatea/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:02:05 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://stiridebuzau.ro/inteligenta-artificiala-poate-schimba-regulile-securitatii-digitale-andi-cristea-europa-trebuie-sa-accelereze-tranzitia-catre-o-noua-generatie-de-criptare/">Știri de Buzău</source>
+      <description>Creșterea capabilităților inteligenței artificiale poate vulnerabiliza rapid mecanismele clasice de criptare a datelor, impunând Europei o tranziție accelerată către o nouă generație de securitate cibernetică, avertizează europarlamentarul Andi Cristea.</description>
+    </item>
+    <item>
+      <title>Doi antreprenori români au lansat un server privat de inteligență artificială pentru IMM-uri</title>
+      <link>https://izz.ro/ai/doi-antreprenori-romani-lansat-server-privat-inteligenta-artificiala-imm-uri/</link>
+      <guid>https://izz.ro/ai/doi-antreprenori-romani-lansat-server-privat-inteligenta-artificiala-imm-uri/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:56:31 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://economedia.ro/doi-antreprenori-romani-lanseaza-un-server-ai-privat-pentru-imm-uri-echipamentul-costa-2-299-de-euro-si-poate-functiona-fara-internet.html">Economedia</source>
+      <description>Alex Bărdăhan și Alexandru Bărzoiu au creat LionBox, un server AI conceput pentru firme mici și mijlocii, care costă 2.299 de euro. Dispozitivul funcționează fără conexiune la internet și protejează datele confidențiale ale companiilor.</description>
+    </item>
     <item>
       <title>Uniunea Europeană întâmpină dificultăți în aplicarea legii împotriva imaginilor generate cu inteligența artificială</title>
       <link>https://izz.ro/ai/uniunea-europeana-intampina-dificultati-aplicarea-legii-imaginilor-generate/</link>
@@ -437,23 +455,5 @@
       <category>ai</category>
       <source url="https://hotnews.ro/armata-poloneza-va-utiliza-ai-de-la-compania-americana-palantir-pentru-luarea-deciziilor-militare-2416306">HotNews</source>
       <description>Ministerul Apărării din Polonia a semnat un contract cu firma americană Palantir pentru a furniza un soft AI destinat analizării rapide a datelor militare, identificării amenințărilor și optimizării procesului decizional al comandanților din armată.</description>
-    </item>
-    <item>
-      <title>Agenția Kooperativa 2.0 își redefinește modelul de business privind utilizarea inteligenței artificiale</title>
-      <link>https://izz.ro/ai/agentia-kooperativa-2-0-isi-redefineste-modelul-business-privind-utilizarea/</link>
-      <guid>https://izz.ro/ai/agentia-kooperativa-2-0-isi-redefineste-modelul-business-privind-utilizarea/</guid>
-      <pubDate>Fri, 27 Nov 2026 12:02:18 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://economedia.ro/cine-raspunde-pentru-marketingul-facut-cu-ai-agentia-de-comunicare-kooperativa-2-0-isi-anunta-repozitionarea-si-pune-responsabilitatea-umana-in-centrul-noului-model-de-business-parteneriat.html">Economedia, G4Media</source>
-      <description>Agenția de comunicare Kooperativa 2.0 își repoziționează activitatea prin plasarea responsabilității umane în centrul proiectelor realizate cu inteligență artificială. Noul model operațional introduce reguli clare de utilizare a AI, noi roluri în cadrul echipei și mecanisme de verificare a proiectelor. Noua direcție a fost prezentată de CEO-ul Robert-Nicolae Feraru la conferința SHIFT HAPPENS din 25 noiembrie, desfășurată în Aula Magna a Universității POLITEHNICA din București. Procesul de transformare al agenției a început în iulie 2026, fiind coordonat de Vlad Dulea și beneficiind de consultanța lui Ion Cătuțoiu.</description>
-    </item>
-    <item>
-      <title>Neuralink obține aprobarea în SUA pentru studiul unui implant cerebral</title>
-      <link>https://izz.ro/ai/neuralink-obtine-aprobarea-sua-studiul-implant-cerebral/</link>
-      <guid>https://izz.ro/ai/neuralink-obtine-aprobarea-sua-studiul-implant-cerebral/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:55:00 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.antena3.ro/life/stiinta/neuralink-a-primit-aprobare-in-sua-pentru-un-implant-care-conecteaza-creierul-la-computer-812859.html">Antena 3 CNN</source>
-      <description>Compania Neuralink, fondată de Elon Musk, a primit avizul Administrației pentru Alimente și Medicamente din SUA pentru a demara primul studiu clinic pivot privind interfața digitală creier-computer.</description>
     </item>
 </channel></rss>

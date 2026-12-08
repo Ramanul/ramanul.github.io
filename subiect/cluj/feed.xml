@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/cluj/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Cluj pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 08 Dec 2026 02:46:22 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 14:20:13 +0000</lastBuildDate>
+    <item>
+      <title>Un autoturism și un camion au fost implicate într-un accident rutier lângă Jucu</title>
+      <link>https://izz.ro/local/autoturism-camion-implicate-intr-accident-rutier-jucu/</link>
+      <guid>https://izz.ro/local/autoturism-camion-implicate-intr-accident-rutier-jucu/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:15:00 +0000</pubDate>
+      <category>local</category>
+      <source url="https://zcj.ro/eveniment/accident-pe-un-drum-din-cluj-in-apropierea-unei-bariere-la-trecerea-de-cale-ferata-un-autoturism-si-un-camion-implicate--305453.html">Ziua de Cluj</source>
+      <description>Coliziunea s-a produs pe drumul spre platforma industrială Bosch din județul Cluj, în apropierea trecerii la nivel cu calea ferată. Conducătorilor auto li se recomandă să ocolească artera principală afectată de evenimentul rutier.</description>
+    </item>
     <item>
       <title>Selecționata de handbal a Ungariei a obținut o victorie la EHF EURO 2026</title>
       <link>https://izz.ro/sport/selectionata-handbal-ungariei-obtinut-victorie-ehf-euro-2026/</link>
@@ -446,14 +455,5 @@
       <category>judetean</category>
       <source url="https://zcj.ro/economie/productie-de-drone-la-cluj-90-merg-in-ucraina-10-in-romania--304641.html">Ziua de Cluj</source>
       <description>În cadrul programului româno-ucrainean de producție numit Build with Ukraine, 90% din dronele fabricate la Cluj vor fi trimise în Ucraina. Restul de zece procente din producție vor rămâne pentru cererea din România.</description>
-    </item>
-    <item>
-      <title>Clujul ocupă locul al doilea pe țară în clasamentul veniturilor salariale</title>
-      <link>https://izz.ro/judetean/clujul-ocupa-locul-al-doilea-tara-clasamentul-veniturilor-salariale/</link>
-      <guid>https://izz.ro/judetean/clujul-ocupa-locul-al-doilea-tara-clasamentul-veniturilor-salariale/</guid>
-      <pubDate>Fri, 20 Nov 2026 11:43:00 +0000</pubDate>
-      <category>judetean</category>
-      <source url="https://zcj.ro/economie/clujul-pe-locul-doi-in-tara-la-salarii-cati-angajati-are-judetul-si-ce-venituri-incaseaza--304640.html">Ziua de Cluj</source>
-      <description>Județul Cluj se menține pe poziția secundă la nivel național privind nivelul salariului mediu încasat de angajați, reflectând o dinamică economică puternică și un număr ridicat de locuri de muncă active.</description>
     </item>
 </channel></rss>
