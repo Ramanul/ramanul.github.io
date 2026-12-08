@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 07 Dec 2026 12:55:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 02:47:30 +0000</lastBuildDate>
+    <item>
+      <title>Uniunea Europeană întâmpină dificultăți în aplicarea legii împotriva imaginilor generate cu inteligența artificială</title>
+      <link>https://izz.ro/ai/uniunea-europeana-intampina-dificultati-aplicarea-legii-imaginilor-generate/</link>
+      <guid>https://izz.ro/ai/uniunea-europeana-intampina-dificultati-aplicarea-legii-imaginilor-generate/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:41:59 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.politico.eu/article/interdiction-de-denuder-avec-lia-pourquoi-la-loi-europeenne-nest-pas-si-simple-a-appliquer/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
+      <description>Intrarea în vigoare a reglementărilor europene ce interzic generarea de conținut sexual explicit prin inteligență artificială testează capacitatea statelor membre de a monitoriza eficient și de a sancționa abuzurile de pe platformele digitale.</description>
+    </item>
+    <item>
+      <title>Nicușor Dan cere instituțiilor publice desemnarea unui responsabil pentru inteligența artificială</title>
+      <link>https://izz.ro/ai/presedintele-nicusor-dan-cere-desemnarea-responsabil-inteligenta-artificiala/</link>
+      <guid>https://izz.ro/ai/presedintele-nicusor-dan-cere-desemnarea-responsabil-inteligenta-artificiala/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:05:25 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.economica.net/presedintele-nicusor-dan-anunta-revolutia-ai-in-romania-traim-o-noua-era-tehnologica-vrea-un-sef-pentru-inteligenta-artificiala-la-bugetari_1002496.html">Economica, Profit.ro</source>
+      <description>Președintele a precizat că în prezent doar 15% dintre instituțiile publice au un responsabil desemnat pentru acest domeniu. Nicușor Dan a declarat că adoptarea acestei tehnologii este obligatorie pentru a menține competitivitatea și prosperitatea țării. Un studiu desfășurat pe 11.652 de persoane arată că 48% dintre funcționarii publici folosesc inteligența artificială la muncă cel puțin săptămânal.</description>
+    </item>
     <item>
       <title>Consumatorii români evită produsele ale căror reclame folosesc imagini create de inteligența artificială</title>
       <link>https://izz.ro/ai/consumatorii-romani-evita-produsele-ale-caror-reclame-folosesc-imagini-create/</link>
@@ -104,15 +122,6 @@
       <category>ai</category>
       <source url="https://www.g4media.ro/anthropic-si-openai-isi-schimba-agresiv-sistemele-pentru-a-face-fata-provocarilor-ai-pentru-securitatea-online.html">G4Media</source>
       <description>Companiile Anthropic și OpenAI au decis să își devanseze planurile de securitate cibernetică pentru prima jumătate a anului 2027, modificându-și arhitectura de criptare pentru a preveni riscurile generate de progresele rapide ale inteligenței artificiale.</description>
-    </item>
-    <item>
-      <title>YouTube intenționează să excludă de la monetizare piesele muzicale realizate integral cu inteligență artificială</title>
-      <link>https://izz.ro/ai/youtube-intentioneaza-excluda-monetizare-piesele-muzicale-realizate-integral/</link>
-      <guid>https://izz.ro/ai/youtube-intentioneaza-excluda-monetizare-piesele-muzicale-realizate-integral/</guid>
-      <pubDate>Sat, 05 Dec 2026 17:55:51 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://hotnews.ro/youtube-vrea-sa-impuna-restrictii-pentru-muzica-realizata-cu-ajutorul-ai-solutie-sustinuta-de-marile-case-de-discuri-2423273">HotNews</source>
-      <description>Platforma video pregătește un sistem de detecție pentru vocile clonate și ia în calcul tăierea cotelor din abonamente pentru producțiile muzicale sintetice. Decizia vine în contextul presiunilor exercitate de marile case de discuri internaționale.</description>
     </item>
     <item>
       <title>Șefa spionajului britanic cere măsuri urgente împotriva amenințărilor armelor cu inteligență artificială</title>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.antena3.ro/life/stiinta/neuralink-a-primit-aprobare-in-sua-pentru-un-implant-care-conecteaza-creierul-la-computer-812859.html">Antena 3 CNN</source>
       <description>Compania Neuralink, fondată de Elon Musk, a primit avizul Administrației pentru Alimente și Medicamente din SUA pentru a demara primul studiu clinic pivot privind interfața digitală creier-computer.</description>
-    </item>
-    <item>
-      <title>Meta își asumă răspundere sporită pentru asistentul AI în Marea Britanie</title>
-      <link>https://izz.ro/ai/meta-isi-asuma-raspundere-sporita-asistentul-marea-britanie/</link>
-      <guid>https://izz.ro/ai/meta-isi-asuma-raspundere-sporita-asistentul-marea-britanie/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:25:07 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.politico.eu/article/metas-uk-rollout-for-muse-ai-agent-exposes-it-to-more-liability/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>Conform noilor termeni stabiliți cu autoritățile de reglementare, gigantul Meta oferă utilizatorilor britanici drepturi mai mari la despăgubiri pentru erorile comise de agentul AI Muse, comparativ cu piața din SUA.</description>
     </item>
 </channel></rss>

@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 07 Dec 2026 12:54:11 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 02:46:22 +0000</lastBuildDate>
+    <item>
+      <title>Rețele din Asia de Sud-Est ajută China să ocolească sancțiunile americane privind cipurile AI</title>
+      <link>https://izz.ro/tech/retele-asia-sud-est-ajuta-china-ocoleasca-sanctiunile-americane-privind-cipurile/</link>
+      <guid>https://izz.ro/tech/retele-asia-sud-est-ajuta-china-ocoleasca-sanctiunile-americane-privind-cipurile/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:55:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.antena3.ro/externe/scandalul-nvidia-scoate-la-iveala-reteaua-prin-care-china-ocoleste-sanctiunile-sua-pe-cipuri-ai-cine-o-finanteaza-813978.html">Antena 3 CNN</source>
+      <description>Restricțiile impuse de Statele Unite pentru accesul Chinei la tehnologia Nvidia au dus la mutarea centrelor de calcul în țări precum Malaezia, Singapore, Indonezia și Thailanda, care sprijină indirect infrastructura chineză de inteligență artificială.</description>
+    </item>
     <item>
       <title>Directorul Nvidia, Jensen Huang, audiat în Senatul SUA despre contrabanda cu cipuri spre China</title>
       <link>https://izz.ro/tech/directorul-nvidia-jensen-huang-audiat-senatul-sua-despre-contrabanda-cipuri/</link>
@@ -446,14 +455,5 @@
       <category>economic</category>
       <source url="https://economedia.ro/cat-costa-pe-bursa-un-scandal-de-ceo-claudiu-cazacu-xtb-ce-arata-cazurile-nvidia-amazon-google-si-microsoft.html">Economedia</source>
       <description>Scandalurile personale ale directorilor executivi generează reacții bursiere variabile. În timp ce marile companii tehnologice depășesc ușor volatilitatea, situația de la Nvidia ridică probleme majore de securitate națională, conform analizei XTB.</description>
-    </item>
-    <item>
-      <title>Jensen Huang a demisionat din funcția de la conducerea NVIDIA</title>
-      <link>https://izz.ro/tech/jensen-huang-demisionat-conducerea-nvidia-urma-scandal/</link>
-      <guid>https://izz.ro/tech/jensen-huang-demisionat-conducerea-nvidia-urma-scandal/</guid>
-      <pubDate>Thu, 12 Nov 2026 14:55:23 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.tion.ro/mapamond/jensen-huang-demisioneaza-din-functia-de-ceo-al-nvidia-dupa-scandalul-amoros-cu-implicatii-de-spionaj-2389059/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator">Timiș Online, Digi24 Extern, Profit.ro, ZonaIT, Dobrogea Online, Connect.ro</source>
-      <description>Demisia a survenit în contextul unor informații privind presupuse relații extraconjugale cu o femeie suspectată de spionaj.</description>
     </item>
 </channel></rss>

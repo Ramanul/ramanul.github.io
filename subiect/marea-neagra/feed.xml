@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Marea Neagra — IZZ.ro</title>
+  <title>Marea Neagră — IZZ.ro</title>
   <link>https://izz.ro/subiect/marea-neagra/</link>
   <atom:link href="https://izz.ro/subiect/marea-neagra/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Marea Neagra pe IZZ.ro</description>
+  <description>Știri despre Marea Neagră pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 07 Dec 2026 12:54:11 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 02:46:22 +0000</lastBuildDate>
+    <item>
+      <title>Exporturile de cereale ale Rusiei ar putea scădea cu zece milioane de tone până în 2026</title>
+      <link>https://izz.ro/economic/exporturile-cereale-ale-rusiei-putea-scadea-zece-milioane-tone-pana-2026/</link>
+      <guid>https://izz.ro/economic/exporturile-cereale-ale-rusiei-putea-scadea-zece-milioane-tone-pana-2026/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:03:03 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://focuspress.ro/rusia-pierde-teren-pe-frontul-cerealelor-romania-ar-putea-castiga-din-blocajul-exporturilor-de-la-marea-neagra-882f1c791/">FocusPress</source>
+      <description>Din cauza restricțiilor de navigație din Marea Neagră și Marea Azov, exporturile de cereale ale Rusiei ar putea scădea cu zece milioane de tone în 2026, oferind României oportunitatea de a câștiga cota de piață.</description>
+    </item>
     <item>
       <title>Studiul de fezabilitate pentru cablul submarin HVDC România-Georgia a fost finalizat</title>
       <link>https://izz.ro/economic/studiul-fezabilitate-cablul-submarin-hvdc-romania-georgia-fost-finalizat/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.monitoruldevrancea.ro/2026/11/11/universitatea-dunarea-de-jos-din-galati-partener-in-proiectul-european-danubina-pentru-reducerea-poluarii-cu-plastic-in-bazinul-dunarii-si-marea-neagra/">Monitorul de Vrancea</source>
       <description>Universitatea „Dunărea de Jos” din Galați s-a alăturat inițiativei europene DANUBINA, finanțată prin programul Orizont Europa. Proiectul urmărește aplicarea unor soluții inteligente pentru prevenirea, monitorizarea și diminuarea deșeurilor din plastic și microplastic în bazinul Dunării și Marea Neagră.</description>
-    </item>
-    <item>
-      <title>Costurile transportului de mărfuri prin Marea Neagră cresc din cauza atacurilor armate</title>
-      <link>https://izz.ro/economic/costurile-transportului-de-marfuri-prin-marea-neagra-cresc-din-cauza-atacurilor/</link>
-      <guid>https://izz.ro/economic/costurile-transportului-de-marfuri-prin-marea-neagra-cresc-din-cauza-atacurilor/</guid>
-      <pubDate>Tue, 10 Nov 2026 17:41:50 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://stirileprotv.ro/stiri/actualitate/consumatorii-resimt-efectele-razboiului-din-marea-neagra-transportul-marfurilor-devine-tot-mai-costisitor.html">Știrile ProTV</source>
-      <description>Tensiunile geopolitice și atacurile repetate din bazinul Mării Negre provoacă scumpirea transportului de marfuri, costuri suplimentare care vor fi suportate în cele din urmă de către cumpărătorii finali.</description>
     </item>
 </channel></rss>

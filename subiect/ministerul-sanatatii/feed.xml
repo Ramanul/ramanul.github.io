@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/ministerul-sanatatii/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Ministerul Sănătății pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 07 Dec 2026 12:54:11 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 02:46:22 +0000</lastBuildDate>
+    <item>
+      <title>Proiect al Ministerului Sănătății pentru reorganizarea și clasificarea spitalelor din România</title>
+      <link>https://izz.ro/sanatate/proiect-al-ministerului-sanatatii-reorganizarea-clasificarea-spitalelor-romania/</link>
+      <guid>https://izz.ro/sanatate/proiect-al-ministerului-sanatatii-reorganizarea-clasificarea-spitalelor-romania/</guid>
+      <pubDate>Mon, 07 Dec 2026 18:52:03 +0000</pubDate>
+      <category>sanatate</category>
+      <source url="https://focuspress.ro/ministrul-sanatatii-anunta-o-reclasificare-a-spitalelor-din-romania-se-introduce-conceptul-de-spital-de-importanta-strategica-7fd29e2e1/">FocusPress, Alba24</source>
+      <description>Ministerul Sănătății a lansat în dezbatere publică un proiect normativ pentru reorganizarea și reclasificarea spitalelor publice. Proiectul propune reducerea numărului de categorii de spitale de la opt la trei și introducerea conceptului de spital de importanță strategică. Spitalele de importanță strategică vor asigura servicii medicale integrate și capacități complexe de diagnostic și tratament. Reforma urmărește simplificarea procedurilor, reducerea transferurilor inutile între unități și facilitarea accesului pacienților la servicii medicale.</description>
+    </item>
+    <item>
+      <title>Inspecție a Ministerului Sănătății la Ambulatoriul Spitalului Județean de Urgență Brașov</title>
+      <link>https://izz.ro/local/inspectie-ministerului-sanatatii-ambulatoriul-spitalului-judetean-urgenta-brasov/</link>
+      <guid>https://izz.ro/local/inspectie-ministerului-sanatatii-ambulatoriul-spitalului-judetean-urgenta-brasov/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:10:06 +0000</pubDate>
+      <category>local</category>
+      <source url="https://newsbv.ro/control-al-ministerului-sanatatii-spitalul-judetean/">News Brașov, MyTex</source>
+      <description>Inspectorii Corpului de Control al Ministerului Sănătății au efectuat verificări la Ambulatoriul de Specialitate al Spitalului Clinic Județean de Urgență Brașov în intervalul 2–4 decembrie.</description>
+    </item>
     <item>
       <title>Poliția și SRI au verificat amenințările cu bombă transmise prin e-mail mai multor instituții publice din România</title>
       <link>https://izz.ro/general/politia-sri-verificat-amenintarile-bomba-transmise-prin-e-mail-mai-multor/</link>
@@ -437,23 +455,5 @@
       <category>sanatate</category>
       <source url="https://newsbv.ro/strategia-nationala-de-digitalizare-in-sanatate/">News Brașov</source>
       <description>Proiectul pentru perioada 2027-2031 propune extinderea telemedicinei, dezvoltarea dosarului electronic al pacientului și simplificarea birocrației medicale pentru a eficientiza sistemul sanitar românesc.</description>
-    </item>
-    <item>
-      <title>Ministerul Sănătății verifică decontările fictive din sistemul medical privat</title>
-      <link>https://izz.ro/sanatate/ministerul-sanatatii-verifica-decontarile-fictive-sistemul-medical-privat/</link>
-      <guid>https://izz.ro/sanatate/ministerul-sanatatii-verifica-decontarile-fictive-sistemul-medical-privat/</guid>
-      <pubDate>Fri, 13 Nov 2026 21:31:00 +0000</pubDate>
-      <category>sanatate</category>
-      <source url="https://www.antena3.ro/politica/rogobete-verifica-decontarile-fictive-si-da-exemplu-o-clinica-ziua-ar-trebui-sa-aiba-36-de-ore-pentru-serviciile-pe-care-le-declara-811134.html">Antena 3 CNN</source>
-      <description>Secretarul de stat Alexandru Rogobete a anunțat controale stricte privind serviciile nerealizate declarate de unitățile sanitare, oferind exemplul unei clinici ale cărei raportări depășesc limita fizică a timpului.</description>
-    </item>
-    <item>
-      <title>Ministerul Sănătății analizează creșterea alocației pentru hrana din spitale</title>
-      <link>https://izz.ro/sanatate/ministerul-sanatatii-analizeaza-cresterea-alocatiei-hrana-spitale/</link>
-      <guid>https://izz.ro/sanatate/ministerul-sanatatii-analizeaza-cresterea-alocatiei-hrana-spitale/</guid>
-      <pubDate>Fri, 13 Nov 2026 20:54:52 +0000</pubDate>
-      <category>sanatate</category>
-      <source url="https://www.digi24.ro/stiri/actualitate/sanatate/alexandru-rogobete-tariful-pentru-hrana-pacientilor-din-spitale-ar-putea-creste-de-anul-viitor-cei-22-de-lei-sunt-depasiti-4036023">Digi24</source>
-      <description>Ministrul Sănătății, Alexandru Rogobete, a anunțat că suma actuală de 22 de lei alocată zilnic pentru hrana pacienților este insuficientă din cauza inflației și ar putea fi majorată începând de anul viitor.</description>
     </item>
 </channel></rss>
