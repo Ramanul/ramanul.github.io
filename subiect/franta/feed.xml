@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/franta/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Franța pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 09 Dec 2026 01:10:11 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 12:17:41 +0000</lastBuildDate>
+    <item>
+      <title>Jurnaliștii francezi au analizat defecțiunile tehnice frecvente ale modelului auto Dacia Duster 2</title>
+      <link>https://izz.ro/auto/jurnalistii-francezi-analizat-defectiunile-tehnice-frecvente-ale-modelului-auto/</link>
+      <guid>https://izz.ro/auto/jurnalistii-francezi-analizat-defectiunile-tehnice-frecvente-ale-modelului-auto/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:07:44 +0000</pubDate>
+      <category>auto</category>
+      <source url="https://www.prosport.ro/alte-sporturi/auto-moto/lista-probleme-tehnice-dacia-duster-2-20585109">ProSport</source>
+      <description>O publicație din Franța a întocmit o listă cu principalele puncte slabe ale SUV-ului românesc de a doua generație, avertizând potențialii cumpărători de mașini rulate asupra defecțiunilor tehnice identificate în exploatare.</description>
+    </item>
     <item>
       <title>Un nou sondaj arată că Marine Le Pen ar putea pierde alegerile din Franța</title>
       <link>https://izz.ro/extern/nou-sondaj-arata-marine-pen-putea-pierde-alegerile-franta/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://www.digi24.ro/stiri/externe/ramasitele-pamantesti-ale-unui-fost-ministru-francez-au-fost-exhumate-pentru-autopsiere-la-47-de-ani-dupa-moartea-demnitarului-4057701">Digi24 Extern</source>
       <description>O unitate specializată din Nanterre a dispus exhumarea osemintelor demnitarului decedat în 1979, sperând ca noile expertize medico-legale să elucideze circumstanțele reale ale morții sale.</description>
-    </item>
-    <item>
-      <title>România are o datorie publică de 59,4% din PIB în clasamentul european</title>
-      <link>https://izz.ro/economic/romania-are-datorie-publica-594-pib-clasamentul-european/</link>
-      <guid>https://izz.ro/economic/romania-are-datorie-publica-594-pib-clasamentul-european/</guid>
-      <pubDate>Sun, 29 Nov 2026 09:10:08 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://vremeanoua.ro/harta-celor-mai-indatorate-tari-europene-pe-ce-loc-se-afla-romania-in-clasament-grecia-si-italia-campioanele-datoriilor-publice/">Vremea Nouă</source>
-      <description>Analiza datoriilor publice din 30 de state europene arată că Grecia și Italia conduc ierarhia cu aproape 141% din PIB, urmate de Franța cu peste 119%. România se situează sub nivelul Germaniei, care are 63,4% din PIB.</description>
     </item>
 </channel></rss>
