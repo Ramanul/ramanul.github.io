@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/comisia-europeana/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Comisia Europeană pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 08 Dec 2026 14:20:13 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 01:10:11 +0000</lastBuildDate>
+    <item>
+      <title>Comisia Europeană este îndemnată să revizuiască proiectul identității digitale din cauza vulnerabilităților de criptare</title>
+      <link>https://izz.ro/tech/comisia-europeana-indemnata-revizuiasca-proiectul-identitatii-digitale-cauza/</link>
+      <guid>https://izz.ro/tech/comisia-europeana-indemnata-revizuiasca-proiectul-identitatii-digitale-cauza/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:37:50 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.politico.eu/article/encryption-crisis-blows-hole-in-europes-digital-id-plans/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
+      <description>Experții cer Comisiei Europene să schimbe standardul de criptare P-256 prevăzut pentru identitatea digitală a blocului comunitar. Noile avansuri din domeniul inteligenței artificiale ar putea compromite securitatea aplicației menite să verifice utilizatorii online.</description>
+    </item>
     <item>
       <title>Comisia Europeană a aprobat finanțarea noului program nuclear al Franței</title>
       <link>https://izz.ro/extern/comisia-europeana-aprobat-finantarea-noului-program-nuclear-al-frantei/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://www.politico.eu/article/eu-court-ruling-commission-cage-ban-farmed-animals/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
       <description>Tribunalul Uniunii Europene urmează să se pronunțe dacă Comisia Europeană a încălcat legislația prin nerespectarea termenului limită din 2023 pentru prezentarea noilor reguli privind eliminarea cuștilor în fermele zootehnice.</description>
-    </item>
-    <item>
-      <title>Comisia Europeană a publicat raportul fiscal pentru statele membre</title>
-      <link>https://izz.ro/extern/comisia-europeana-publicat-raportul-fiscal-statele-membre/</link>
-      <guid>https://izz.ro/extern/comisia-europeana-publicat-raportul-fiscal-statele-membre/</guid>
-      <pubDate>Tue, 24 Nov 2026 18:06:06 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.politico.eu/article/good-bad-france-eu-countries-fiscal-report-cards/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>Bruxelles-ul a avertizat asupra fragilității finanțelor publice din Uniunea Europeană, afectate de tensiunile comerciale globale, conflicte și costurile ridicate ale împrumuturilor. Bulgaria riscă o amendă considerabilă conform noilor evaluări.</description>
     </item>
 </channel></rss>
