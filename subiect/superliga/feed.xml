@@ -1,11 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>SuperLiga — IZZ.ro</title>
+  <title>Superligă — IZZ.ro</title>
   <link>https://izz.ro/subiect/superliga/</link>
   <atom:link href="https://izz.ro/subiect/superliga/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre SuperLiga pe IZZ.ro</description>
+  <description>Știri despre Superligă pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 09 Dec 2026 12:17:41 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 04:08:10 +0000</lastBuildDate>
+    <item>
+      <title>CFR Cluj a transmis poziția oficială a clubului după sancțiunea de depunctare primită</title>
+      <link>https://izz.ro/sport/cfr-cluj-transmis-pozitia-oficiala-clubului-dupa-sanctiunea-depunctare-primita/</link>
+      <guid>https://izz.ro/sport/cfr-cluj-transmis-pozitia-oficiala-clubului-dupa-sanctiunea-depunctare-primita/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 +0000</pubDate>
+      <category>sport</category>
+      <source url="https://zcj.ro/sport/cfr-cluj-comunicat-oficial-dupa-depunctare-care-e-pozitia-oficiala-a-clubului--305538.html">Ziua de Cluj</source>
+      <description>Clubul de fotbal din Superligă a reacționat printr-un comunicat de presă transmis miercuri, după ce a fost penalizat cu scăderea de puncte în clasament. Conducerea echipei își exprimă punctul de vedere referitor la decizia luată împotriva sa.</description>
+    </item>
+    <item>
+      <title>FRF a depunctat echipa CFR Cluj cu 11 puncte din cauza problemelor financiare.</title>
+      <link>https://izz.ro/sport/frf-depunctat-echipa-cfr-cluj-11-puncte-cauza-problemelor-financiare/</link>
+      <guid>https://izz.ro/sport/frf-depunctat-echipa-cfr-cluj-11-puncte-cauza-problemelor-financiare/</guid>
+      <pubDate>Wed, 09 Dec 2026 19:51:12 +0000</pubDate>
+      <category>sport</category>
+      <source url="https://www.g4media.ro/lovitura-pentru-cfr-cluj-feroviarii-au-fost-depunctati-cu-11-puncte-de-frf-si-au-ajuns-la-retrogradare.html">G4Media</source>
+      <description>Comisia de Licențiere din cadrul Federației Române de Fotbal a penalizat clubul din Gruia pentru nerespectarea criteriilor de monitorizare financiară, aruncând echipa aflată în insolvență în zona retrogradării din Superligă.</description>
+    </item>
     <item>
       <title>Ringier Sportal a publicat regulamentul oficial al concursului cu premii în mingi din SuperLigă</title>
       <link>https://izz.ro/discounturi/ringier-sportal-publicat-regulamentul-oficial-al-concursului-premii-mingi/</link>
@@ -437,23 +455,5 @@
       <category>sport</category>
       <source url="https://caon.ro/dorinel-munteanu-a-dezvaluit-ce-ii-lipseste-resitei-pentru-promovarea-in-superliga/2448966/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=dorinel-munteanu-a-dezvaluit-ce-ii-lipseste-resitei-pentru-promovarea-in-superliga">Caon.ro</source>
       <description>Tehnicianul formației CSM Reșița își propune să replice succesul obținut la Oțelul Galați, subliniind că echipa de pe locul 6 are nevoie de transferuri și răbdare pentru a ajunge în SuperLigă.</description>
-    </item>
-    <item>
-      <title>FCSB ocupă doar locul al optulea în Superligă după primele 15 etape desfășurate</title>
-      <link>https://izz.ro/sport/fcsb-ocupa-doar-locul-al-optulea-superliga-dupa-primele-15-etape-desfasurate/</link>
-      <guid>https://izz.ro/sport/fcsb-ocupa-doar-locul-al-optulea-superliga-dupa-primele-15-etape-desfasurate/</guid>
-      <pubDate>Sun, 15 Nov 2026 22:12:59 +0000</pubDate>
-      <category>sport</category>
-      <source url="https://www.sport.ro/liga-1/motivul-real-al-decaderii-fcsb-ului-nu-mai-au-proportia-lucrurilor.html">Sport.ro</source>
-      <description>Echipa de fotbal FCSB trece printr-un parcurs modest în campionat, ajungând pe poziția a opta în clasamentul Superligii la finalul primelor 15 etape ale sezonului actual, stârnind critici din partea specialiștilor din sport.</description>
-    </item>
-    <item>
-      <title>Mihai Stoica a primit oferte din Superliga după despărțirea de FCSB</title>
-      <link>https://izz.ro/sport/mihai-stoica-primit-doua-oferte-superliga-dupa-plecarea-fcsb/</link>
-      <guid>https://izz.ro/sport/mihai-stoica-primit-doua-oferte-superliga-dupa-plecarea-fcsb/</guid>
-      <pubDate>Fri, 13 Nov 2026 15:31:10 +0000</pubDate>
-      <category>sport</category>
-      <source url="https://www.sport.ro/liga-1/doua-oferte-din-superliga-pentru-mm-stoica-le-am-primit-ieri.html">Sport.ro, HotNews</source>
-      <description>Mihai Stoica a primit oferte din Superliga după ce a plecat de la FCSB. Mihai Stoica a precizat că propunerile nu au venit de la cluburile Dinamo și Rapid. Oficialul a menționat că nu ia în calcul o mutare în afara Bucureștiului. Mihai Stoica a declarat că nu se vede lucrând la un alt club din România.</description>
     </item>
 </channel></rss>

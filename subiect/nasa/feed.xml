@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/nasa/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre NASA pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 08 Dec 2026 14:20:13 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 04:08:10 +0000</lastBuildDate>
+    <item>
+      <title>Un model de inteligență artificială a identificat un nou corp ceresc în arhivele NASA</title>
+      <link>https://izz.ro/ai/model-inteligenta-artificiala-identificat-nou-corp-ceresc-arhivele-nasa/</link>
+      <guid>https://izz.ro/ai/model-inteligenta-artificiala-identificat-nou-corp-ceresc-arhivele-nasa/</guid>
+      <pubDate>Wed, 09 Dec 2026 21:04:29 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.libertatea.ro/stiri/inteligenta-artificiala-descoperit-posibila-planeta-pitica-marginea-sistemului-solar-sygjsr1">Libertatea</source>
+      <description>Un algoritm de inteligență artificială a detectat în doar cinci ore un corp ceresc necunoscut cu diametrul de 700-900 kilometri în datele publice ale NASA, descoperirea fiind confirmată ulterior și de cercetătorii de la MIT.</description>
+    </item>
+    <item>
+      <title>Italia va construi primul habitat spațial presurizat destinat astronauților de pe Lună</title>
+      <link>https://izz.ro/tech/italia-va-construi-primul-habitat-spatial-presurizat-destinat-astronautilor-luna/</link>
+      <guid>https://izz.ro/tech/italia-va-construi-primul-habitat-spatial-presurizat-destinat-astronautilor-luna/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:27:10 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.digi24.ro/stiri/sci-tech/prima-locuinta-pentru-oameni-pe-luna-va-fi-construita-in-italia-planul-nasa-pentru-o-baza-de-20-de-miliarde-de-dolari-4072987">Digi24 Extern</source>
+      <description>Agenția spațială americană NASA și guvernul italian au încheiat un acord privind proiectarea unui modul de locuit la Torino. Structura presurizată va fi instalată la polul sudic lunar până în 2032, permițând misiuni de cercetare lungi.</description>
+    </item>
     <item>
       <title>NASA a făcut publice primele fotografii capturate de telescopul spațial Nancy Grace Roman</title>
       <link>https://izz.ro/tech/nasa-facut-publice-primele-fotografii-capturate-telescopul-spatial-nancy-grace/</link>
@@ -104,14 +122,5 @@
       <category>extern</category>
       <source url="https://www.digi24.ro/stiri/externe/sua/nasa-cauta-urmatoarea-generatie-de-astronauti-care-ar-putea-trai-si-lucra-pe-luna-este-un-moment-extraordinar-4026999">Digi24 Extern</source>
       <description>Agenția spațială americană a deschis înscrierile pentru viitorii astronauți care vor locui și munci la viitoarea bază de pe Lună, pregătind totodată primele zboruri umane spre planeta Marte.</description>
-    </item>
-    <item>
-      <title>Concursul internațional NASA Space Apps Challenge revine în București și Cluj</title>
-      <link>https://izz.ro/local/concursul-international-nasa-space-apps-challenge-revine-in-bucuresti-si-cluj/</link>
-      <guid>https://izz.ro/local/concursul-international-nasa-space-apps-challenge-revine-in-bucuresti-si-cluj/</guid>
-      <pubDate>Wed, 04 Nov 2026 09:59:26 +0000</pubDate>
-      <category>local</category>
-      <source url="https://start-up.ro/48-de-ore-pentru-a-transforma-datele-nasa-in-aplicatii-si-jocuri-nasa-space-apps-challenge-revine-la-bucuresti-si-cluj/">Start-up.ro</source>
-      <description>Pasionarii de tehnologie au la dispoziție 48 de ore pentru a transforma datele spațiale furnizate de NASA în aplicații practice, jocuri educative sau soluții utile pentru agricultură și viața astronauților.</description>
     </item>
 </channel></rss>

@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/ministerul-sanatatii/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Ministerul Sănătății pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 09 Dec 2026 12:17:41 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 04:08:10 +0000</lastBuildDate>
+    <item>
+      <title>Sistem digitalizat pentru tratamentele medicale ale românilor în Uniunea Europeană</title>
+      <link>https://izz.ro/sanatate/sistem-digitalizat-tratamentele-medicale-ale-romanilor-uniunea-europeana/</link>
+      <guid>https://izz.ro/sanatate/sistem-digitalizat-tratamentele-medicale-ale-romanilor-uniunea-europeana/</guid>
+      <pubDate>Wed, 09 Dec 2026 19:05:54 +0000</pubDate>
+      <category>sanatate</category>
+      <source url="https://alba24.ro/tratamente-in-ue-pentru-romani-pacientii-vor-putea-merge-la-medic-in-alte-tari-europene-fara-dosare-medicale-in-bagaj-1172054.html">Alba24</source>
+      <description>Ministerul Sănătății implementează o platformă digitală de comunicare între spitalul românesc și cele din alte țări europene, eliminând necesitatea ca pacienții din România să transporte dosarele medicale pe suport de hârtie la consultații externe.</description>
+    </item>
     <item>
       <title>Proiect al Ministerului Sănătății pentru reorganizarea și clasificarea spitalelor din România</title>
       <link>https://izz.ro/sanatate/proiect-al-ministerului-sanatatii-reorganizarea-clasificarea-spitalelor-romania/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.opiniatimisoarei.ro/ministrul-sanatatii-anunta-cand-vor-fi-internati-primii-pacienti-in-centrul-de-mari-arsi-de-la-timisoara/14/11/2026">Opinia Timișoarei</source>
       <description>Ministrul Sănătății, Alexandru Rogobete, a explicat că lipsa fondurilor destinate dotărilor a întârziat cu un an deschiderea Centrului de Mari Arși din Timișoara. Clădirea spitalului este deja finalizată, iar primii pacienți vor fi primiți ulterior.</description>
-    </item>
-    <item>
-      <title>Ministerul Sănătății a lansat în dezbatere Strategia Națională de Digitalizare</title>
-      <link>https://izz.ro/sanatate/ministerul-sanatatii-lansat-dezbatere-strategia-nationala-digitalizare/</link>
-      <guid>https://izz.ro/sanatate/ministerul-sanatatii-lansat-dezbatere-strategia-nationala-digitalizare/</guid>
-      <pubDate>Sat, 14 Nov 2026 05:59:19 +0000</pubDate>
-      <category>sanatate</category>
-      <source url="https://newsbv.ro/strategia-nationala-de-digitalizare-in-sanatate/">News Brașov</source>
-      <description>Proiectul pentru perioada 2027-2031 propune extinderea telemedicinei, dezvoltarea dosarului electronic al pacientului și simplificarea birocrației medicale pentru a eficientiza sistemul sanitar românesc.</description>
     </item>
 </channel></rss>
