@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Târgu-Mureș — IZZ.ro</title>
+  <title>Târgu Mureș — IZZ.ro</title>
   <link>https://izz.ro/subiect/targu-mures/</link>
   <atom:link href="https://izz.ro/subiect/targu-mures/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Târgu-Mureș pe IZZ.ro</description>
+  <description>Știri despre Târgu Mureș pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 10 Dec 2026 04:08:10 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 19:23:21 +0000</lastBuildDate>
+    <item>
+      <title>Specialiștii europeni discută despre hipertensiunea pulmonară la o conferință medicală organizată la Târgu Mureș</title>
+      <link>https://izz.ro/local/specialistii-europeni-discuta-despre-hipertensiunea-pulmonara-la-conferinta/</link>
+      <guid>https://izz.ro/local/specialistii-europeni-discuta-despre-hipertensiunea-pulmonara-la-conferinta/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:30:21 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.zi-de-zi.ro/2026/12/10/hipertensiunea-pulmonara-in-atentia-specialistilor-europeni-reuniti-la-targu-mures/">Zi de Zi</source>
+      <description>Zilele UMFST găzduiesc din 10 decembrie la Târgu Mureș o conferință internațională cu 29 de lectori, dintre care 13 străini, dedicată circulației pulmonare și insuficienței cardiace, vizând extinderea capacității de tratament pentru pacienți începând din 2027.</description>
+    </item>
     <item>
       <title>Preluarea Napolact de către grupul Olympus ridică semne de întrebare asupra a două fabrici locale</title>
       <link>https://izz.ro/local/preluarea-napolact-catre-grupul-olympus-ridica-semne-intrebare-asupra-doua/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.avantaje.ro/articol/un-zambet-frumos-nu-inseamna-doar-dinti-albi-cum-se-planifica-estetica-dentara-in-targu-mures">Avantaje</source>
       <description>O clinică stomatologică din Târgu Mureș subliniază importanța unui echilibru între funcționalitate și aspectul vizual, depășind simplul cadru al retușurilor estetice temporare.</description>
-    </item>
-    <item>
-      <title>Campanie de testare gratuită pentru cancerul de col uterin la Sărmașu</title>
-      <link>https://izz.ro/local/campanie-testare-gratuita-cancerul-col-uterin-sarmasu/</link>
-      <guid>https://izz.ro/local/campanie-testare-gratuita-cancerul-col-uterin-sarmasu/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.zi-de-zi.ro/2026/11/27/testare-gratuita-pentru-depistare-cancerului-de-col-uterin-la-sarmasu-testarea-se-adreseaza-femeilor-cu-varsta-intre-25-si-65-de-ani/">Zi de Zi</source>
-      <description>Primăria Sărmașu și Spitalul Clinic Județean de Urgență Târgu Mureș organizează în decembrie screening medical gratuit pentru femeile cu vârste între 25 și 65 de ani, asigurând inclusiv transportul.</description>
     </item>
 </channel></rss>

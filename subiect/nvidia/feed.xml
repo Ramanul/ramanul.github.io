@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 10 Dec 2026 04:08:10 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 19:23:21 +0000</lastBuildDate>
+    <item>
+      <title>Compania Nvidia ar putea relansa placa video GeForce RTX 3070 Ti pentru pasionații de jocuri</title>
+      <link>https://izz.ro/tech/compania-nvidia-putea-relansa-placa-video-geforce-rtx-3070-ti-pasionatii-jocuri/</link>
+      <guid>https://izz.ro/tech/compania-nvidia-putea-relansa-placa-video-geforce-rtx-3070-ti-pasionatii-jocuri/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:26:37 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/geforce-rtx-3070-ti-relansat/">ZonaIT</source>
+      <description>Zvonurile din industria IT indică posibila reintroducere pe piață a modelului GeForce RTX 3070 Ti, lansat inițial acum 5 ani. Stocurile rămase neutilizate în centrele de date folosite pentru inteligență artificială ar putea ajunge la consumatorii obișnuiți.</description>
+    </item>
+    <item>
+      <title>Nvidia introduce Reflex 2 cu Frame Warp pentru scăderea latenței în jocuri</title>
+      <link>https://izz.ro/tech/nvidia-introduce-reflex-2-frame-warp-scaderea-latentei-jocuri/</link>
+      <guid>https://izz.ro/tech/nvidia-introduce-reflex-2-frame-warp-scaderea-latentei-jocuri/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:52:27 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/nvidia-reflex-2/">ZonaIT, Connect.ro</source>
+      <description>Nvidia a lansat tehnologia Reflex 2 cu Frame Warp, despre care producătorul afirmă că reduce latența sistemului în jocuri cu până la 74%. În testele realizate de Nvidia în jocul The Finals pe o placă video GeForce RTX 5070, latența a scăzut de la 50 ms fără Reflex la 26 ms cu prima generație Reflex și la 13 ms cu Reflex 2.</description>
+    </item>
     <item>
       <title>SUA acuză un om de afaceri chinez de export ilegal de servere Nvidia</title>
       <link>https://izz.ro/tech/sua-acuza-om-afaceri-chinez-export-ilegal-servere-nvidia/</link>
@@ -437,23 +455,5 @@
       <category>tech</category>
       <source url="https://zonait.ro/review-nvidia-dgx-spark/">ZonaIT</source>
       <description>Dispozitivul NVIDIA DGX Spark concentrează puterea de calcul a unui centru de date într-o carcasă portabilă care cântărește doar 1,2 kilograme, continuând inovațiile companiei în inteligența artificială.</description>
-    </item>
-    <item>
-      <title>Noul scandal în jurul Nvidia și serviciilor secrete chineze</title>
-      <link>https://izz.ro/extern/noul-scandal-jurul-nvidia-serviciilor-secrete-chineze/</link>
-      <guid>https://izz.ro/extern/noul-scandal-jurul-nvidia-serviciilor-secrete-chineze/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:47:25 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://adevarul.ro/stiri-externe/sua/scandalul-nvidia-si-influenta-serviciilor-secrete-2571167.html">Adevărul</source>
-      <description>Ministerul Securității Statului din China a atras atenția internațională în urma unui scandal legat de fostul director general al companiei Nvidia și posibile legături cu spionajul.</description>
-    </item>
-    <item>
-      <title>Elon Musk a declarat că ar fi o onoare să-l angajeze pe Jensen Huang</title>
-      <link>https://izz.ro/extern/elon-musk-declarat-fi-onoare-sa-l-angajeze-jensen-huang/</link>
-      <guid>https://izz.ro/extern/elon-musk-declarat-fi-onoare-sa-l-angajeze-jensen-huang/</guid>
-      <pubDate>Thu, 12 Nov 2026 20:49:54 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://hotnews.ro/elon-musk-dispus-sa-l-angajeze-pe-seful-demisionar-de-la-nvidia-ar-fi-onoare-2402909">HotNews, Antena 3 CNN</source>
-      <description>Elon Musk a afirmat că ar fi o onoare să-l angajeze pe Jensen Huang. Jensen Huang și-a anunțat ulterior demisia din funcția de conducere.</description>
     </item>
 </channel></rss>
