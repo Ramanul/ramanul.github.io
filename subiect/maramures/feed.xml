@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/maramures/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Maramureș pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 10 Dec 2026 19:23:21 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 10:20:20 +0000</lastBuildDate>
+    <item>
+      <title>Șoferii din Maramureș sunt avertizați privind ninsorile, lapovița și pericolul de polei pe șosele</title>
+      <link>https://izz.ro/judetean/soferii-maramures-sunt-avertizati-privind-ninsorile-lapovita-pericolul-polei/</link>
+      <guid>https://izz.ro/judetean/soferii-maramures-sunt-avertizati-privind-ninsorile-lapovita-pericolul-polei/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:43:51 +0000</pubDate>
+      <category>judetean</category>
+      <source url="https://www.emaramures.ro/atentie-soferi-precipitatii-mixte-si-risc-de-polei-in-maramures-la-munte-ninsorile-vor-continua/">eMaramureș</source>
+      <description>Condițiile meteorologice nefavorabile au adus ninsori și precipitații mixte în întreg județul Maramureș, însoțite de intensificări ale vântului la munte. Pe DN18, în zona Pasului Gutâi, drumarii intervin cu utilaje speciale pentru a menține circulația în siguranță.</description>
+    </item>
     <item>
       <title>Meteorologii au emis o informare de ninsori și polei pentru nord-vestul țării</title>
       <link>https://izz.ro/local/meteorologii-emis-informare-ninsori-polei-nord-vestul-tarii/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.presasm.ro/foto-un-pod-a-fost-luat-de-ape-in-judetul-vecin-alte-constructii-similare-amenintate-de-viituri/54247">PresaSM</source>
       <description>Nivelul ridicat al apelor provocat de precipitații și topirea zăpezii a dărâmat un pod în comuna Cupșeni din Maramureș, alte căi de comunicație similare fiind în pericol de prăbușire.</description>
-    </item>
-    <item>
-      <title>Un pod provizoriu de un milion de lei a fost distrus de ape în Maramureș</title>
-      <link>https://izz.ro/local/pod-provizoriu-milion-lei-fost-distrus-ape-maramures/</link>
-      <guid>https://izz.ro/local/pod-provizoriu-milion-lei-fost-distrus-ape-maramures/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:53:08 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.emaramures.ro/doua-poduri-provizorii-un-milion-de-lei-din-banii-maramuresenilor-si-o-noapte-de-ploaie-bataie-de-joc-pe-raul-lapus/">eMaramureș</source>
-      <description>Infrastructura rutieră alternativă dintre Coltău și Mocira a cedat după o noapte de ploaie, autoritățile județene fiind criticate dur pentru o investiție costisitoare care nu a rezistat intemperiilor.</description>
     </item>
 </channel></rss>

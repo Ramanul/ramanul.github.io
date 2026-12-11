@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/ministerul-finantelor/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Ministerul Finanțelor pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 10 Dec 2026 19:23:21 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 10:20:20 +0000</lastBuildDate>
+    <item>
+      <title>Partidul DREPT critică intenția Guvernului de a transfera fondurile necheltuite ale ministerelor în rezervă</title>
+      <link>https://izz.ro/politic/partidul-drept-critica-intentia-guvernului-de-transfera-fondurile-necheltuite/</link>
+      <guid>https://izz.ro/politic/partidul-drept-critica-intentia-guvernului-de-transfera-fondurile-necheltuite/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:29:52 +0000</pubDate>
+      <category>politic</category>
+      <source url="https://www.g4media.ro/partidul-drept-acuza-guvernul-ca-vrea-sa-mute-banii-necheltuiti-de-ministere-in-fondul-de-rezerva-fosta-pusculita-a-premierului-ciolacu.html">G4Media</source>
+      <description>Formațiunea politică susține că un proiect de ordonanță de urgență îi va permite premierului să redistribuie banii neutilizați până la sfârșitul anului fără un control parlamentar adecvat, cerând ca măsura să nu fie adoptată.</description>
+    </item>
+    <item>
+      <title>Ministerul Finanțelor estimează că datoria publică a României ar putea atinge 77% din PIB</title>
+      <link>https://izz.ro/economic/ministerul-finantelor-estimeaza-datoria-publica-romaniei-putea-atinge-77-pib/</link>
+      <guid>https://izz.ro/economic/ministerul-finantelor-estimeaza-datoria-publica-romaniei-putea-atinge-77-pib/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:16:22 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://adevarul.ro/economie/datoria-romaniei-poate-ajunge-la-77percent-din-pib-in-2578226.html">Adevărul</source>
+      <description>O prognoză a Ministerului Finanțelor avertizează că datoria națională ar putea ajunge la 77% din produsul intern brut până în 2028. Scenariul negativ presupune o recesiune combinată cu o depreciere a leului și un deficit bugetar scăpat de sub control.</description>
+    </item>
     <item>
       <title>Dispută politică pe majorarea pensiilor între propunerea Finanțelor și indexarea cerută de PSD</title>
       <link>https://izz.ro/politic/disputa-politica-majorarea-pensiilor-intre-propunerea-finantelor-indexarea/</link>
@@ -43,24 +61,6 @@
       <description>Ministerul Finanțelor organizează între 15 și 22 decembrie 2026 o nouă sesiune de emisiuni FIDELIS, oferind dobânzi neimpozabile de până la 7,75% pentru lei. Donatorii de sânge beneficiază de condiții avantajoase și tranșe speciale în cadrul acestui program.</description>
     </item>
     <item>
-      <title>Ministerul Finanțelor permite primăriilor să decidă opțional indexarea impozitelor locale în 2027</title>
-      <link>https://izz.ro/politic/ministerul-finantelor-permite-primariilor-decida-optional-indexarea-impozitelor/</link>
-      <guid>https://izz.ro/politic/ministerul-finantelor-permite-primariilor-decida-optional-indexarea-impozitelor/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:25:33 +0000</pubDate>
-      <category>politic</category>
-      <source url="https://cursdeguvernare.ro/majorarea-impozitelor-locale-ramane-la-latitudinea-primariilor.html">Curs de Guvernare</source>
-      <description>Autoritățile locale vor avea posibilitatea să hotărască la nivel individual dacă vor aplica sau nu ajustarea taxelor locale cu rata inflației în 2027, conform modificărilor pregătite de Ministerul Finanțelor la Codul fiscal.</description>
-    </item>
-    <item>
-      <title>Primăriile vor decide opțional dacă majorează taxele locale cu inflația începând din 2027</title>
-      <link>https://izz.ro/politic/primariile-vor-decide-optional-daca-majoreaza-taxele-locale-inflatia-incepand/</link>
-      <guid>https://izz.ro/politic/primariile-vor-decide-optional-daca-majoreaza-taxele-locale-inflatia-incepand/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:08:10 +0000</pubDate>
-      <category>politic</category>
-      <source url="https://www.tion.ro/romania/taxele-locale-nu-vor-mai-creste-obligatoriu-cu-rata-inflatiei-din-2027-primarii-vor-decide-daca-aplica-majorarea-2402721/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator">Timiș Online</source>
-      <description>Ministerul Finanțelor a modificat Codul fiscal pentru a elimina obligativitatea indexării impozitelor locale cu rata inflației de la 1 ianuarie 2027. Primarii vor avea libertatea administrativă de a hotărî dacă aplică sau nu această creștere a taxelor.</description>
-    </item>
-    <item>
       <title>Decizia de indexare a taxelor locale din 2027 devine opțională pentru primării</title>
       <link>https://izz.ro/economic/decizia-indexare-taxelor-locale-2027-devine-optionala-primarii/</link>
       <guid>https://izz.ro/economic/decizia-indexare-taxelor-locale-2027-devine-optionala-primarii/</guid>
@@ -86,6 +86,15 @@
       <category>politic</category>
       <source url="https://hotnews.ro/sorin-grindeanu-cere-retragerea-ordonanta-de-urgenta-care-duce-la-cresterea-taxelor-locale-ce-i-a-cerut-lui-nazare-2424392">HotNews, Jurnalul Olteniei, Observatorul Prahovean, Ziua de Cluj, Vremea Nouă</source>
       <description>Președintele PSD, Sorin Grindeanu, a cerut retragerea de la publicare și reanalizarea ordonanței referitoare la majorarea taxelor locale. Grindeanu a susținut că indexarea impozitelor locale cu rata inflației trebuie să fie o opțiune la latitudinea primarilor și nu o obligație. Liderul PSD a cerut Ministerului Finanțelor să organizeze consultări cu toate structurile asociative ale administrației locale. Grindeanu a criticat faptul că măsura a fost aprobată vineri în ședința de Guvern fără transparență și fără consultarea primarilor.</description>
+    </item>
+    <item>
+      <title>Ministerul Finanțelor susține că indexarea impozitelor cu rata inflației este o reglementare tehnică</title>
+      <link>https://izz.ro/economic/ministerul-finantelor-sustine-indexarea-impozitelor-rata-inflatiei/</link>
+      <guid>https://izz.ro/economic/ministerul-finantelor-sustine-indexarea-impozitelor-rata-inflatiei/</guid>
+      <pubDate>Fri, 04 Dec 2026 19:09:00 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://www.antena3.ro/actualitate/explicatiile-ministerului-finantelor-pentru-indexarea-impozitelor-cu-rata-inflatiei-masurile-nu-reprezinta-o-noua-majorare-a-taxelor-813780.html">Antena 3 CNN</source>
+      <description>Reprezentanții instituției au explicat că ajustarea taxelor locale în funcție de rata inflației nu reprezintă o nouă majorare a fiscalității, ci constituie o simplă punere în aplicare a unei proceduri tehnice prevăzute de legislație.</description>
     </item>
     <item>
       <title>PSD cere indexarea pensiilor cu 7,3% de la 1 ianuarie și fonduri de la Finanțe</title>
@@ -446,14 +455,5 @@
       <category>economic</category>
       <source url="https://economedia.ro/nazare-romania-poate-evita-retrogradarea-in-categoria-junk-dar-trebuie-sa-construiasca-un-buget-serios-nu-exista-relansare-fara-mentinerea-ratingului.html">Economedia</source>
       <description>Alexandru Nazare afirmă că țintele bugetare și absorbția fondurilor europene sunt esențiale pentru păstrarea calificativului de investiții, în ciuda presiunilor economice actuale.</description>
-    </item>
-    <item>
-      <title>Ministerul Agriculturii propune 60 de milioane de euro pentru fermieri</title>
-      <link>https://izz.ro/economic/ministerul-agriculturii-propune-60-milioane-euro-fermieri/</link>
-      <guid>https://izz.ro/economic/ministerul-agriculturii-propune-60-milioane-euro-fermieri/</guid>
-      <pubDate>Wed, 11 Nov 2026 17:39:43 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://economedia.ro/fermierii-ar-putea-primi-60-de-milioane-de-euro-pentru-compensarea-scumpirii-ingrasamintelor-proiectul-ministerului-agriculturii-a-primit-aviz-favorabil.html">Economedia</source>
-      <description>Un proiect guvernamental de 60 de milioane de euro destinat compensării prețurilor ridicate la îngrășăminte a primit aviz favorabil. Măsura sprijină producătorii agricoli afectați de scumpirile generate de criza din Orientul Mijlociu.</description>
     </item>
 </channel></rss>
