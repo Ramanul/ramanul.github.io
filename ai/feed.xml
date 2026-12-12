@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 12 Dec 2026 04:09:15 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 20:35:40 +0000</lastBuildDate>
+    <item>
+      <title>Președintele Microsoft avertizează că inteligența artificială poate afecta infrastructura critică în două luni</title>
+      <link>https://izz.ro/ai/presedintele-microsoft-avertizeaza-inteligenta-artificiala-poate-afecta/</link>
+      <guid>https://izz.ro/ai/presedintele-microsoft-avertizeaza-inteligenta-artificiala-poate-afecta/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:32:45 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://spotmedia.ro/stiri/magazin-si-stiinta/inteligenta-artificiala-ar-putea-lovi-infrastructura-critica-in-urmatoarele-doua-luni-traim-pe-timp-imprumutat">Spotmedia</source>
+      <description>Brad Smith, președintele Microsoft, susține într-un interviu pentru Fortune că rețelele electrice, de apă și distribuția alimentelor riscă un incident cibernetic legat de AI. Acesta cere atenție pentru pericolele imediate, nu scenariile privind dispariția omenirii.</description>
+    </item>
     <item>
       <title>OpenAI a lansat modelul AI GPT-6.3 Astra, mai eficient și mai ieftin de utilizat</title>
       <link>https://izz.ro/ai/openai-lansat-modelul-gpt-6-3-astra-mai-eficient-mai-ieftin-utilizat/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://economedia.ro/scolile-europene-de-afaceri-risca-sa-ramana-in-urma-sua-si-chinei-in-cursa-inteligentei-artificiale.html">Economedia</source>
       <description>Investițiile reduse și lipsa resurselor tehnologice pun școlile europene de afaceri în dezavantaj față de instituțiile din Statele Unite și China, avertizează decanul Léon Laulusa după plecarea sa la o universitate din Shanghai.</description>
-    </item>
-    <item>
-      <title>Inteligența artificială permite crearea de parteneri virtuali personalizați pentru relații romantice</title>
-      <link>https://izz.ro/ai/inteligenta-artificiala-permite-crearea-parteneri-virtuali-personalizati/</link>
-      <guid>https://izz.ro/ai/inteligenta-artificiala-permite-crearea-parteneri-virtuali-personalizati/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:37:41 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.csid.ro/stiri/p-partenerul-perfect-creat-de-inteligenta-artificiala-vom-ajunge-sa-iubim-personaje-care-nu-exista-ce-se-intampla-cand-iubitul-sau-iubita-poate-fi-programata-dupa-propriile-dorinte-21369546/">CSÎD</source>
-      <description>Aplicațiile bazate pe inteligență artificială le oferă utilizatorilor posibilitatea de a proiecta parteneri virtuali adaptați propriilor preferințe. Acești boți pot purta conversații, oferi suport emoțional și simula o relație afectivă în orice moment.</description>
     </item>
 </channel></rss>
