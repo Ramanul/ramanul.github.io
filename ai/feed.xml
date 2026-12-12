@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 11 Dec 2026 10:21:18 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 04:09:15 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI a lansat modelul AI GPT-6.3 Astra, mai eficient și mai ieftin de utilizat</title>
+      <link>https://izz.ro/ai/openai-lansat-modelul-gpt-6-3-astra-mai-eficient-mai-ieftin-utilizat/</link>
+      <guid>https://izz.ro/ai/openai-lansat-modelul-gpt-6-3-astra-mai-eficient-mai-ieftin-utilizat/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:03:10 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.g4media.ro/openai-a-prezentat-un-nou-model-ai-care-consuma-mai-putine-resurse.html">G4Media</source>
+      <description>Compania americană a prezentat noul sistem de inteligență artificială la mai puțin de o lună de la versiunea precedentă, în contextul dezbaterilor globale privind ritmul rapid al dezvoltării tehnologice.</description>
+    </item>
+    <item>
+      <title>Anthropic lansează agentul AI Claude Duet în peste 150 de țări, fără Europa</title>
+      <link>https://izz.ro/ai/anthropic-lanseaza-agentul-claude-duet-peste-150-tari-europa/</link>
+      <guid>https://izz.ro/ai/anthropic-lanseaza-agentul-claude-duet-peste-150-tari-europa/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:21:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.profit.ro/romania-conectata/anthropic-extinde-disponibilitatea-ai-ului-claude-duet-23047327?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
+      <description>Compania de tehnologie Anthropic a extins accesul la agentul său de inteligență artificială, Claude Duet. Noul instrument software este disponibil acum pentru utilizatorii din peste 150 de state la nivel global, însă piața europeană rămâne deocamdată exclusă.</description>
+    </item>
     <item>
       <title>Meta testează integrarea asistentului Muse AI în aplicația WhatsApp pentru gestionarea automată a mesajelor</title>
       <link>https://izz.ro/ai/meta-testeaza-integrarea-asistentului-muse-aplicatia-whatsapp-gestionarea/</link>
@@ -131,15 +149,6 @@
       <category>ai</category>
       <source url="https://cursdeguvernare.ro/video-cele-mai-socante-afirmatii-ale-lui-elon-musk-despre-viitorul-inteligentei-artificiale-venitul-universal-si-al-banilor.html">Curs de Guvernare</source>
       <description>Într-un podcast recent, fondatorul SpaceX și Tesla a afirmat că omenirea trăiește deja începutul singularității generate de inteligența artificială. El a adăugat că progresul tehnologic va impune venitul de bază universal și va modifica profund noțiunea de bani.</description>
-    </item>
-    <item>
-      <title>Andi Cristea avertizează că inteligența artificială poate compromite securitatea cibernetică europeană</title>
-      <link>https://izz.ro/ai/andi-cristea-avertizeaza-inteligenta-artificiala-poate-compromite-securitatea/</link>
-      <guid>https://izz.ro/ai/andi-cristea-avertizeaza-inteligenta-artificiala-poate-compromite-securitatea/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:02:05 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://stiridebuzau.ro/inteligenta-artificiala-poate-schimba-regulile-securitatii-digitale-andi-cristea-europa-trebuie-sa-accelereze-tranzitia-catre-o-noua-generatie-de-criptare/">Știri de Buzău</source>
-      <description>Creșterea capabilităților inteligenței artificiale poate vulnerabiliza rapid mecanismele clasice de criptare a datelor, impunând Europei o tranziție accelerată către o nouă generație de securitate cibernetică, avertizează europarlamentarul Andi Cristea.</description>
     </item>
     <item>
       <title>Doi antreprenori români au lansat un server privat de inteligență artificială pentru IMM-uri</title>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.csid.ro/stiri/p-partenerul-perfect-creat-de-inteligenta-artificiala-vom-ajunge-sa-iubim-personaje-care-nu-exista-ce-se-intampla-cand-iubitul-sau-iubita-poate-fi-programata-dupa-propriile-dorinte-21369546/">CSÎD</source>
       <description>Aplicațiile bazate pe inteligență artificială le oferă utilizatorilor posibilitatea de a proiecta parteneri virtuali adaptați propriilor preferințe. Acești boți pot purta conversații, oferi suport emoțional și simula o relație afectivă în orice moment.</description>
-    </item>
-    <item>
-      <title>Oficialii britanici avertizează că inteligența artificială a ajuns într-un punct critic de risc</title>
-      <link>https://izz.ro/ai/oficialii-britanici-avertizeaza-inteligenta-artificiala-ajuns-intr-punct-critic/</link>
-      <guid>https://izz.ro/ai/oficialii-britanici-avertizeaza-inteligenta-artificiala-ajuns-intr-punct-critic/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:18:51 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>În Marea Britanie se intensifică apelurile pentru reglementarea inteligenței artificiale, considerată aproape de un prag periculos. Autoritățile de la Londra pregătesc comitete speciale de analiză și reuniuni la nivel înalt privind regulile de siguranță tehnologică.</description>
     </item>
 </channel></rss>

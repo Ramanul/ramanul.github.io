@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anaf/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANAF pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 11 Dec 2026 10:20:20 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 04:08:29 +0000</lastBuildDate>
+    <item>
+      <title>Ministerul Finanțelor a lansat versiunea de testare a noului portal ANAF și a SPV</title>
+      <link>https://izz.ro/economic/ministerul-finantelor-lansat-versiunea-testare-noului-portal-anaf-si-spv/</link>
+      <guid>https://izz.ro/economic/ministerul-finantelor-lansat-versiunea-testare-noului-portal-anaf-si-spv/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:22:10 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://newsbv.ro/anaf-spatiul-privat/">News Brașov</source>
+      <description>Platforma digitală care integrează Spațiul Privat Virtual se află în etapa de testare și urmărește procesarea mai rapidă a solicitărilor. Inițiativa Ministerului Finanțelor marchează debutul modernizării serviciilor fiscale oferite online contribuabililor.</description>
+    </item>
     <item>
       <title>Fiscul pregătește scăderea pragului de monitorizare a averilor mari la 10 milioane de euro</title>
       <link>https://izz.ro/economic/fiscul-pregateste-scaderea-pragului-monitorizare-averilor-mari-10-milioane-euro/</link>
@@ -446,14 +455,5 @@
       <category>economic</category>
       <source url="https://economedia.ro/frauda-fiscala-cu-prejudiciu-de-100-de-milioane-de-lei-gasita-de-anaf-persoanele-vizate-cercetate-si-de-parchet-pentru-inselaciuni-imobiliare-si-spalarea-banilor-apartamentele-dintr-un-complex-r.html">Economedia, Gazeta de Cluj</source>
       <description>Inspectorii au identificat fapte susceptibile de evaziune fiscală, delapidare și spălare a banilor.</description>
-    </item>
-    <item>
-      <title>ANAF a destructurat o rețea de evaziune fiscală cu un prejudiciu de 100 milioane lei</title>
-      <link>https://izz.ro/economic/anaf-destructurat-retea-evaziune-fiscala-prejudiciu-100-milioane-lei/</link>
-      <guid>https://izz.ro/economic/anaf-destructurat-retea-evaziune-fiscala-prejudiciu-100-milioane-lei/</guid>
-      <pubDate>Thu, 12 Nov 2026 10:33:08 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://spotmedia.ro/stiri/eveniment/anaf-a-descoperit-o-frauda-fiscala-de-peste-100-de-milioane-de-lei-opt-firme-si-12-persoane-vizate-intr-un-dosar-de-delapidare-si-spalare-de-bani">Spotmedia</source>
-      <description>Inspectorii Antifraudă au trimis procurorilor un dosar penal ce vizează opt companii și doisprezece indivizi implicați în delapidare, spălare de bani, facturi fictive și rambursări ilegale de TVA.</description>
     </item>
 </channel></rss>
