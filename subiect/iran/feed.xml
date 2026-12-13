@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/iran/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Iran pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 12 Dec 2026 20:34:24 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:19:27 +0000</lastBuildDate>
+    <item>
+      <title>Gruparea teroristă HAYI, activă în Europa, este suspectată de legături cu Iranul</title>
+      <link>https://izz.ro/extern/gruparea-terorista-hayi-activa-europa-suspectata-legaturi-iranul/</link>
+      <guid>https://izz.ro/extern/gruparea-terorista-hayi-activa-europa-suspectata-legaturi-iranul/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:24:00 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-eu-2092-rdf">DW Europe</source>
+      <description>Organizația Harakat Ashab al-Yamin al-Islamiya, cunoscută ca HAYI, este asociată cu incendieri, comploturi cu bombă și atacuri cu armă albă în Europa din luna februarie. Experții consideră că gruparea are legături cu regimul din Iran.</description>
+    </item>
     <item>
       <title>Uniunea Europeană pregătește sancțiuni împotriva Iranului în urma unor atacuri cibernetice</title>
       <link>https://izz.ro/extern/uniunea-europeana-pregateste-sanctiuni-iranului-dupa-atacuri-cibernetice-asupra/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://spotmedia.ro/stiri/eveniment/sua-au-evacuat-avioane-militare-de-la-o-baza-britanica-din-cauza-unei-amenintari-a-iranului">Spotmedia</source>
       <description>Armata Statelor Unite a evacuat aeronave cisternă de la baza RAF Mildenhall din Marea Britanie și le-a transferat în Germania, ca măsură de precauție în urma unor amenințări venite din partea Iranului.</description>
-    </item>
-    <item>
-      <title>Iranul neagă orice implicare în atacul cibernetic asupra Franței</title>
-      <link>https://izz.ro/extern/iranul-neaga-orice-implicare-in-atacul-cibernetic-asupra-frantei/</link>
-      <guid>https://izz.ro/extern/iranul-neaga-orice-implicare-in-atacul-cibernetic-asupra-frantei/</guid>
-      <pubDate>Tue, 10 Nov 2026 15:57:00 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.dw.com/en/iran-denies-role-in-fridge-hack-france-summons-ambassador/a-79910206?maca=en-rss-en-eu-2092-rdf">DW Europe</source>
-      <description>Parisul ia în calcul toate ipotezele după un atac informatic asupra unităților frigorifice din supermarketuri, însă autoritățile iraniene resping ferm acuzațiile privind legăturile cu Garda Revoluționară.</description>
     </item>
 </channel></rss>
