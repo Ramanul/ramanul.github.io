@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/ministerul-energiei/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Ministerul Energiei pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:19:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 01:35:57 +0000</lastBuildDate>
+    <item>
+      <title>CET Progresul a fost oprit din cauza unei defecțiuni, afectând încălzirea în București</title>
+      <link>https://izz.ro/local/cet-progresul-fost-oprit-cauza-defectiuni-afectand-incalzirea-bucuresti/</link>
+      <guid>https://izz.ro/local/cet-progresul-fost-oprit-cauza-defectiuni-afectand-incalzirea-bucuresti/</guid>
+      <pubDate>Sun, 13 Dec 2026 15:14:52 +0000</pubDate>
+      <category>local</category>
+      <source url="https://b365.ro/cet-progresul-a-fost-oprit-de-elcen-mii-de-bucuresteni-au-probleme-cu-apa-calda-si-caldura-termoenergetica-cere-explicatii-companiei-632548/">B365</source>
+      <description>Termoenergetica a anunțat pe 13 decembrie oprirea CET Progresul de către ELCEN și Ministerul Energiei, după o defecțiune tehnică. Mii de bucureșteni sunt afectați de lipsa apei calde și a căldurii, motiv pentru care operatorul cere explicații.</description>
+    </item>
     <item>
       <title>Liberalul Cristian Bușoi părăsește conducerea partidului pentru un post la Energie</title>
       <link>https://izz.ro/politic/liberalul-cristian-busoi-paraseste-conducerea-partidului-post-energie/</link>
@@ -446,14 +455,5 @@
       <category>economic</category>
       <source url="https://economedia.ro/marii-consumatori-de-energie-ar-putea-primi-garantii-de-stat-pentru-a-face-fata-preturilor.html">Economedia</source>
       <description>Autoritățile din România analizează acordarea de garanții de stat producătorilor de energie regenerabilă pentru a asigura livrarea de electricitate ieftină către industria mare, fără a afecta ținta de deficit bugetar.</description>
-    </item>
-    <item>
-      <title>ÎCCJ a respins definitiv recursul Bankwatch privind gazoductul Tuzla – Podișor</title>
-      <link>https://izz.ro/local/iccj-a-respins-definitiv-recursul-bankwatch-privind-gazoductul-tuzla-podisor/</link>
-      <guid>https://izz.ro/local/iccj-a-respins-definitiv-recursul-bankwatch-privind-gazoductul-tuzla-podisor/</guid>
-      <pubDate>Thu, 05 Nov 2026 19:57:46 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.economica.net/victorie-pentru-ministerul-energiei-si-trangaz-in-fata-organizatiei-de-mediu-bankwatch-iccj-a-respins-definitiv-recursul-ong-ului-privind-autorizatia-de-construire-a-gazoductului-tuzla-podisor_992744.html">Economica</source>
-      <description>Înalta Curte de Casație și Justiție a decis definitiv pe 4 noiembrie 2026 să respingă cererea formulată de Asociația Bankwatch România, menținând autorizația de construire pentru proiectul strategic al gazoductului Tuzla – Podișor.</description>
     </item>
 </channel></rss>

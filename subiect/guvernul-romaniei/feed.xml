@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/guvernul-romaniei/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Guvernul României pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:19:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 01:35:57 +0000</lastBuildDate>
+    <item>
+      <title>Guvernul pregătește desființarea Fondului de Contragarantare și menține taxa pe bănci până în 2028</title>
+      <link>https://izz.ro/economic/guvernul-pregateste-desfiintarea-fondului-contragarantare-mentine-taxa-banci/</link>
+      <guid>https://izz.ro/economic/guvernul-pregateste-desfiintarea-fondului-contragarantare-mentine-taxa-banci/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:53:16 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://www.economica.net/ordonanta-trenulet-varianta-2027-schimbari-majore-la-eximbank-apare-un-nou-fond-si-inca-doi-ani-de-taxare-suplimentara-a-bancilor-ce-pregateste-guvernul-pentru-populatie-si-firme_1004528.html">Economica</source>
+      <description>Proiectul ordonanței pentru 2027 transferă portofoliul desființatului Fond de Contragarantare către Eximbank și realocă 500 de milioane de lei de la BID. Totodată, impozitul suplimentar pe cifra de afaceri a băncilor va rămâne valabil până la sfârșitul lui 2028.</description>
+    </item>
     <item>
       <title>Proiectele regionale ale primăriilor asociate vor avea prioritate la finanțările europene</title>
       <link>https://izz.ro/local/proiectele-regionale-ale-primariilor-asociate-vor-avea-prioritate-finantarile/</link>
@@ -446,14 +455,5 @@
       <category>politic</category>
       <source url="https://spotmedia.ro/stiri/eveniment/niculescu-spune-ca-legea-bugetului-pe-2027-va-fi-gata-pana-la-sfarsitul-anului-si-da-asigurari-ca-pensiile-vor-creste-nu-este-un-cadou-este-un-drept">Spotmedia</source>
       <description>Premierul Luca Niculescu a anunțat că Executivul va adopta bugetul de stat până la finalul anului, garantând totodată că pensiile vor fi majorate începând cu 1 ianuarie, în pofida constrângerilor bugetare.</description>
-    </item>
-    <item>
-      <title>Stațiunile balneare cer Guvernului să fie excluse de la comasare</title>
-      <link>https://izz.ro/politic/statiunile-balneare-cer-guvernului-fie-excluse-comasare/</link>
-      <guid>https://izz.ro/politic/statiunile-balneare-cer-guvernului-fie-excluse-comasare/</guid>
-      <pubDate>Wed, 02 Dec 2026 14:01:20 +0000</pubDate>
-      <category>politic</category>
-      <source url="https://www.aradon.ro/aradon-stirile-judetului-arad/s-au-aliat-impotriva-comasarii-statiunilor-2278977/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator">ARADON</source>
-      <description>Reprezentanții stațiunilor balneare din România solicită Executivului ca unitățile administrativ-teritoriale care administrează aceste zone turistice să nu fie comasate în cadrul viitoarei reorganizări teritoriale.</description>
     </item>
 </channel></rss>
