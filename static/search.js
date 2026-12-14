@@ -62,12 +62,14 @@
   // original: marcarea taie din titlul NEPLIAT la pozitiile gasite in cel pliat. Un caracter
   // a carui forma mica are alta lungime (rar, dar exista in Unicode) devine un marcaj care nu
   // se potriveste cu nimic, in loc sa decaleze tot sirul.
-  var PLIERE = { "ă": "a", "â": "a", "î": "i", "ș": "s", "ş": "s", "ț": "t", "ţ": "t" };
+  // PliereNow prin descompunere NFD: orice literă cu diacritice (ă, ș, č, é…)
+  // cade la litera de bază, nu doar cele românești hardcodate — „Baric" îl
+  // găsește pe „Barič" și în modul simplificat, nu doar prin Pagefind.
   function pliaza(s) {
     var rez = "";
     for (var i = 0; i < s.length; i++) {
       var mic = s.charAt(i).toLowerCase();
-      rez += (mic.length === 1 ? (PLIERE[mic] || mic) : "\u0000");
+      rez += (mic.length === 1 ? mic.normalize("NFD").charAt(0) : "\u0000");
     }
     return rez;
   }

@@ -28,16 +28,18 @@
   <link rel="alternate" type="application/rss+xml" title="Corecții IZZ.ro" href="/corectii/feed.xml">
   <link rel="preload" href="/static/fonts/Newsreader-600.ro.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/Inter-400.ro.woff2" as="font" type="font/woff2" crossorigin>
-<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=d1f4eedf">
+<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=ac3689d4">
   <script src="/static/theme.js?v=a85cf26f"></script>
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://izz.ro/#organization", "@type": ["Organization", "NewsMediaOrganization"], "actionableFeedbackPolicy": "https://izz.ro/legal/contact/", "correctionsPolicy": "https://izz.ro/legal/corrections/", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "email": "contact@izz.ro", "logo": {"@id": "https://izz.ro/#logo", "@type": "ImageObject", "height": 512, "url": "https://izz.ro/static/logo.png", "width": 512}, "name": "IZZ.ro", "publishingPrinciples": "https://izz.ro/legal/method/", "url": "https://izz.ro"}, {"@id": "https://izz.ro/#website", "@type": "WebSite", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "inLanguage": "ro", "name": "IZZ.ro", "publisher": {"@id": "https://izz.ro/#organization"}, "url": "https://izz.ro/"}, {"@id": "https://izz.ro/subiect/brasov/#webpage", "@type": "WebPage", "inLanguage": "ro", "isPartOf": {"@id": "https://izz.ro/#website"}, "url": "https://izz.ro/subiect/brasov/"}]}</script>
 <link rel="alternate" type="application/rss+xml" title="Brașov — IZZ.ro" href="/subiect/brasov/feed.xml">  <script defer src="/static/judet.js?v=1bb10b2c"></script>
   <script defer src="/static/pwa.js?v=dfe83b63"></script>
   <script defer src="/static/editorial-updates.js?v=9d2a6457"></script>
+  <script defer src="/static/copiaza-adresa.js?v=c7136551"></script>
   <script defer src="/static/push.js?v=6eff9fac"></script>
 </head>
 <body>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
   <div class="site-header-group">
   <header class="site-header">
     <a class="brand" href="/">
@@ -72,7 +74,7 @@
   <p class="dateline">
     <span class="dateline-date">Luni, 14 decembrie 2026</span>  </p>
 
-  <main>
+  <main id="continut">
     <div id="editorial-copy-status" class="notice" role="status" hidden></div>
   <h1 class="section-title">Subiect: Brașov</h1>
   <p class="follow"><a href="/subiect/brasov/feed.xml">Urmărește acest subiect (RSS) &rarr;</a></p>
@@ -80,6 +82,22 @@
 <a href="/subiect/bucuresti/">București</a> · <a href="/subiect/george-scripcaru/">George Scripcaru</a> · <a href="/subiect/romania/">România</a> · <a href="/subiect/sibiu/">Sibiu</a> · <a href="/subiect/fagaras/">Făgăraș</a> · <a href="/subiect/piata-sfatului/">Piața Sfatului</a></p>
   <p>Aceste conexiuni arată coapariția entităților în relatările disponibile, fără să demonstreze cauzalitate, responsabilitate sau identitatea unor persoane cu același nume.</p>
   <ol class="timeline">
+    <li>
+      <time datetime="2026-12-14T15:55:16+00:00">14 decembrie 2026, 17:55</time>
+      <a href="/local/aeroportul-brasov-va-introduce-curse-charter-spre-praga-2027/">Aeroportul Brașov va introduce curse charter spre Praga în 2027</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T15:26:13+00:00">14 decembrie 2026, 17:26</time>
+      <a href="/local/ratbv-cere-opinia-calatorilor-despre-transportul-public-brasov/">RATBV cere opinia călătorilor despre transportul public din Brașov</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T15:19:34+00:00">14 decembrie 2026, 17:19</time>
+      <a href="/local/familie-brasov-provocat-infestarea-plosnite-trei-scoli/">O familie din Brașov a provocat infestarea cu ploșnițe în trei școli</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T14:26:55+00:00">14 decembrie 2026, 16:26</time>
+      <a href="/local/asociatia-carpaterra-lanseaza-proiect-protejare-mediului-brasov/">Asociația Carpaterra lansează un proiect de protejare a mediului în Brașov</a>
+    </li>
     <li>
       <time datetime="2026-12-13T22:00:00+00:00">14 decembrie 2026, 00:00</time>
       <a href="/local/unsprezece-adolescenti-vrancea-vizitat-academia-fortelor-aeriene-brasov/">Unsprezece adolescenți din Vrancea au vizitat Academia Forțelor Aeriene din Brașov</a>
@@ -459,10 +477,6 @@
     <li>
       <time datetime="2026-12-04T08:00:26+00:00">4 decembrie 2026, 10:00</time>
       <a href="/economic/clientii-electrica-furnizare-contesta-noile-tarife-iau-calcul-trecerea/">Clienții Electrica Furnizare contestă noile tarife și iau în calcul trecerea la Hidroelectrica</a>
-    </li>
-    <li>
-      <time datetime="2026-12-03T16:48:48+00:00">3 decembrie 2026, 18:48</time>
-      <a href="/sport/css-gloria-arad-locul-patru-national-inot/">CSȘ Gloria Arad, locul patru național la înot</a>
     </li>
     <li>
       <time datetime="2026-12-03T15:34:00+00:00">3 decembrie 2026, 17:34</time>
@@ -1259,10 +1273,6 @@
     <li>
       <time datetime="2026-11-12T11:42:47+00:00">12 noiembrie 2026, 13:42</time>
       <a href="/local/ratbv-modifica-programul-liniei-metropolitane-brasov-feldioara/">RATBV modifică programul liniei metropolitane Brașov - Feldioara</a>
-    </li>
-    <li>
-      <time datetime="2026-11-12T11:06:03+00:00">12 noiembrie 2026, 13:06</time>
-      <a href="/local/sofer-brasov-fost-retinut-politistii-harghita/">Un șofer din Brașov a fost reținut de polițiștii din Harghita</a>
     </li>
     <li>
       <time datetime="2026-11-12T10:38:00+00:00">12 noiembrie 2026, 12:38</time>

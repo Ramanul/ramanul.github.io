@@ -28,16 +28,18 @@
   <link rel="alternate" type="application/rss+xml" title="Corecții IZZ.ro" href="/corectii/feed.xml">
   <link rel="preload" href="/static/fonts/Newsreader-600.ro.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/Inter-400.ro.woff2" as="font" type="font/woff2" crossorigin>
-<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=d1f4eedf">
+<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=ac3689d4">
   <script src="/static/theme.js?v=a85cf26f"></script>
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://izz.ro/#organization", "@type": ["Organization", "NewsMediaOrganization"], "actionableFeedbackPolicy": "https://izz.ro/legal/contact/", "correctionsPolicy": "https://izz.ro/legal/corrections/", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "email": "contact@izz.ro", "logo": {"@id": "https://izz.ro/#logo", "@type": "ImageObject", "height": 512, "url": "https://izz.ro/static/logo.png", "width": 512}, "name": "IZZ.ro", "publishingPrinciples": "https://izz.ro/legal/method/", "url": "https://izz.ro"}, {"@id": "https://izz.ro/#website", "@type": "WebSite", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "inLanguage": "ro", "name": "IZZ.ro", "publisher": {"@id": "https://izz.ro/#organization"}, "url": "https://izz.ro/"}, {"@id": "https://izz.ro/subiect/radu-dragusin/#webpage", "@type": "WebPage", "inLanguage": "ro", "isPartOf": {"@id": "https://izz.ro/#website"}, "url": "https://izz.ro/subiect/radu-dragusin/"}]}</script>
 <link rel="alternate" type="application/rss+xml" title="Radu Drăgușin — IZZ.ro" href="/subiect/radu-dragusin/feed.xml">  <script defer src="/static/judet.js?v=1bb10b2c"></script>
   <script defer src="/static/pwa.js?v=dfe83b63"></script>
   <script defer src="/static/editorial-updates.js?v=9d2a6457"></script>
+  <script defer src="/static/copiaza-adresa.js?v=c7136551"></script>
   <script defer src="/static/push.js?v=6eff9fac"></script>
 </head>
 <body>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
   <div class="site-header-group">
   <header class="site-header">
     <a class="brand" href="/">
@@ -72,7 +74,7 @@
   <p class="dateline">
     <span class="dateline-date">Luni, 14 decembrie 2026</span>  </p>
 
-  <main>
+  <main id="continut">
     <div id="editorial-copy-status" class="notice" role="status" hidden></div>
   <h1 class="section-title">Subiect: Radu Drăgușin</h1>
   <figure class="subject-photo">
@@ -81,20 +83,20 @@
   </figure>
   <p class="follow"><a href="/subiect/radu-dragusin/feed.xml">Urmărește acest subiect (RSS) &rarr;</a></p>
   <p class="connections">Conexiuni:
-<a href="/subiect/fiorentina/">Fiorentina</a> · <a href="/subiect/juventus/">Juventus</a> · <a href="/subiect/romania/">România</a> · <a href="/subiect/florin-manea/">Florin Manea</a> · <a href="/subiect/serie-a/">Serie A</a> · <a href="/subiect/polonia/">Polonia</a></p>
+<a href="/subiect/fiorentina/">Fiorentina</a> · <a href="/subiect/juventus/">Juventus</a> · <a href="/subiect/romania/">România</a> · <a href="/subiect/serie-a/">Serie A</a> · <a href="/subiect/polonia/">Polonia</a> · <a href="/subiect/massimo-marianella/">Massimo Marianella</a></p>
   <p>Aceste conexiuni arată coapariția entităților în relatările disponibile, fără să demonstreze cauzalitate, responsabilitate sau identitatea unor persoane cu același nume.</p>
   <ol class="timeline">
     <li>
+      <time datetime="2026-12-14T15:56:47+00:00">14 decembrie 2026, 17:56</time>
+      <a href="/sport/david-gea-l-a-criticat-radu-dragusin-ceilalti-jucatori-fiorentina/">David de Gea l-a criticat pe Radu Drăgușin și pe ceilalți jucători de la Fiorentina</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T13:45:00+00:00">14 decembrie 2026, 15:45</time>
+      <a href="/sport/fundasul-radu-dragusin-aproape-transfer-definitiv-fiorentina/">Fundașul Radu Drăgușin este aproape de un transfer definitiv la Fiorentina</a>
+    </li>
+    <li>
       <time datetime="2026-12-07T21:56:57+00:00">7 decembrie 2026, 23:56</time>
       <a href="/sport/radu-dragusin-fost-integralist-victoria-obtinuta-fiorentina-cagliari/">Radu Drăgușin a fost integralist în victoria obținută de Fiorentina cu Cagliari</a>
-    </li>
-    <li>
-      <time datetime="2026-11-29T14:22:09+00:00">29 noiembrie 2026, 16:22</time>
-      <a href="/sport/presa-italia-l-a-criticat-radu-dragusin-dupa-infrangerea-suferita-fiorentina/">Presa din Italia l-a criticat pe Radu Drăgușin după înfrângerea suferită de Fiorentina</a>
-    </li>
-    <li>
-      <time datetime="2026-11-22T13:25:33+00:00">22 noiembrie 2026, 15:25</time>
-      <a href="/sport/florin-manea-anunta-transferul-definitiv-al-radu-dragusin-fiorentina-iminent/">Florin Manea anunță că transferul definitiv al lui Radu Drăgușin la Fiorentina este iminent</a>
     </li>
     <li>
       <time datetime="2026-11-21T17:28:41+00:00">21 noiembrie 2026, 19:28</time>

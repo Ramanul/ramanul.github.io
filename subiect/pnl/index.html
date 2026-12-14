@@ -28,16 +28,18 @@
   <link rel="alternate" type="application/rss+xml" title="Corecții IZZ.ro" href="/corectii/feed.xml">
   <link rel="preload" href="/static/fonts/Newsreader-600.ro.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/Inter-400.ro.woff2" as="font" type="font/woff2" crossorigin>
-<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=d1f4eedf">
+<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=ac3689d4">
   <script src="/static/theme.js?v=a85cf26f"></script>
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://izz.ro/#organization", "@type": ["Organization", "NewsMediaOrganization"], "actionableFeedbackPolicy": "https://izz.ro/legal/contact/", "correctionsPolicy": "https://izz.ro/legal/corrections/", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "email": "contact@izz.ro", "logo": {"@id": "https://izz.ro/#logo", "@type": "ImageObject", "height": 512, "url": "https://izz.ro/static/logo.png", "width": 512}, "name": "IZZ.ro", "publishingPrinciples": "https://izz.ro/legal/method/", "url": "https://izz.ro"}, {"@id": "https://izz.ro/#website", "@type": "WebSite", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "inLanguage": "ro", "name": "IZZ.ro", "publisher": {"@id": "https://izz.ro/#organization"}, "url": "https://izz.ro/"}, {"@id": "https://izz.ro/subiect/pnl/#webpage", "@type": "WebPage", "inLanguage": "ro", "isPartOf": {"@id": "https://izz.ro/#website"}, "url": "https://izz.ro/subiect/pnl/"}]}</script>
 <link rel="alternate" type="application/rss+xml" title="PNL — IZZ.ro" href="/subiect/pnl/feed.xml">  <script defer src="/static/judet.js?v=1bb10b2c"></script>
   <script defer src="/static/pwa.js?v=dfe83b63"></script>
   <script defer src="/static/editorial-updates.js?v=9d2a6457"></script>
+  <script defer src="/static/copiaza-adresa.js?v=c7136551"></script>
   <script defer src="/static/push.js?v=6eff9fac"></script>
 </head>
 <body>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
   <div class="site-header-group">
   <header class="site-header">
     <a class="brand" href="/">
@@ -72,7 +74,7 @@
   <p class="dateline">
     <span class="dateline-date">Luni, 14 decembrie 2026</span>  </p>
 
-  <main>
+  <main id="continut">
     <div id="editorial-copy-status" class="notice" role="status" hidden></div>
   <h1 class="section-title">Subiect: PNL</h1>
   <p class="follow"><a href="/subiect/pnl/feed.xml">Urmărește acest subiect (RSS) &rarr;</a></p>
@@ -81,12 +83,36 @@
   <p>Aceste conexiuni arată coapariția entităților în relatările disponibile, fără să demonstreze cauzalitate, responsabilitate sau identitatea unor persoane cu același nume.</p>
   <ol class="timeline">
     <li>
-      <time datetime="2026-12-13T05:00:00+00:00">13 decembrie 2026, 07:00</time>
-      <a href="/local/sapte-comune-cluj-creat-asociatie-transport-public-contestata-local/">Șapte comune din Cluj au creat o asociație de transport public contestată local</a>
+      <time datetime="2026-12-14T16:02:31+00:00">14 decembrie 2026, 18:02</time>
+      <a href="/politic/parlamentarii-liberali-sanctionati-il-acuza-ilie-bolojan-scindarea-partidului/">Parlamentarii liberali sancționați îl acuză pe Ilie Bolojan de scindarea partidului</a>
     </li>
     <li>
-      <time datetime="2026-12-12T19:10:22+00:00">12 decembrie 2026, 21:10</time>
-      <a href="/politic/presedintele-pnl-ilie-bolojan-discutat-tinerii-liberali-despre-reconstructia/">Președintele PNL Ilie Bolojan a discutat cu tinerii liberali despre reconstrucția și greșelile partidului</a>
+      <time datetime="2026-12-14T15:57:52+00:00">14 decembrie 2026, 17:57</time>
+      <a href="/politic/cei-15-parlamentari-exclusi-grupurile-pnl-declarat-raman-partid/">Cei 15 parlamentari excluși din grupurile PNL au declarat că rămân în partid</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T15:36:15+00:00">14 decembrie 2026, 17:36</time>
+      <a href="/politic/lucian-bode-contesta-excluderea-grupul-parlamentar-pnl/">Lucian Bode contestă excluderea sa din grupul parlamentar PNL</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T15:34:18+00:00">14 decembrie 2026, 17:34</time>
+      <a href="/politic/camera-deputatilor-dezbate-motiunea-simpla-ministrului-agriculturii/">Camera Deputaților dezbate moțiunea simplă împotriva ministrului Agriculturii</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T15:11:42+00:00">14 decembrie 2026, 17:11</time>
+      <a href="/politic/alina-gorghiu-criticat-excluderea-mai-multor-parlamentari-grupul-pnl-al-camerei/">Alina Gorghiu a criticat excluderea mai multor parlamentari din grupul PNL al Camerei Deputaților</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T14:49:30+00:00">14 decembrie 2026, 16:49</time>
+      <a href="/politic/partidul-national-liberal-l-a-exclus-deputatul-ion-iordache-grupul-parlamentar/">Partidul Național Liberal l-a exclus pe deputatul Ion Iordache din grupul parlamentar</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T14:22:07+00:00">14 decembrie 2026, 16:22</time>
+      <a href="/politic/mihail-vestea-sorin-cimpeanu-exclusi-grupul-pnl-senat/">Mihail Veștea și Sorin Cîmpeanu, excluși din grupul PNL din Senat</a>
+    </li>
+    <li>
+      <time datetime="2026-12-13T05:00:00+00:00">13 decembrie 2026, 07:00</time>
+      <a href="/local/sapte-comune-cluj-creat-asociatie-transport-public-contestata-local/">Șapte comune din Cluj au creat o asociație de transport public contestată local</a>
     </li>
     <li>
       <time datetime="2026-12-12T18:45:30+00:00">12 decembrie 2026, 20:45</time>
@@ -185,10 +211,6 @@
       <a href="/politic/dan-motreanu-solicita-clarificari-privind-modul-adopta-deciziile-cadrul/">Dan Motreanu solicită clarificări privind modul în care se adoptă deciziile în cadrul guvernării</a>
     </li>
     <li>
-      <time datetime="2026-12-07T20:33:26+00:00">7 decembrie 2026, 22:33</time>
-      <a href="/politic/senatul-respins-proiectul-privind-stergerea-creditelor-neperformante-garantate/">Senatul a respins proiectul privind ștergerea creditelor neperformante garantate de stat</a>
-    </li>
-    <li>
       <time datetime="2026-12-06T01:00:25+00:00">6 decembrie 2026, 03:00</time>
       <a href="/politic/george-simion-cere-pnl-usr-sustina-motiune-cenzura/">George Simion cere PNL și USR să susțină o moțiune de cenzură</a>
     </li>
@@ -207,10 +229,6 @@
     <li>
       <time datetime="2026-12-05T06:00:00+00:00">5 decembrie 2026, 08:00</time>
       <a href="/local/firma-legata-apropiati-pnl-castigat-contracte-publice-13-milioane-lei/">O firmă legată de apropiați PNL a câștigat contracte publice de 13 milioane lei</a>
-    </li>
-    <li>
-      <time datetime="2026-12-05T05:30:44+00:00">5 decembrie 2026, 07:30</time>
-      <a href="/politic/deputatul-eduard-mititelu-demisionat-partidul-national-liberal/">Deputatul Eduard Mititelu a demisionat din Partidul Național Liberal</a>
     </li>
     <li>
       <time datetime="2026-12-04T18:48:48+00:00">4 decembrie 2026, 20:48</time>

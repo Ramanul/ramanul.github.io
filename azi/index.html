@@ -28,16 +28,18 @@
   <link rel="alternate" type="application/rss+xml" title="Corecții IZZ.ro" href="/corectii/feed.xml">
   <link rel="preload" href="/static/fonts/Newsreader-600.ro.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/Inter-400.ro.woff2" as="font" type="font/woff2" crossorigin>
-<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=d1f4eedf">
+<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=ac3689d4">
   <script src="/static/theme.js?v=a85cf26f"></script>
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://izz.ro/#organization", "@type": ["Organization", "NewsMediaOrganization"], "actionableFeedbackPolicy": "https://izz.ro/legal/contact/", "correctionsPolicy": "https://izz.ro/legal/corrections/", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "email": "contact@izz.ro", "logo": {"@id": "https://izz.ro/#logo", "@type": "ImageObject", "height": 512, "url": "https://izz.ro/static/logo.png", "width": 512}, "name": "IZZ.ro", "publishingPrinciples": "https://izz.ro/legal/method/", "url": "https://izz.ro"}, {"@id": "https://izz.ro/#website", "@type": "WebSite", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "inLanguage": "ro", "name": "IZZ.ro", "publisher": {"@id": "https://izz.ro/#organization"}, "url": "https://izz.ro/"}, {"@id": "https://izz.ro/azi/#webpage", "@type": "WebPage", "inLanguage": "ro", "isPartOf": {"@id": "https://izz.ro/#website"}, "name": "Ce s-a \u00eent\u00e2mplat azi", "url": "https://izz.ro/azi/"}]}</script>
   <script defer src="/static/judet.js?v=1bb10b2c"></script>
   <script defer src="/static/pwa.js?v=dfe83b63"></script>
   <script defer src="/static/editorial-updates.js?v=9d2a6457"></script>
+  <script defer src="/static/copiaza-adresa.js?v=c7136551"></script>
   <script defer src="/static/push.js?v=6eff9fac"></script>
 </head>
 <body>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
   <div class="site-header-group">
   <header class="site-header">
     <a class="brand" href="/">
@@ -72,7 +74,7 @@
   <p class="dateline">
     <span class="dateline-date">Luni, 14 decembrie 2026</span>  </p>
 
-  <main>
+  <main id="continut">
     <div id="editorial-copy-status" class="notice" role="status" hidden></div>
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <a href="/">IZZ.ro</a>
@@ -81,167 +83,167 @@
 </nav>
 <section class="briefing-azi" aria-labelledby="azi-title">
   <h1 class="section-title" id="azi-title">Ce s-a întâmplat azi</h1>
-  <p class="section-intro">Doar titluri deja publicate, linkul către știre și câte surse stau în spate. Nu e un rezumat nou și nu e un e-mail: pagina se reface la fiecare publicare.</p>
+  <p class="section-intro">Doar titluri deja publicate, linkul către știre și câte surse stau în spate. Nu e un rezumat nou și nu e un e-mail: pagina se reface la fiecare publicare. Titlurile sunt generate automat, din sursele arătate pe pagina fiecărei știri.</p>
   <ol>
     <li>
-      <a href="/local/ornamentele-arhitecturale-figura-omului-verde-decoreaza-mai-multe-cladiri/">Ornamentele arhitecturale cu figura Omului Verde decorează mai multe clădiri istorice din București</a>
-      <span>Local · 1 sursă</span>
+      <a href="/extern/liderii-lumii-participa-summitul-g20-gazduit-donald-trump-florida/">Liderii lumii participă la summitul G20 găzduit de Donald Trump în Florida</a>
+      <span>Externe · 1 sursă · Digi24 Extern</span>
     </li>
     <li>
-      <a href="/general/fostul-director-al-gropadin-sustine-starea-drumurilor-s-a-degradat-dupa-plecarea/">Fostul director al Gropadin susține că starea drumurilor s-a degradat după plecarea sa</a>
-      <span>Național · 1 sursă</span>
+      <a href="/politic/parlamentarii-liberali-sanctionati-il-acuza-ilie-bolojan-scindarea-partidului/">Parlamentarii liberali sancționați îl acuză pe Ilie Bolojan de scindarea partidului</a>
+      <span>Politică · 1 sursă · Știrile ProTV</span>
     </li>
     <li>
-      <a href="/extern/polonia-solicita-loc-permanent-g20-sprijinul-sua-opozitia-rusiei/">Polonia solicită un loc permanent în G20, cu sprijinul SUA și opoziția Rusiei</a>
-      <span>Externe · 1 sursă</span>
+      <a href="/sport/jurnalistul-riccardo-trevisani-afirma-inter-milano-cauta-portar-valoare/">Jurnalistul Riccardo Trevisani afirmă că Inter Milano caută un portar de valoare</a>
+      <span>Sport · 1 sursă · FC Inter 1908</span>
     </li>
     <li>
-      <a href="/sport/antrenorul-daniel-pancu-condamna-scandarile-rasiste-ale-suporterilor/">Antrenorul Daniel Pancu condamnă scandările rasiste ale suporterilor dinamoviști din meciul cu Voluntari</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/sport/gigi-becali-sustine-ca-primit-propunere-sapte-milioane-euro-ricardo-padurariu/">Gigi Becali susține că a primit o propunere de șapte milioane de euro pentru Ricardo Pădurariu</a>
+      <span>Sport · 1 sursă · GSP</span>
     </li>
     <li>
-      <a href="/local/euro-ferma-srl-da-judecata-primaria-podu-iloaiei-obligatii-fiscale-63-000-lei/">Euro Ferma SRL dă în judecată Primăria Podu Iloaiei pentru obligații fiscale de 63.000 lei</a>
-      <span>Local · 1 sursă</span>
+      <a href="/sport/stefanita-nanu-comenteaza-situatia-dificila-fotbalistului-alex-dobre-rapid/">Ștefăniță Nanu comentează situația dificilă a fotbalistului Alex Dobre la Rapid</a>
+      <span>Sport · 1 sursă · ProSport</span>
     </li>
     <li>
-      <a href="/local/ieseanca-risca-executarea-silita-credit-neachitat-3-000-lei-ifn/">O ieșeancă riscă executarea silită pentru un credit neachitat de 3.000 de lei la IFN</a>
-      <span>Local · 1 sursă</span>
+      <a href="/general/administratia-nationala-meteorologie-publicat-prognoza-meteo-perioada-14-27/">Administrația Națională de Meteorologie a publicat prognoza meteo pentru perioada 14-27 decembrie</a>
+      <span>Național · 1 sursă · Alba24</span>
     </li>
     <li>
-      <a href="/ai/elevii-studentii-folosesc-tot-mai-des-chatgpt-explicatii-suplimentare-lectii/">Elevii și studenții folosesc tot mai des ChatGPT pentru explicații suplimentare la lecții</a>
-      <span>Inteligență artificială · 1 sursă</span>
+      <a href="/local/scoala-sanitara-postliceala-sanity-bacau-organizat-targ-craciun-caritabil/">Școala Sanitară Postliceală Sanity din Bacău a organizat un Târg de Crăciun caritabil</a>
+      <span>Local · 1 sursă · Desteptarea.ro</span>
     </li>
     <li>
-      <a href="/judetean/viticultorii-ieseni-primesc-aproximativ-5-milioane-lei-apia-pana-finalul-anului/">Viticultorii ieșeni primesc aproximativ 5 milioane de lei de la APIA până la finalul anului</a>
-      <span>Județean · 1 sursă</span>
+      <a href="/lifestyle/editorial-analizeaza-ritmul-accelerat-al-vietii-moderne-trecerea-rapida-timpului/">Un editorial analizează ritmul accelerat al vieții moderne și trecerea rapidă a timpului</a>
+      <span>Lifestyle · 1 sursă · Monitorul de Neamț</span>
     </li>
     <li>
-      <a href="/sport/sportiva-ieseana-mihaela-ciocan-castigat-aurul-jiu-jitsu-ploiesti-dupa-bronzul/">Sportiva ieșeană Mihaela Ciocan a câștigat aurul la Jiu-Jitsu la Ploiești după bronzul mondial</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/sport/adriano-galliani-comentat-despre-presupusul-mesaj-trimis-giancarlo-giorgetti/">Adriano Galliani a comentat despre presupusul mesaj trimis de Giancarlo Giorgetti către Giuseppe Marotta</a>
+      <span>Sport · 1 sursă · FC Inter 1908</span>
     </li>
     <li>
-      <a href="/local/tensiuni-intre-locuitorii-cartierul-iesean-bucium-cauza-punctului-colectare/">Tensiuni între locuitorii din cartierul ieșean Bucium din cauza punctului de colectare a deșeurilor</a>
-      <span>Local · 1 sursă</span>
+      <a href="/local/primaria-cluj-napoca-pus-functiune-noi-instalatii-semaforizare-oras/">Primăria Cluj-Napoca a pus în funcțiune noi instalații de semaforizare în oraș</a>
+      <span>Local · 1 sursă · Ziua de Cluj</span>
     </li>
     <li>
-      <a href="/local/dgaspc-iasi-scoate-concurs-zeci-locuri-munca-judet/">DGASPC Iași scoate la concurs zeci de locuri de muncă în județ</a>
-      <span>Local · 1 sursă</span>
+      <a href="/sport/portarul-nationalei-romaniei-ionut-radu-fost-victima-jaf-propria-locuinta-spania/">Portarul naționalei României, Ionuț Radu, a fost victima unui jaf în propria locuință din Spania</a>
+      <span>Sport · 1 sursă · News Brașov</span>
     </li>
     <li>
-      <a href="/local/cladirea-pachebotul-proiectata-marcel-iancu-bucuresti-ajuns-degradare/">Clădirea Pachebotul proiectată de Marcel Iancu în București a ajuns în degradare</a>
-      <span>Local · 1 sursă</span>
+      <a href="/local/locatarii-bloc-ploiesti-decorat-casa-scarii-sarbatorile-iarna/">Locatarii unui bloc din Ploiești au decorat casa scării pentru sărbătorile de iarnă</a>
+      <span>Local · 1 sursă · Observatorul Prahovean</span>
     </li>
     <li>
-      <a href="/local/mihai-chirica-trimis-judecata-dna-dosarul-pacura-primarul-iasului-acuzat-abuz/">Mihai Chirica, trimis în judecată de DNA în dosarul „Păcura”. Primarul Iașului este acuzat de abuz în…</a>
-      <span>Local · 1 sursă</span>
+      <a href="/politic/cei-15-parlamentari-exclusi-grupurile-pnl-declarat-raman-partid/">Cei 15 parlamentari excluși din grupurile PNL au declarat că rămân în partid</a>
+      <span>Politică · 1 sursă · G4Media</span>
     </li>
     <li>
-      <a href="/sport/alessandro-matri-critica-erorile-individuale-ale-jucatorilor-inter-dupa-remiza/">Alessandro Matri critică erorile individuale ale jucătorilor de la Inter după remiza cu Torino</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/general/jurnalistul-liviu-man-criticat-sistemul-judiciar-cadrul-emisiuni-televizate/">Jurnalistul Liviu Man a criticat sistemul judiciar în cadrul unei emisiuni televizate</a>
+      <span>Național · 1 sursă · Gazeta de Cluj</span>
     </li>
     <li>
-      <a href="/politic/primarul-mihai-chirica-fost-trimis-judecata-dna-dosarul-pacura/">Primarul Mihai Chirica a fost trimis în judecată de DNA în dosarul Păcura</a>
-      <span>Politică · 1 sursă</span>
+      <a href="/sport/david-gea-l-a-criticat-radu-dragusin-ceilalti-jucatori-fiorentina/">David de Gea l-a criticat pe Radu Drăgușin și pe ceilalți jucători de la Fiorentina</a>
+      <span>Sport · 1 sursă · ProSport</span>
     </li>
     <li>
-      <a href="/sport/valon-behrami-afirma-inter-nu-mai-inspira-teama-adversarilor-dupa-ultimele/">Valon Behrami afirmă că Inter nu mai inspiră teamă adversarilor după ultimele rezultate</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/local/primarul-miercurea-nirajului-fost-arestat-dupa-ce-lovit-politist/">Primarul din Miercurea Nirajului a fost arestat după ce a lovit un polițist</a>
+      <span>Local · 1 sursă · Știrile ProTV</span>
     </li>
     <li>
-      <a href="/sport/gianluca-rocchi-explica-inter-nu-primit-penalty-meciul-torino/">Gianluca Rocchi explică de ce Inter nu a primit penalty în meciul cu Torino</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/sport/lorena-ostase-analizat-victoria-romaniei-muntenegru-handbal/">Lorena Ostase a analizat victoria României cu Muntenegru la handbal</a>
+      <span>Sport · 1 sursă · Sport.ro</span>
     </li>
     <li>
-      <a href="/cultura/barack-obama-publicat-lista-filmelor-sale-preferate-anul-2026/">Barack Obama a publicat lista filmelor sale preferate pentru anul 2026</a>
-      <span>Cultură · 1 sursă</span>
+      <a href="/local/aeroportul-brasov-va-introduce-curse-charter-spre-praga-2027/">Aeroportul Brașov va introduce curse charter spre Praga în 2027</a>
+      <span>Local · 1 sursă · MyTex</span>
     </li>
     <li>
-      <a href="/sport/marco-bucciantini-avertizeaza-inter-risca-incaseze-61-goluri-serie/">Marco Bucciantini avertizează că Inter riscă să încaseze 61 de goluri în Serie A</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/local/alianta-franceza-suceava-organizeaza-spectacol-artistic-limba-franceza/">Alianța Franceză din Suceava organizează un spectacol artistic în limba franceză</a>
+      <span>Local · 1 sursă · NewsBucovina</span>
     </li>
     <li>
-      <a href="/sport/luca-marchegiani-sustine-postul-portar-devenit-problema-inter/">Luca Marchegiani susține că postul de portar a devenit o problemă la Inter</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/extern/guvernul-francez-depasit-patru-motiuni-cenzura-privind-bugetul/">Guvernul francez a depășit patru moțiuni de cenzură privind bugetul</a>
+      <span>Externe · 1 sursă · G4Media</span>
     </li>
     <li>
-      <a href="/sport/paolo-di-canio-critica-apararea-echipei-inter-atitudinea-bisseck-dupa-egalul/">Paolo Di Canio critică apărarea echipei Inter și atitudinea lui Bisseck după egalul cu Torino</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/sport/gigi-becali-vrea-il-transfere-fundasul-marius-elvius-fcsb/">Gigi Becali vrea să îl transfere pe fundașul Marius Elvius la FCSB</a>
+      <span>Sport · 1 sursă · ProSport</span>
     </li>
     <li>
-      <a href="/sport/beppe-bergomi-semnaleaza-fragilitatea-echipei-inter-cere-trei-transferuri-dupa/">Beppe Bergomi semnalează fragilitatea echipei Inter și cere trei transferuri după remiza cu Torino</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/extern/suspecti-acuzati-scoaterea-ilegala-ucraina-unor-artefacte-scitice/">Suspecți acuzați de scoaterea ilegală din Ucraina a unor artefacte scitice</a>
+      <span>Externe · 1 sursă · Antena 3 CNN</span>
     </li>
     <li>
-      <a href="/cultura/platforma-studioul-curiozitatii-iqos-reuneste-doisprezece-ilustratori-romani/">Platforma Studioul Curiozității de la IQOS reunește doisprezece ilustratori români într-o hartă artistică</a>
-      <span>Cultură · 1 sursă</span>
+      <a href="/local/elis-pavaje-obtinut-declaratii-mediu-produsele-fabrica/">Elis Pavaje a obținut Declarații de Mediu pentru produsele din fabrică</a>
+      <span>Local · 1 sursă · Gazeta de Transilvania</span>
     </li>
     <li>
-      <a href="/sport/germania-invinge-franta-23-22-campionatul-european-handbal-1-250-spectatori/">Germania învinge Franța cu 23-22 la Campionatul European de handbal, cu 1.250 spectatori la Katowice</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/extern/germania-investeste-miliarde-proiecte-industriale-reducerea-emisiilor/">Germania investește miliarde în proiecte industriale pentru reducerea emisiilor</a>
+      <span>Externe · 1 sursă · Economedia</span>
     </li>
     <li>
-      <a href="/extern/premierul-britanic-andy-burnham-anunta-va-condamna-invazia-rusa-ucraina/">Premierul britanic Andy Burnham anunță că va condamna invazia rusă din Ucraina la summitul G20</a>
-      <span>Externe · 1 sursă</span>
+      <a href="/economic/pensiile-sistemul-public-vor-creste-74-1-ianuarie/">Pensiile din sistemul public vor crește cu 7,4% de la 1 ianuarie</a>
+      <span>Economie · 1 sursă · Economica</span>
     </li>
     <li>
-      <a href="/lifestyle/comparatia-imaginile-ideale-instagram-tiktok-afecteaza-perceptia-sine/">Comparația cu imaginile ideale de pe Instagram și TikTok afectează percepția de sine a adolescenților</a>
-      <span>Lifestyle · 1 sursă</span>
+      <a href="/sport/florinel-coman-revenit-antrenamentele-clubului-al-gharafa/">Florinel Coman a revenit la antrenamentele clubului Al-Gharafa</a>
+      <span>Sport · 1 sursă · ProSport</span>
     </li>
     <li>
-      <a href="/tech/lady-gaga-va-juca-the-witcher-iv-anunta-gala-americana-the-game-awards/">Lady Gaga va juca în The Witcher IV, anunță gala americană The Game Awards</a>
-      <span>Tech · 1 sursă</span>
+      <a href="/local/ministerul-educatiei-premiaza-174-elevi-rezultate-olimpiade/">Ministerul Educației premiază 174 de elevi pentru rezultate la olimpiade</a>
+      <span>Local · 1 sursă · Gorjeanul</span>
     </li>
     <li>
-      <a href="/lifestyle/tendintele-craciun-2026-aduc-decoratiuni-nostalgice-oferte-variate-emag/">Tendințele de Crăciun din 2026 aduc decorațiuni nostalgice și oferte variate pe eMAG</a>
-      <span>Lifestyle · 1 sursă</span>
+      <a href="/extern/militantii-formatiunii-les-ecologistes-validat-alianta-france-insoumise/">Militanții formațiunii Les Écologistes au validat alianța cu La France insoumise</a>
+      <span>Externe · 1 sursă · Politico EU</span>
     </li>
     <li>
-      <a href="/sanatate/cercetatorii-brazilieni-propun-pigmenti-naturali-alge-marine-pentru-inlocui/">Cercetătorii brazilieni propun pigmenți naturali din alge marine pentru a înlocui metalele toxice din machiaj</a>
-      <span>Sănătate · 1 sursă</span>
+      <a href="/sport/tehnicianul-mihai-sumudica-aproape-de-despartire-cfr-cluj/">Tehnicianul Mihai Șumudică este aproape de o despărțire de CFR Cluj</a>
+      <span>Sport · 1 sursă · Sport.ro</span>
     </li>
     <li>
-      <a href="/cultura/cel-mai-scump-muzeu-guggenheim-s-a-deschis-abu-dhabi-costand-aproape-miliard/">Cel mai scump muzeu Guggenheim s-a deschis la Abu Dhabi, costând aproape un miliard de euro</a>
-      <span>Cultură · 1 sursă</span>
+      <a href="/local/explozia-fabrica-tohan-zarnesti-revine-atentia-publica/">Explozia de la fabrica Tohan din Zărnești revine în atenția publică</a>
+      <span>Local · 1 sursă · Observator</span>
     </li>
     <li>
-      <a href="/local/noua-patinoare-dintre-trei-acces-gratuit-functioneaza-bucuresti-iarna-2026-2027/">Nouă patinoare, dintre care trei cu acces gratuit, funcționează în București în iarna 2026–2027</a>
-      <span>Local · 1 sursă</span>
+      <a href="/economic/ministerul-muncii-propune-majorare-pensiilor-74-1-ianuarie/">Ministerul Muncii propune o majorare a pensiilor de 7,4% de la 1 ianuarie</a>
+      <span>Economie · 1 sursă · Adevărul</span>
     </li>
     <li>
-      <a href="/local/pilotul-kimi-antonelli-criticat-dupa-mesaj-adresat-festivalului-politic-al/">Pilotul Kimi Antonelli este criticat după un mesaj adresat festivalului politic al Giorgiei Meloni</a>
-      <span>Local · 1 sursă</span>
+      <a href="/lifestyle/aproape-jumatate-dintre-tinerii-generatia-z-renunta-vacante-stabilitate/">Aproape jumătate dintre tinerii din Generația Z renunță la vacanțe pentru stabilitate</a>
+      <span>Lifestyle · 1 sursă · News Brașov</span>
     </li>
     <li>
-      <a href="/ai/inteligenta-artificiala-claude-identificat-posibila-planeta-pitica-sistemul/">Inteligența artificială Claude a identificat o posibilă planetă pitică în Sistemul Solar</a>
-      <span>Inteligență artificială · 1 sursă</span>
+      <a href="/local/copil-sibiu-fost-muscat-doi-caini/">Un copil din Sibiu a fost mușcat de doi câini</a>
+      <span>Local · 1 sursă · Știrile ProTV</span>
     </li>
     <li>
-      <a href="/general/vechi-lant-muntos-patru-ori-mai-lung-himalaya-favorizat-aparitia-animalelor/">Un vechi lanț muntos de patru ori mai lung decât Himalaya a favorizat apariția animalelor</a>
-      <span>Național · 1 sursă</span>
+      <a href="/economic/preturile-telefoanelor-cresc-cauza-crizei-memorii-provocate/">Prețurile telefoanelor cresc din cauza crizei de memorii provocate de AI</a>
+      <span>Economie · 1 sursă · Monitorul de Galați</span>
     </li>
     <li>
-      <a href="/local/instanta-amanat-nou-sentinta-cazul-ultraj-cumpana/">Instanța a amânat din nou sentința în cazul de ultraj din Cumpăna</a>
-      <span>Local · 2 surse</span>
+      <a href="/local/elcen-publica-online-datele-energetice-cet-urile-bucuresti/">ELCEN publică online datele energetice pentru CET-urile din București</a>
+      <span>Local · 1 sursă · Digi24</span>
     </li>
     <li>
-      <a href="/economic/austria-ungaria-pregatesc-investitii-miliarde-euro-isi-extind-cooperarea/">Austria și Ungaria pregătesc investiții de miliarde de euro și își extind cooperarea economică</a>
-      <span>Economie · 1 sursă</span>
+      <a href="/sport/gigi-becali-i-a-cerut-denis-dragus-isi-imbunatateasca-randamentul/">Gigi Becali i-a cerut lui Denis Drăguș să își îmbunătățească randamentul</a>
+      <span>Sport · 1 sursă · Sport.ro</span>
     </li>
     <li>
-      <a href="/general/operatorul-drusal-ameninta-oprirea-deszapezirii-il-acuza-primarul-dancus-neplata/">Operatorul Drusal amenință cu oprirea deszăpezirii și îl acuză pe primarul Dăncuș de neplată</a>
-      <span>Național · 1 sursă</span>
+      <a href="/ai/agent-ai-ocolit-protectia-anticopiere-hdcp-continut-4k/">Un agent AI a ocolit protecția anticopiere HDCP pentru conținut 4K</a>
+      <span>Inteligență artificială · 1 sursă · Monitorul de Galați</span>
     </li>
     <li>
-      <a href="/sport/ianis-stoica-inscris-gol-si-afisat-mesaj-infrangerea-fc-porto/">Ianis Stoica a înscris un gol și a afișat un mesaj în înfrângerea cu FC Porto</a>
-      <span>Sport · 1 sursă</span>
+      <a href="/economic/asirom-salt-bank-lanseaza-asigurare-digitala-animale/">Asirom și Salt Bank lansează o asigurare digitală pentru animale</a>
+      <span>Economie · 1 sursă · Economica</span>
     </li>
     <li>
-      <a href="/local/evenimente-culturale-film-teatru-colinde-organizate-14-decembrie-2026-timisoara/">Evenimente culturale, film, teatru și colinde organizate pe 14 decembrie 2026 la Timișoara</a>
-      <span>Local · 1 sursă</span>
+      <a href="/sport/cincisprezece-cluburi-liga-cer-explicatii-conducerii/">Cincisprezece cluburi din La Liga cer explicații conducerii</a>
+      <span>Sport · 1 sursă · GSP</span>
     </li>
     <li>
-      <a href="/local/criticul-ion-trancau-lansat-volumul-disensiuni-literare-comunism-targu-jiu/">Criticul Ion Trancău a lansat volumul „Disensiuni literare sub comunism” la Târgu Jiu</a>
-      <span>Local · 1 sursă</span>
+      <a href="/general/adrian-severin-invitatul-emisiunii-marius-tuca-show/">Adrian Severin este invitatul emisiunii Marius Tucă Show</a>
+      <span>Național · 1 sursă · ProSport</span>
     </li>
   </ol><p class="azi-end">Ai parcurs toate cele 40 de subiecte publicate azi. Lista se completează la următoarea publicare.</p>
   <p class="cat-feed"><a href="/feed.xml">Flux RSS</a> · <a href="/">Înapoi la prima pagină</a></p>

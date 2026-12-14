@@ -196,7 +196,7 @@ button,input { font:inherit; }
 /* Sheet-ul mobil: harta ramane lipita sub header, iar lista aluneca peste ea — gestul de
    suprapunere din hartile de produs, fara JS: stickiness + colturi rotunjite + mâner. */
 @media (max-width:900px){
-  .map-card{position:sticky;top:60px;z-index:1}
+  .map-card{position:sticky;top:60px;z-index:1;max-height:calc(100svh - 60px);overflow-y:auto}
   /* Din 17 oct filtrele stau sub harta pe telefon, deci sheet-ul incepe cu ele: filtre + lista
      alunecă împreună peste harta lipita. Altfel filtrele treceau PE SUB harta lipita. */
   .map-toolbar{position:relative;z-index:2;margin:-14px 0 0;padding:.4rem 1rem 1rem;background:var(--surface);border:1px solid var(--border);border-bottom:0;border-radius:16px 16px 0 0}
@@ -249,6 +249,9 @@ button,input { font:inherit; }
 .map-help[open]>summary{margin-bottom:.2rem}
 .map-help .map-note{border-top:0;padding:.45rem 0}
 .map-help .map-footnote{margin:.3rem 0 .4rem}
+.map-footer{border-top:1px solid var(--border);padding:1rem;margin-top:1rem}
+.map-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:center}
+.map-footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);font-size:.85rem}
 .map-stage.is-uat-view .map-county{fill:transparent}
 @media (orientation:landscape) and (max-height:520px){
   .map-stage{width:min(100%,calc((100svh - 2.5rem) * var(--map-ar,1.42)));margin-inline:auto}

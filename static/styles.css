@@ -327,6 +327,13 @@ picture { display: contents; }
    e cu o treapta mai tare decat `--ink-3` al meta-ului, ca sa fie „clara si distincta" fara sa
    tipe. Locul pictogramei oficiale UE („Fully AI-Generated") e inaintea textului, daca se adauga
    fisierul in static/ — pictograma e OPTIONALA, dezvaluirea in sine nu. Vezi REGULI-SINTEZA.md §4. */
+.skip-link { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: .7rem 1rem; z-index: 200; border-radius: 0 0 8px 0; }
+.skip-link:focus { left: 0; }
+.articol-sesizari { margin: .4rem 0 0; font-size: .92rem; }
+.articol-sesizari a { display: inline-flex; align-items: center; min-height: 44px; padding: .2rem .35rem; }
+.sources-inline a { display: inline-flex; align-items: center; min-height: 44px; }
+.izz-citire button { min-height: 44px; }
+.distribuie a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
 .ai-mark { color: var(--ink-2); }
 /* pictograma oficiala UE (Basic icon, static/icons/ai-generated.svg, IZZ-0420): fisier
    unic, inline prin <img>; dimensiunea calib pe randul de meta, aliniata la text */
@@ -413,7 +420,7 @@ a.chip:hover { border-color: var(--ink-3); color: var(--ink); }
    interfață (etichete, meta, butoane). */
 .article .body {
   font-family: var(--font-display); font-size: var(--fs-md); color: var(--ink);
-  margin: var(--sp-20) 0; line-height: 1.62; letter-spacing: 0;
+  margin: var(--sp-20) 0; line-height: var(--lh-body); letter-spacing: 0;
 }
 /* anunt oficial fara corp: nota tine locul corpului, dar citeste ca metadata, nu ca text de
    articol — altfel arata ca un rezumat, exact ce nu publicam pentru itemele astea */
@@ -460,6 +467,10 @@ a.chip:hover { border-color: var(--ink-3); color: var(--ink); }
   color: var(--ink-2);
   margin: var(--sp-12) 0;
 }
+.ajutor-lista { font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-2); margin: var(--sp-12) 0; }
+.ajutor-lista ul { margin: var(--sp-4) 0; padding-left: 1.2em; }
+.ajutor-lista a { text-decoration: underline; text-underline-offset: 2px; }
+.share button { font: inherit; cursor: pointer; background: none; border: 0; padding: 6px 4px; margin: -4px -2px; text-decoration: underline; text-underline-offset: 2px; min-height: 44px; }
 .moderation-note {
   font-family: var(--font-text);
   font-size: var(--fs-eyebrow);
@@ -481,7 +492,7 @@ a.chip:hover { border-color: var(--ink-3); color: var(--ink); }
   text-transform: uppercase; letter-spacing: .13em; color: var(--ink-3); font-weight: 600;
 }
 .dialectic-list { margin: 0; padding-left: var(--sp-20); }
-.dialectic-list li { font-family: var(--font-display); font-size: var(--fs-md); line-height: 1.62; color: var(--ink); margin: 0 0 var(--sp-12); }
+.dialectic-list li { font-family: var(--font-display); font-size: var(--fs-md); line-height: var(--lh-body); color: var(--ink); margin: 0 0 var(--sp-12); }
 .dialectic-single li { font-size: var(--fs-base); color: var(--ink-2); }
 .dialectic .body { font-family: var(--font-display); }
 .dialectic-src {
@@ -820,7 +831,7 @@ a.chip:hover { border-color: var(--ink-3); color: var(--ink); }
   }
 }
 
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } .card-media:not(:has(img[src], .art))::before, .card-media:has(img:not([src]), img[src=""])::before { animation: none !important; } }
 
 .topics a, .share a, .follow a, .page-intro a, .summary a { text-decoration: underline; }
 

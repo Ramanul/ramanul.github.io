@@ -10,6 +10,13 @@
   var campContact = formular.elements['contact'];
   var inCurs = false;
 
+  // Prefill din articol: linkurile „M-a rănit" de pe articole trimit
+  // /legal/ranit/?url=<adresa articolului>, ca cititorul să nu o mai copieze
+  // manual. Doar adrese valide izz.ro (aceeași regulă ca la trimitere).
+  var prefill = null;
+  try { prefill = new URLSearchParams(window.location.search).get("url"); } catch (e) { /* fără prefill */ }
+  if (prefill && urlValid(prefill.trim())) campUrl.value = prefill.trim();
+
   function spune(text, eroare) {
     stare.textContent = eroare ? 'Eroare: ' + text : text;
     stare.className = eroare ? 'ranit-eroare' : 'ranit-ok';

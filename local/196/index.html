@@ -28,16 +28,18 @@
   <link rel="alternate" type="application/rss+xml" title="Corecții IZZ.ro" href="/corectii/feed.xml">
   <link rel="preload" href="/static/fonts/Newsreader-600.ro.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/Inter-400.ro.woff2" as="font" type="font/woff2" crossorigin>
-<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=d1f4eedf">
+<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=ac3689d4">
   <script src="/static/theme.js?v=a85cf26f"></script>
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://izz.ro/#organization", "@type": ["Organization", "NewsMediaOrganization"], "actionableFeedbackPolicy": "https://izz.ro/legal/contact/", "correctionsPolicy": "https://izz.ro/legal/corrections/", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "email": "contact@izz.ro", "logo": {"@id": "https://izz.ro/#logo", "@type": "ImageObject", "height": 512, "url": "https://izz.ro/static/logo.png", "width": 512}, "name": "IZZ.ro", "publishingPrinciples": "https://izz.ro/legal/method/", "url": "https://izz.ro"}, {"@id": "https://izz.ro/#website", "@type": "WebSite", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "inLanguage": "ro", "name": "IZZ.ro", "publisher": {"@id": "https://izz.ro/#organization"}, "url": "https://izz.ro/"}, {"@id": "https://izz.ro/local/196/#webpage", "@type": "WebPage", "inLanguage": "ro", "isPartOf": {"@id": "https://izz.ro/#website"}, "url": "https://izz.ro/local/196/"}]}</script>
   <script defer src="/static/judet.js?v=1bb10b2c"></script>
   <script defer src="/static/pwa.js?v=dfe83b63"></script>
   <script defer src="/static/editorial-updates.js?v=9d2a6457"></script>
+  <script defer src="/static/copiaza-adresa.js?v=c7136551"></script>
   <script defer src="/static/push.js?v=6eff9fac"></script>
 </head>
 <body>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
   <div class="site-header-group">
   <header class="site-header">
     <a class="brand" href="/">
@@ -72,7 +74,7 @@
   <p class="dateline">
     <span class="dateline-date">Luni, 14 decembrie 2026</span>  </p>
 
-  <main>
+  <main id="continut">
     <div id="editorial-copy-status" class="notice" role="status" hidden></div>
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <a href="/">IZZ.ro</a>
@@ -83,241 +85,250 @@
   <p class="cat-feed"><a href="/local/feed.xml">Flux RSS pentru Local</a></p>
 <h2 class="visually-hidden">Ultimele știri — Local</h2>
   <section class="grid">
-<article class="card" data-cat="local" data-source="Primăria Negreni" data-title="PHCL nr. 121/19.11.2026 privind validarea Dispoziției Primarului Comunei Negreni nr. 166 privind aprobarea rectificării bugetului local de venituri și cheltuieli al UAT Comuna Negreni cu suma de 541.297 lei reprezentând sume defalcate din taxa pe valoare adăugată pentru echilibrarea bugetelor conform art. 17 alin. (1) din OUG nr. 41/2026, emisă de Primarul comunei Negreni la data de 17.11.2026" data-judet="CLUJ">
+<article class="card" data-cat="local" data-source="TimpOnline.ro" data-title="Pârtia mare de pe Dealul Cocoș din Bistrița ar putea fi redeschisă în sezonul rece">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/phcl-nr-121-19-11-2026-privind-validarea-dispozitiei-primarului-comunei-negreni/">PHCL nr. 121/19.11.2026 privind validarea Dispoziției Primarului Comunei Negreni nr. 166 privind aprobarea…</a></h3>  <p class="summary">phcl 121 validare dispoziție 166 din 2026</p>
+<h3 class="card-title"><a href="/local/partia-mare-dealul-cocos-bistrita-putea-redeschisa-sezonul-rece/">Pârtia mare de pe Dealul Cocoș din Bistrița ar putea fi redeschisă în sezonul rece</a></h3>  <p class="summary">Primarul Gabriel Lazany anunță că pârtia de 1.300 de metri de pe Dealul Cocoș ar putea primi din nou schiuri în această iarnă, depinzând însă de prezența zăpezii naturale, după ce problemele tehnice au fost remediate.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:57:06+00:00">27 noiembrie 2026, 13:57</time>
+    <time datetime="2026-11-28T03:02:49+00:00">28 noiembrie 2026, 05:02</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primarianegreni.ro/phcl-nr-121-19-11-2026-privind-validarea-dispozitiei-primarului-comunei-negreni-nr-166-privind-aprobarea-rectificarii-bugetului-local-de-venituri-si-cheltuieli-al-uat-comuna-negreni-cu-suma-de-541-2/" target="_blank" rel="noopener noreferrer">Primăria Negreni</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://timponline.ro/ce-sanse-sunt-sa-se-schieze-iarna-aceasta-pe-partia-mare-de-pe-dealul-cocos/" target="_blank" rel="noopener noreferrer">TimpOnline.ro</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Negreni" data-title="PHCL nr. 120/19.11.2026 privind înfiinţarea serviciului social &#34;Servicii de îngrijire la domiciliu pentru persoane vârstnice” în comuna Negreni, județul Cluj, cod serviciu social 881.3.4.SDOM.PV" data-judet="CLUJ">
+<article class="card card-c" data-cat="local" data-source="TimpOnline.ro" data-title="Incendiu la o locuință din Salva lichidat cu sprijinul unor pompieri aflați în timpul liber">
+  <p class="card-kicker"><span class="badge c">Local</span></p>
+<h3 class="card-title"><a href="/local/incendiu-la-locuinta-salva-lichidat-sprijinul-pompieri-aflati-timpul-liber/">Incendiu la o locuință din Salva lichidat cu sprijinul unor pompieri aflați în timpul liber</a></h3>  <p class="summary">Peste 10 pompieri aflați în timpul liber au intervenit pentru a da o mână de ajutor la un incendiu izbucnit la o casă din Salva.</p>
+  <p class="card-meta">
+    <span class="trust trust--ok" title="Cum este construită această informație"><i aria-hidden="true"></i>Sinteză din 2 publicații · 2 confirmări încrucișate · generată automat</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <time datetime="2026-11-28T02:48:00+00:00">28 noiembrie 2026, 04:48</time>
+    <span class="sep" aria-hidden="true">·</span>
+    <span class="reading-time">~1 min</span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Surse:</b><a href="https://timponline.ro/incendiu-la-o-casa-din-salva-peste-10-pompieri-aflati-in-timpul-liber-dat-dat-o-mana-de-ajutor/" target="_blank" rel="noopener noreferrer">TimpOnline.ro</a>, <a href="https://bistriteanul.ro/foto-video-solidaritate-la-salva-10-pompieri-aflati-in-timpul-liber-au-intervenit-la-un-incendiu-care-a-cuprins-o-casa/" target="_blank" rel="noopener noreferrer">Bistrițeanul.ro</a></span>
+  </p>
+</article>
+<article class="card" data-cat="local" data-source="B365" data-title="Ghid culinar pentru perioada de Sfântul Andrei și 1 Decembrie în Capitală">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/phcl-nr-120-19-11-2026-privind-infiintarea-serviciului-social-servicii/">PHCL nr. 120/19.11.2026 privind înfiinţarea serviciului social &#34;Servicii de îngrijire la domiciliu pentru…</a></h3>  <p class="summary">phcl 120 înființare serviciu social</p>
+<h3 class="card-title"><a href="/local/ghid-culinar-perioada-sfantul-andrei-1-decembrie-capitala/">Ghid culinar pentru perioada de Sfântul Andrei și 1 Decembrie în Capitală</a></h3>  <p class="summary">Restaurantele din București își întâmpină clienții cu preparate tradiționale speciale pentru minivacanța de Sfântul Andrei și Ziua Națională, oferind opțiuni diverse pentru mese festive în oraș.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:56:41+00:00">27 noiembrie 2026, 13:56</time>
+    <time datetime="2026-11-28T01:00:53+00:00">28 noiembrie 2026, 03:00</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primarianegreni.ro/phcl-nr-120-19-11-2026-privind-infiintarea-serviciului-social-servicii-de-ingrijire-la-domiciliu-pentru-persoane-varstnice-in-comuna-negreni-judetul-cluj-cod-serviciu-social-881-3-4-sdom/" target="_blank" rel="noopener noreferrer">Primăria Negreni</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://b365.ro/unde-mananci-impecabil-in-bucuresti-de-sfantul-andrei-si-1-decembrie-630356/" target="_blank" rel="noopener noreferrer">B365</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Rădăuți" data-title="Activități de colectare a datelor prin zboruri cu dronă pe raza administrativ-teritorială a Municipiului Rădăuți începând cu 01.12.2026" data-judet="SUCEAVA">
-  <p class="card-kicker"><span class="badge">Local</span> <span class="badge-extra">Anunț oficial</span></p>
-<h3 class="card-title"><a href="/local/activitati-colectare-datelor-zboruri-drona-raza-administrativ-teritoriala/">Activități de colectare a datelor prin zboruri cu dronă pe raza administrativ-teritorială a Municipiului…</a></h3>  <p class="card-meta">
-    <span class="trust trust--official" title="Cum este construită această informație"><i aria-hidden="true"></i>Anunț oficial · citește textul integral la sursă</span>
-    <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:55:52+00:00">27 noiembrie 2026, 13:55</time>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primariaradauti.ro/activitati-cartografiere/" target="_blank" rel="noopener noreferrer">Primăria Rădăuți</a></span>
-  </p>
-</article>
-<article class="card" data-cat="local" data-source="Primăria Negreni" data-title="PHCL nr. 119/18.11.2026 privind aprobarea rețelei școlare a Comunei Negreni pentru anul școlar 2027-2028" data-judet="CLUJ">
+<article class="card" data-cat="local" data-source="Dobrogea Online" data-title="Tribunalul Constanța a respins acțiunea formulată de COREMAR">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/phcl-nr-119-18-11-2026-privind-aprobarea-retelei-scolare-comunei-negreni-anul/">PHCL nr. 119/18.11.2026 privind aprobarea rețelei școlare a Comunei Negreni pentru anul școlar 2027-2028</a></h3>  <p class="summary">phcl 119 retea scolara 2027-2028</p>
+<h3 class="card-title"><a href="/local/tribunalul-constanta-respins-actiunea-formulata-coremar/">Tribunalul Constanța a respins acțiunea formulată de COREMAR</a></h3>  <p class="summary">Judecătorii din Constanța au respins solicitarea companiei de remorcare maritimă COREMAR de anulare a unor prevederi administrative adoptate de conducerea Portului Constanța.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:56:11+00:00">27 noiembrie 2026, 13:56</time>
+    <time datetime="2026-11-27T23:11:49+00:00">28 noiembrie 2026, 01:11</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primarianegreni.ro/phcl-nr-119-18-11-2026-privind-aprobarea-retelei-scolare-a-comunei-negreni-pentru-anul-scolar-2027-2028/" target="_blank" rel="noopener noreferrer">Primăria Negreni</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.dobrogeaonline.ro/coremar-sufera-o-noua-infrangere-in-instanta-in-disputa-cu-portul-constanta/" target="_blank" rel="noopener noreferrer">Dobrogea Online</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Rădăuți" data-title="Dispoziția nr. 837 / 27.11.2026 privind convocarea de îndată a Consiliului Local al Municipiului Rădăuți în ședință extraordinară în data de 27.11.2026" data-judet="SUCEAVA">
-  <p class="card-kicker"><span class="badge">Local</span> <span class="badge-extra">Anunț oficial</span></p>
-<h3 class="card-title"><a href="/local/dispozitia-nr-837-27-11-2026-privind-convocarea-indata-consiliului-local-al/">Dispoziția nr. 837 / 27.11.2026 privind convocarea de îndată a Consiliului Local al Municipiului Rădăuți în…</a></h3>  <p class="card-meta">
-    <span class="trust trust--official" title="Cum este construită această informație"><i aria-hidden="true"></i>Anunț oficial · citește textul integral la sursă</span>
-    <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:53:59+00:00">27 noiembrie 2026, 13:53</time>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primariaradauti.ro/dispozitia-837-din-2026/" target="_blank" rel="noopener noreferrer">Primăria Rădăuți</a></span>
-  </p>
-</article>
-<article class="card" data-cat="local" data-source="Primăria Slobozia" data-title="Anunț aprindere luminițe de Crăciun" data-judet="IALOMITA">
+<article class="card" data-cat="local" data-source="Adevărul" data-title="Drumul spre stațiunea montană Parâng rămâne închis în sezonul rece">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/anunt-aprindere-luminite-craciun/">Anunț aprindere luminițe de Crăciun</a></h3>  <p class="summary">Vă aducem la cunoştinţă că, pentru marcarea începerii sărbătorilor de iarnă, sezonul 2026- 2027, aprinderea luminiţelor de Crăciun se va face în data de 30.11.2026, la ora 17.00. Până la această oră, sistemul de iluminat nu va funcţiona. Descarcă anunț</p>
+<h3 class="card-title"><a href="/local/drumul-spre-statiunea-montana-parang-ramane-inchis-sezonul-rece/">Drumul spre stațiunea montană Parâng rămâne închis în sezonul rece</a></h3>  <p class="summary">Autoritățile din Petroșani mențin drumul rutier spre stațiunea Parâng blocat pe întreaga durată a iernii, privând turiștii de accesul auto în zona montană înaltă din Valea Jiului.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:53:34+00:00">27 noiembrie 2026, 13:53</time>
+    <time datetime="2026-11-27T23:04:25+00:00">28 noiembrie 2026, 01:04</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://municipiulslobozia.ro/anunturi/2026/11/27/anunt-aprindere-luminite-de-craciun/" target="_blank" rel="noopener noreferrer">Primăria Slobozia</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://adevarul.ro/stiri-locale/hunedoara/orasul-din-romania-unde-drumul-de-milioane-de-lei-2574616.html" target="_blank" rel="noopener noreferrer">Adevărul</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Șirna" data-title="Anunt nr. 11338 din 27.11.2026 privind Achizitie directa: “Servicii de inregistrare sistematica pe sectoare cadastrale” PNNCF 14" data-judet="PRAHOVA">
+<article class="card" data-cat="local" data-source="B365" data-title="Un tânăr baschetbalist a deschis cafeneaua Tiny Cup în cartierul Crângași">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/anunt-nr-11338-27-11-2026-privind-achizitie-directa-servicii-inregistrare/">Achiziție: Achizitie directa: “Servicii de inregistrare sistematica pe sectoare…</a></h3>  <p class="summary">Anunt nr. 11338 din 27.11.2026 privind Achizitie directa: “Servicii de inregistrare sistematica pe sectoare cadastrale” PNNCF 14 Anunt achizitie directa Servicii de cadastrare PNCCF XIV</p>
+<h3 class="card-title"><a href="/local/tanar-baschetbalist-deschis-cafeneaua-tiny-cup-cartierul-crangasi/">Un tânăr baschetbalist a deschis cafeneaua Tiny Cup în cartierul Crângași</a></h3>  <p class="summary">Un fost jucător de baschet a lansat o cafenea de specialitate pe Strada Geoagiu din București, oferind băuturi artizanale într-o zonă liniștită din cartierul Crângași.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:52:59+00:00">27 noiembrie 2026, 13:52</time>
+    <time datetime="2026-11-27T23:00:27+00:00">28 noiembrie 2026, 01:00</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://comunasirna.ro/2026/11/27/anunt-nr-11338-din-27-11-2026-privind-achizitie-directa-servicii-de-inregistrare-sistematica-pe-sectoare-cadastrale-pnncf-14/" target="_blank" rel="noopener noreferrer">Primăria Șirna</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://b365.ro/foto-un-tanar-baschetbalist-din-crangasi-a-vrut-sa-bea-cafea-bestiala-la-el-in-cartier-asa-a-aparut-tiny-cup-specialty-coffee-cafeneaua-lui-long-boy-630329/" target="_blank" rel="noopener noreferrer">B365</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Mogoșoaia" data-title="HOTĂRÂREA 153 din 27.11.2026" data-judet="ILFOV">
+<article class="card" data-cat="local" data-source="Vremea Nouă" data-title="Tensiuni în PNL Vaslui după pierderea controlului organizației de către Marius Arcăleanu">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/hotararea-153-27-11-2026/">HOTĂRÂREA 153 din 27.11.2026</a></h3>  <p class="summary">Privind aprobarea organigramei și a statului de funcții ale societății ADMINISTRAȚIA DOMENIULUI PUBLIC MOGOȘOAIA S.R.L.</p>
+<h3 class="card-title"><a href="/local/tensiuni-pnl-vaslui-dupa-pierderea-controlului-organizatiei-catre-marius/">Tensiuni în PNL Vaslui după pierderea controlului organizației de către Marius Arcăleanu</a></h3>  <p class="summary">Liderul liberal se confruntă cu probleme politice interne majore, fiind contestat de deputatul Andrei Teslariu, iar posibila revenire a lui Mihai Barbu amplifică disensiunile din filială.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:52:54+00:00">27 noiembrie 2026, 13:52</time>
+    <time datetime="2026-11-27T22:31:04+00:00">28 noiembrie 2026, 00:31</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primaria.mogosoaia.ro/hotararea-153-din-27-11-2026/" target="_blank" rel="noopener noreferrer">Primăria Mogoșoaia</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://vremeanoua.ro/marius-arcaleanu-da-in-clocot-dupa-pierderea-controlului-pe-jumatate-de-organizatie-a-primit-si-vestea-ca-mihai-barbu-proaspat-scapat-de-controlul-judiciar-nu-ar-zice-nu-revenirii-la-vaslui/" target="_blank" rel="noopener noreferrer">Vremea Nouă</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Lăzăreni" data-title="Comunicare rezultat interviu inspector debutant" data-judet="BIHOR">
+<article class="card" data-cat="local" data-source="Ziarul Financiar" data-title="Redeschiderea uzinei Oțelu Roșu din Caraș-Severin va crea până la 1.000 de locuri de muncă">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/comunicare-rezultat-interviu-inspector-debutant/">Comunicare rezultat interviu inspector debutant</a></h3>  <p class="summary">Comunicare rezultat interviu inspector debutant.pdf</p>
+<h3 class="card-title"><a href="/local/redeschiderea-uzinei-otelu-rosu-caras-severin-va-crea-pana-1-000-locuri-munca/">Redeschiderea uzinei Oțelu Roșu din Caraș-Severin va crea până la 1.000 de locuri de muncă</a></h3>  <p class="summary">Reluarea activității uzinei metalurgice din Oțelu Roșu este programată pentru anul 2027. Proiectul va revitaliza economia județului Caraș-Severin și va genera între 800 și 1.000 de locuri de muncă pe Valea Bistrei.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:51:53+00:00">27 noiembrie 2026, 13:51</time>
+    <time datetime="2026-11-27T22:07:00+00:00">28 noiembrie 2026, 00:07</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primarialazareni.ro/comunicare-rezultat-interviu-inspector-debutant/" target="_blank" rel="noopener noreferrer">Primăria Lăzăreni</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.zf.ro/companii/energie/repornirea-uzinei-otelu-rosu-va-fi-momentul-anului-2027-pentru-judetul-caras-severin-grigore-goja-primar-va-inflori-economia-pe-orizontala-si-vor-fi-create-intre-800-si-1-000-de-locuri-de-munca-23290406" target="_blank" rel="noopener noreferrer">Ziarul Financiar</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Vaslui" data-title="Anunț public pentru solicitarea de emitere a acordului de mediu, Novacorp Estates SRL" data-judet="VASLUI">
+<article class="card" data-cat="local" data-source="Ziarul Financiar" data-title="Timișoara a devansat Bucureștiul la ritmul de construcție al locuințelor în ultimii cinci ani">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/anunt-public-solicitarea-emitere-acordului-mediu-novacorp-estates-srl/">Anunț public pentru solicitarea de emitere a acordului de mediu, Novacorp Estates SRL</a></h3>  <p class="summary">„NOVACORP ESTATES SRL anunţă publicul interesat asupra depunerii solicitării de emitere a acordului de mediu pentru proiectul „Construire centru comercial, parcări, racord stradal, amenajare accesuri, drumuri de circulație în incintă, împrejmuire, piloni publicitari, panouri publicitare incintă şi faţade, branşamente utilităţi...</p>
+<h3 class="card-title"><a href="/local/timisoara-devansat-bucurestiul-ritmul-constructie-al-locuintelor-ultimii-cinci/">Timișoara a devansat Bucureștiul la ritmul de construcție al locuințelor în ultimii cinci ani</a></h3>  <p class="summary">În perioada 2021-2025, Timișoara a livrat 89 de locuințe la mia de locuitori, de 1,5 ori mai mult comparativ cu Capitala. Orașul Bistrița ocupă poziția secundă în acest clasament al dezvoltării imobiliare regionale.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:50:01+00:00">27 noiembrie 2026, 13:50</time>
+    <time datetime="2026-11-27T22:05:00+00:00">28 noiembrie 2026, 00:05</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primariavaslui.ro/anunt-public-pentru-solicitarea-de-emitere-a-acordului-de-mediu-novacorp-estates-srl/" target="_blank" rel="noopener noreferrer">Primăria Vaslui</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.zf.ro/business-construct/acceleratia-e-in-regiuni-timisoara-a-construit-de-1-5-ori-mai-mult-decat-capitala-la-mia-de-locuitori-iar-bistrita-fara-autostrada-e-pe-locul-doi-sustinuta-de-antreprenorii-locali-23290433" target="_blank" rel="noopener noreferrer">Ziarul Financiar</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Mogoșoaia" data-title="PROCES-VERBAL nr. 28916 din data 10.11.2026" data-judet="ILFOV">
-  <p class="card-kicker"><span class="badge">Local</span> <span class="badge-extra">Anunț oficial</span></p>
-<h3 class="card-title"><a href="/local/proces-verbal-nr-28916-data-10-11-2026/">PROCES-VERBAL nr. 28916 din data 10.11.2026</a></h3>  <p class="card-meta">
-    <span class="trust trust--official" title="Cum este construită această informație"><i aria-hidden="true"></i>Anunț oficial · citește textul integral la sursă</span>
-    <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:46:38+00:00">27 noiembrie 2026, 13:46</time>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primaria.mogosoaia.ro/proces-verbal-nr-28916-din-data-10-11-2026/" target="_blank" rel="noopener noreferrer">Primăria Mogoșoaia</a></span>
-  </p>
-</article>
-<article class="card" data-cat="local" data-source="Pandurul" data-title="O femeie din Târgu Jiu a fost amenințată de propriul soț" data-judet="GORJ">
+<article class="card" data-cat="local" data-source="Vremea Nouă" data-title="Un profesor din Vaslui cere daune financiare aleșilor locali care îi refuză titlul de cetățean">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/femeie-targu-jiu-fost-amenintata-propriul-sot/">O femeie din Târgu Jiu a fost amenințată de propriul soț</a></h3>  <p class="summary">Poliția a intervenit în Târgu Jiu după ce o locuitoare în vârstă de 39 de ani a sesizat că a fost amenințată cu violență de către soțul său, în vârstă de 48 de ani, originar din comuna Telești.</p>
+<h3 class="card-title"><a href="/local/profesor-vaslui-cere-daune-financiare-alesilor-locali-ii-refuza-titlul-cetatean/">Un profesor din Vaslui cere daune financiare aleșilor locali care îi refuză titlul de cetățean</a></h3>  <p class="summary">Dumitru Marin a acționat în instanță doi consilieri din Vaslui după ce a intentat procese Primăriei și primarului Lucian Braniște. Profesorul solicită despăgubiri substanțiale pentru neacordarea titlului de cetățean de onoare al orașului.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:46:00+00:00">27 noiembrie 2026, 13:46</time>
+    <time datetime="2026-11-27T22:03:08+00:00">28 noiembrie 2026, 00:03</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.pandurul.ro/articol/amenintata-de-propriul-sot!_198869.html" target="_blank" rel="noopener noreferrer">Pandurul</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://vremeanoua.ro/dumitru-marin-vrea-sa-fie-cetatean-de-onoare-cu-orice-pret-si-cere-daune-de-sute-de-mii-de-lei-din-partea-a-doi-alesi-locali/" target="_blank" rel="noopener noreferrer">Vremea Nouă</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="B365" data-title="Parada de 1 Decembrie modifică traseele a șapte linii STB" data-judet="BUCURESTI">
+<article class="card" data-cat="local" data-source="Monitorul de Galați" data-title="Sectorul HoReCa din Galați a înregistrat cea mai scăzută profitabilitate din România în 2025">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/parada-1-decembrie-modifica-traseele-sapte-linii-stb/">Parada de 1 Decembrie modifică traseele a șapte linii STB</a></h3>  <p class="summary">Societatea de Transport București anunță devierea a șapte linii de transport în zilele de 28, 30 noiembrie și 1 decembrie, din cauza repetițiilor și a paradei militare de la Arcul de Triumf. Alte nouă rase vor beneficia de vehicule suplimentare.</p>
+<h3 class="card-title"><a href="/local/sectorul-horeca-galati-inregistrat-cea-mai-scazuta-profitabilitate-romania-2025/">Sectorul HoReCa din Galați a înregistrat cea mai scăzută profitabilitate din România în 2025</a></h3>  <p class="summary">Un studiu realizat pe 12 orașe arată că firmele de restaurante și baruri din Galați au obținut cele mai mici profituri din țară. Jumătate dintre societățile locale din domeniu au obținut un profit de sub un procent din încasări.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:45:51+00:00">27 noiembrie 2026, 13:45</time>
+    <time datetime="2026-11-27T22:00:00+00:00">28 noiembrie 2026, 00:00</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://b365.ro/parada-de-1-decembrie-schimba-traseele-a-7-linii-stb-pe-28-30-noiembrie-si-1-decembrie-alte-9-linii-primesc-autobuze-in-plus-630389/" target="_blank" rel="noopener noreferrer">B365</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.monitoruldegalati.ro/stirea-zilei/cat-castiga-de-fapt-restaurantele-si-barurile-din-galati-si-ce-firme-sunt-in-top.html" target="_blank" rel="noopener noreferrer">Monitorul de Galați</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Turnul Sfatului" data-title="Comunitatea din Cașolț organizează un Târg de Crăciun" data-judet="SIBIU">
+<article class="card" data-cat="local" data-source="Monitorul de Galați" data-title="Jandarmii din Galați au organizat o sesiune de informare despre bullying pentru elevii de gimnaziu">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/comunitatea-casolt-organizeaza-targ-craciun/">Comunitatea din Cașolț organizează un Târg de Crăciun</a></h3>  <p class="summary">Asociația pentru Sat Colorat pregătește cea de-a patra ediție a Târgului de Crăciun în localitatea Cașolț, programată pentru data de 19 decembrie. Evenimentul va reuni producători locali, bunătăți tradiționale și vizitatori de toate vârstele.</p>
+<h3 class="card-title"><a href="/local/jandarmii-galati-organizat-sesiune-informare-despre-bullying-elevii-gimnaziu/">Jandarmii din Galați au organizat o sesiune de informare despre bullying pentru elevii de gimnaziu</a></h3>  <p class="summary">Cadrele Inspectoratului de Jandarmi Județean Galați le-au explicat elevilor de clasa a treia cum să identifice violența școlară și hărțuirea. Copiii au învățat de asemenea cum să se protejeze de riscurile existente în jocurile de pe internet.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:43:58+00:00">27 noiembrie 2026, 13:43</time>
+    <time datetime="2026-11-27T22:00:00+00:00">28 noiembrie 2026, 00:00</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.turnulsfatului.ro/2026/11/27/targ-de-craciun-la-casolt-in-19-decembrie-vizitatorii-vor-degusta-preparate-si-bauturi-de-sezon-si-vor-participa-la-un-mini-targ-de-producatori/" target="_blank" rel="noopener noreferrer">Turnul Sfatului</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.monitoruldegalati.ro/comunitate/jandarmii-galateni-au-stat-de-vorba-cu-elevii-scolii-gimnaziale-nr-22-despre-bullying-si-pericolele-din-jocurile-online.html" target="_blank" rel="noopener noreferrer">Monitorul de Galați</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Primăria Ploiești" data-title="Primăria municipiului Ploiești și Garnizoana Ploiești organizează ceremoniile militare și manifestările dedicate Zilei Naționale a României, marți, 01 decembrie 2026." data-judet="PRAHOVA">
+<article class="card" data-cat="local" data-source="Monitorul de Vrancea" data-title="Elevii Colegiului Economic din Focșani au participat la o dezbatere privind infracționalitatea în rândul minorilor">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/primaria-municipiului-ploiesti-garnizoana-ploiesti-organizeaza-ceremoniile/">Primăria municipiului Ploiești și Garnizoana Ploiești organizează ceremoniile militare și manifestările…</a></h3>  <p class="summary">Cu acest prilej , începând cu ora 11.00 , pe Bulevardul Independenței, în zona Monumentului Vânătorilor, se vor desfășura mai multe activități festive , menite să marcheze importanța acestui eveniment național , la care vor participa oficialități locale, parlamentari ai...</p>
+<h3 class="card-title"><a href="/local/elevii-colegiului-economic-focsani-participat-la-dezbatere-privind/">Elevii Colegiului Economic din Focșani au participat la o dezbatere privind infracționalitatea în rândul minorilor</a></h3>  <p class="summary">Pe 27 noiembrie 2026, la Sala Balada din Focșani, a avut loc o întâlnire de prevenire a infracționalității juvenile cu elevii Colegiului Economic și primarul Cristi Misăilă. Proiectul este derulat de Asociația Legal Community cu finanțare de la primărie.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:43:00+00:00">27 noiembrie 2026, 13:43</time>
+    <time datetime="2026-11-27T22:00:00+00:00">28 noiembrie 2026, 00:00</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://ploiesti.ro/stiri/primaria-municipiului-ploiesti-si-garnizoana-ploiesti-organizeaza-ceremoniile-militare-si-manifestarile-dedicate-zilei-nationale-a-romaniei-marti-01-decembrie-2026/" target="_blank" rel="noopener noreferrer">Primăria Ploiești</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.monitoruldevrancea.ro/2026/11/28/foto-un-nou-eveniment-cu-tema-infractionalitatea-in-randul-minorilor-desfasurat-cu-prezenta-elevilor-colegiului-economic-focsani-si-a-primarului-cristi-misaila/" target="_blank" rel="noopener noreferrer">Monitorul de Vrancea</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Jurnalul Olteniei" data-title="Craiova a găzduit Festivalul de Dans Zborul lui Brâncuși">
+<article class="card" data-cat="local" data-source="Monitorul de Vrancea" data-title="Nouă preoți din Eparhia Buzăului și Vrancei, dintre care șapte vrânceni, au fost hirotesiți duhovnici">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/craiova-gazduit-festivalul-dans-zborul-brancusi/">Craiova a găzduit Festivalul de Dans Zborul lui Brâncuși</a></h3>  <p class="summary">Facultatea de Agronomie din Craiova a fost gazda evenimentului coregrafic la care au participat tineri dansatori și balerini veniți din patru orașe din regiune pentru a-și etala talentul.</p>
+<h3 class="card-title"><a href="/local/noua-preoti-eparhia-buzaului-vrancei-dintre-sapte-vranceni-hirotesiti-duhovnici/">Nouă preoți din Eparhia Buzăului și Vrancei, dintre care șapte vrânceni, au fost hirotesiți duhovnici</a></h3>  <p class="summary">Arhiepiscopul Ciprian a oficiat vineri, 27 noiembrie 2026, slujba de hirotesie întru duhovnic pentru nouă preoți, șapte având parohii în Vrancea. Ceremonia s-a desfășurat la Catedrala Voievodală din Buzău, unde ierarhul a evidențiat rolul Tainei Spovedaniei.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:41:50+00:00">27 noiembrie 2026, 13:41</time>
+    <time datetime="2026-11-27T22:00:00+00:00">28 noiembrie 2026, 00:00</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://jurnalulolteniei.ro/festivalul-de-dans-zborul-lui-brancusi-la-craiova/" target="_blank" rel="noopener noreferrer">Jurnalul Olteniei</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.monitoruldevrancea.ro/2026/11/28/foto-sapte-preoti-cu-parohii-din-vrancea-au-fost-hirotesiti-intru-duhovnic/" target="_blank" rel="noopener noreferrer">Monitorul de Vrancea</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="MyTex" data-title="Peste o mie de polițiști din Brașov mobilizați în minivacanță" data-judet="BRASOV">
+<article class="card card-c" data-cat="local" data-source="FocusPress" data-title="48 de utilaje pregătite de Servicii Publice Tulcea pentru deszăpezire și combaterea poleiului">
+  <p class="card-kicker"><span class="badge c">Local</span></p>
+<h3 class="card-title"><a href="/local/servicii-publice-tulcea-pregateste-48-utilaje-interventiile-iarna-deszapezire/">48 de utilaje pregătite de Servicii Publice Tulcea pentru deszăpezire și combaterea poleiului</a></h3>  <p class="summary">Servicii Publice Tulcea este pregătită să intervină pentru deszăpezire și combaterea poleiului, având la dispoziție 48 de utilaje și autovehicule. Din totalul de 48 de vehicule, 18 fac parte din parcul auto propriu, iar alte 30 pot fi mobilizate în funcție de situația din teren.</p>
+  <p class="card-meta">
+    <span class="trust trust--ok" title="Cum este construită această informație"><i aria-hidden="true"></i>Sinteză din 3 publicații · 3 confirmări încrucișate · generată automat</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <time datetime="2026-11-27T21:46:28+00:00">27 noiembrie 2026, 23:46</time>
+    <span class="sep" aria-hidden="true">·</span>
+    <span class="reading-time">~1 min</span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Surse:</b><a href="https://focuspress.ro/servicii-publice-tulcea-pregatita-pentru-deszapezire-si-combaterea-poleiului-48-de-utilaje-si-autovehicule-mobilizate-la-nevoie-0a90c6838/" target="_blank" rel="noopener noreferrer">FocusPress</a>, <a href="https://www.dobrogeaonline.ro/servicii-publice-tulcea-este-pregatita-sa-intervina-pentru-deszapezire-si-combaterea-poleiului-cu-48-de-utilaje-si-autovehicule-mobilizabile-la-nevoie/" target="_blank" rel="noopener noreferrer">Dobrogea Online</a>, <a href="https://www.dobrogeanews.ro/servicii-publice-tulcea-este-pregatita-pentru-deszapezire-si-combaterea-poleiului/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=servicii-publice-tulcea-este-pregatita-pentru-deszapezire-si-combaterea-poleiului" target="_blank" rel="noopener noreferrer">DobrogeaNews</a></span>
+  </p>
+</article>
+<article class="card card-c" data-cat="local" data-source="FocusPress" data-title="Societatea Confort Urban Constanța scoate la concurs un post de electrician auto">
+  <p class="card-kicker"><span class="badge c">Local</span></p>
+<h3 class="card-title"><a href="/local/societatea-confort-urban-constanta-angajeaza-electrician-auto-experienta-an/">Societatea Confort Urban Constanța scoate la concurs un post de electrician auto</a></h3>  <p class="summary">Confort Urban Constanța angajează un electrician auto care trebuie să aibă o vechime de cel puțin un an într-o activitate similară.</p>
+  <p class="card-meta">
+    <span class="trust trust--ok" title="Cum este construită această informație"><i aria-hidden="true"></i>Sinteză din 2 publicații · 2 confirmări încrucișate · generată automat</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <time datetime="2026-11-27T21:40:22+00:00">27 noiembrie 2026, 23:40</time>
+    <span class="sep" aria-hidden="true">·</span>
+    <span class="reading-time">~1 min</span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Surse:</b><a href="https://focuspress.ro/confort-urban-constanta-angajeaza-electrician-auto-ce-conditii-trebuie-sa-indeplineasca-persoanele-interesate-24a3ab6fc/" target="_blank" rel="noopener noreferrer">FocusPress</a>, <a href="https://www.dobrogeaonline.ro/confort-urban-constanta-cauta-electrician-auto-cerintele-pentru-candidati/" target="_blank" rel="noopener noreferrer">Dobrogea Online</a></span>
+  </p>
+</article>
+<article class="card" data-cat="local" data-source="Dobrogea Online" data-title="Spitalul Județean Constanța asigură servicii de urgență non-stop de Ziua Națională">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/peste-mie-politisti-brasov-mobilizati-minivacanta/">Peste o mie de polițiști din Brașov mobilizați în minivacanță</a></h3>  <p class="summary">Inspectoratul de Poliție Județean Brașov suplimentează efectivele pentru siguranța turiștilor în minivacanța de 1 Decembrie. Forțele de ordine vor acționa zilnic cu radare și filtre rutiere pe raza județului.</p>
+<h3 class="card-title"><a href="/local/spitalul-judetean-constanta-asigura-servicii-urgenta-non-stop-ziua-nationala/">Spitalul Județean Constanța asigură servicii de urgență non-stop de Ziua Națională</a></h3>  <p class="summary">Unitatea de Primiri Urgențe din Constanța și punctele secundare din Năvodari și Băneasa vor funcționa fără pauză în perioada 28 noiembrie - 1 decembrie 2026, oferind asistență medicală permanentă pacienților.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:36:53+00:00">27 noiembrie 2026, 13:36</time>
+    <time datetime="2026-11-27T21:12:23+00:00">27 noiembrie 2026, 23:12</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://mytex.ro/expres/brasov-radare-si-controale-antidrog-in-minivacanta-de-1-decembrie/" target="_blank" rel="noopener noreferrer">MyTex</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.dobrogeaonline.ro/spitalul-judetean-constanta-deschis-in-minivacanta-de-1-decembrie-upu-asigura-servicii-medicale-non-stop/" target="_blank" rel="noopener noreferrer">Dobrogea Online</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="MyTex" data-title="RATBV aduce Autobuzul lui Moș Crăciun la Brașov pentru plimbări gratuite" data-judet="BRASOV">
+<article class="card" data-cat="local" data-source="Dobrogea Online" data-title="Elevii Liceului Tehnologic „Tomis” din Constanța au expus lucrări de grafică vectorială dedicate Zilei Naționale">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/ratbv-aduce-autobuzul-mos-craciun-brasov-plimbari-gratuite/">RATBV aduce Autobuzul lui Moș Crăciun la Brașov pentru plimbări gratuite</a></h3>  <p class="summary">Operatorul de transport RATBV organizează curse gratuite în Brașov cu Autobuzul lui Moș Crăciun, unde copiii pot călători alături de Moș și un elf care oferă cadouri.</p>
+<h3 class="card-title"><a href="/local/elevii-liceului-tehnologic-tomis-constanta-expus-lucrari-grafica-vectoriala/">Elevii Liceului Tehnologic „Tomis” din Constanța au expus lucrări de grafică vectorială dedicate Zilei Naționale</a></h3>  <p class="summary">Cu ocazia Zilei Naționale de 1 Decembrie, elevii Liceului Tehnologic „Tomis” din Constanța au prezentat o serie de lucrări de artă vectorială în cadrul unui simpozion găzduit de Muzeul Militar Național.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:35:07+00:00">27 noiembrie 2026, 13:35</time>
+    <time datetime="2026-11-27T21:12:21+00:00">27 noiembrie 2026, 23:12</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://mytex.ro/expres/autobuzul-lui-mos-craciun/" target="_blank" rel="noopener noreferrer">MyTex</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.dobrogeaonline.ro/dobrogea-si-romania-in-viziunea-tinerilor-istoria-patrimoniul-si-identitatea-nationala-ilustrate-in-lucrari-grafice-vectoriale/" target="_blank" rel="noopener noreferrer">Dobrogea Online</a></span>
   </p>
 </article>
-<article class="card" data-cat="local" data-source="Timiș Online" data-title="Aplicația Primăriei Timișoara conduce clasamentul la Gala Inovării în Sectorul Public" data-judet="TIMIS">
+<article class="card card-c" data-cat="local" data-source="FocusPress" data-title="Organizarea unei serate de Crăciun destinate persoanelor vârstnice din Năvodari">
+  <p class="card-kicker"><span class="badge c">Local</span></p>
+<h3 class="card-title"><a href="/local/organizarea-serate-craciun-destinate-persoanelor-varstnice-navodari/">Organizarea unei serate de Crăciun destinate persoanelor vârstnice din Năvodari</a></h3>  <p class="summary">Primăria Orașului Năvodari organizează o nouă ediție a seratei dansante pentru seniori sub genericul Serată de Crăciun: Magia Sărbătorilor de Iarnă. Înscrierile participanților au loc în perioada 2-10 decembrie 2026, la sediul Centrului de Zi pentru Persoane Vârstnice. Serata dansantă a devenit o tradiție în localitate și reprezintă un prilej de reconectare pentru vârstnici.</p>
+  <p class="card-meta">
+    <span class="trust trust--ok" title="Cum este construită această informație"><i aria-hidden="true"></i>Sinteză din 2 publicații · 2 confirmări încrucișate · generată automat</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <time datetime="2026-11-27T21:05:29+00:00">27 noiembrie 2026, 23:05</time>
+    <span class="sep" aria-hidden="true">·</span>
+    <span class="reading-time">~1 min</span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Surse:</b><a href="https://focuspress.ro/magia-craciunului-pe-ringul-de-dans-seniorii-din-navodari-sunt-invitati-la-o-noua-serata-dansanta-0e711d639/" target="_blank" rel="noopener noreferrer">FocusPress</a>, <a href="https://www.dobrogeaonline.ro/seniorii-din-navodari-sunt-invitati-la-o-noua-seara-de-dans-in-spiritul-craciunului/" target="_blank" rel="noopener noreferrer">Dobrogea Online</a></span>
+  </p>
+</article>
+<article class="card" data-cat="local" data-source="Știri de Buzău" data-title="Galleria Mall Buzău găzduiește cea de-a treia ediție a competiției Buzău Kendama Open">
   <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/aplicatia-primariei-timisoara-conduce-clasamentul-gala-inovarii-sectorul-public/">Aplicația Primăriei Timișoara conduce clasamentul la Gala Inovării în Sectorul Public</a></h3>  <p class="summary">Platforma &#39;Timișoara CityApp&#39; a obținut primul loc și cel mai mare punctaj în etapa națională de selecție, beneficiind de susținerea a peste 26.000 de votanți.</p>
+<h3 class="card-title"><a href="/local/galleria-mall-buzau-gazduieste-cea-de-treia-editie-competitiei-buzau-kendama/">Galleria Mall Buzău găzduiește cea de-a treia ediție a competiției Buzău Kendama Open</a></h3>  <p class="summary">Pasionații de kendama sunt așteptați sâmbătă, 28 noiembrie 2026, la Galleria Mall Buzău, pentru a participa la întrecerea dedicată îndemânării și sporturilor recreative, aflată la a treia ediție.</p>
   <p class="card-meta">
     <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
     <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:34:59+00:00">27 noiembrie 2026, 13:34</time>
+    <time datetime="2026-11-27T21:05:29+00:00">27 noiembrie 2026, 23:05</time>
     <span class="sep" aria-hidden="true">·</span>
     <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://www.tion.ro/stirile-judetului-timis/aplicatia-primariei-timisoara-pe-primul-loc-in-etapa-nationala-de-selectie-va-fi-lansata-oficial-saptamana-viitoare-2397045/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator" target="_blank" rel="noopener noreferrer">Timiș Online</a></span>
-  </p>
-</article>
-<article class="card" data-cat="local" data-source="Primăria Feldioara" data-title="Anunt colectiv privind comunicarea actelor administrativ fiscale 27.11.2026" data-judet="BRASOV">
-  <p class="card-kicker"><span class="badge">Local</span></p>
-<h3 class="card-title"><a href="/local/anunt-colectiv-privind-comunicarea-actelor-administrativ-fiscale-27-11-2026/">Anunt colectiv privind comunicarea actelor administrativ fiscale 27.11.2026</a></h3>  <p class="summary">Anunt colectiv privind comunicarea actelor administrativ fiscale_27.11.2026</p>
-  <p class="card-meta">
-    <span class="trust trust--plain" title="Cum este construită această informație"><i aria-hidden="true"></i>Rezumat dintr-o sursă · generat automat</span>
-    <span class="sep" aria-hidden="true">·</span>
-    <time datetime="2026-11-27T11:32:41+00:00">27 noiembrie 2026, 13:32</time>
-    <span class="sep" aria-hidden="true">·</span>
-    <span class="reading-time">~1 min</span>
-    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://primaria-feldioara.ro/anunt-colectiv-privind-comunicarea-actelor-administrativ-fiscale-27-11-2026/" target="_blank" rel="noopener noreferrer">Primăria Feldioara</a></span>
+    <span class="sep" aria-hidden="true">·</span><span class="sources-inline"><b>Sursă:</b><a href="https://stiridebuzau.ro/kendama-open-revine-la-galleria-mall-buzau-competitia-ajunge-la-cea-de-a-treia-editie/" target="_blank" rel="noopener noreferrer">Știri de Buzău</a></span>
   </p>
 </article>
   </section>
   <nav class="pagination" aria-label="Navigare pagini">
 <a href="/local/195/" rel="prev" aria-label="Pagina anterioară">‹</a>
-<a href="/local/" aria-label="Pagina 1">1</a><span class="gap" aria-hidden="true">…</span><a href="/local/194/" aria-label="Pagina 194">194</a><a href="/local/195/" aria-label="Pagina 195">195</a><span class="current" aria-current="page">196</span><a href="/local/197/" aria-label="Pagina 197">197</a><a href="/local/198/" aria-label="Pagina 198">198</a><span class="gap" aria-hidden="true">…</span><a href="/local/681/" aria-label="Pagina 681">681</a><a href="/local/197/" rel="next" aria-label="Pagina următoare">›</a>
+<a href="/local/" aria-label="Pagina 1">1</a><span class="gap" aria-hidden="true">…</span><a href="/local/194/" aria-label="Pagina 194">194</a><a href="/local/195/" aria-label="Pagina 195">195</a><span class="current" aria-current="page">196</span><a href="/local/197/" aria-label="Pagina 197">197</a><a href="/local/198/" aria-label="Pagina 198">198</a><span class="gap" aria-hidden="true">…</span><a href="/local/690/" aria-label="Pagina 690">690</a><a href="/local/197/" rel="next" aria-label="Pagina următoare">›</a>
   </nav>
   </main>
 

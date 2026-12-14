@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 14 Dec 2026 01:35:57 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 16:48:48 +0000</lastBuildDate>
+    <item>
+      <title>Microsoft a remediat eroarea din Windows 11 care bloca apelurile Bluetooth</title>
+      <link>https://izz.ro/tech/microsoft-remediat-eroarea-windows-11-bloca-apelurile-bluetooth/</link>
+      <guid>https://izz.ro/tech/microsoft-remediat-eroarea-windows-11-bloca-apelurile-bluetooth/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:36:44 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/o-actualizare-windows-11-blocheaza-apelurile-bluetooth-dar-microsoft-a-lansat-deja-remedierea.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Actualizarea de securitate KB5135566 pentru Windows 11 a afectat profilul Bluetooth Hands-Free, dezactivând apelurile telefonice prin calculator. Compania a lansat deja un patch corector.</description>
+    </item>
     <item>
       <title>Președintele Microsoft avertizează că inteligența artificială poate afecta infrastructura critică în două luni</title>
       <link>https://izz.ro/ai/presedintele-microsoft-avertizeaza-inteligenta-artificiala-poate-afecta/</link>
@@ -13,7 +22,7 @@
       <pubDate>Sat, 12 Dec 2026 15:32:45 +0000</pubDate>
       <category>ai</category>
       <source url="https://spotmedia.ro/stiri/magazin-si-stiinta/inteligenta-artificiala-ar-putea-lovi-infrastructura-critica-in-urmatoarele-doua-luni-traim-pe-timp-imprumutat">Spotmedia</source>
-      <description>Brad Smith, președintele Microsoft, susține într-un interviu pentru Fortune că rețelele electrice, de apă și distribuția alimentelor riscă un incident cibernetic legat de AI. Acesta cere atenție pentru pericolele imediate, nu scenariile privind dispariția omenirii.</description>
+      <description>Rezumat generat automat de IZZ.ro. Brad Smith, președintele Microsoft, susține într-un interviu pentru Fortune că rețelele electrice, de apă și distribuția alimentelor riscă un incident cibernetic legat de AI. Acesta cere atenție pentru pericolele imediate, nu scenariile privind dispariția omenirii.</description>
     </item>
     <item>
       <title>Autoritatea pentru Energie Atomică din Regatul Unit a restricționat serviciile Microsoft după un atac cibernetic</title>
@@ -22,7 +31,7 @@
       <pubDate>Sat, 12 Dec 2026 14:53:17 +0000</pubDate>
       <category>extern</category>
       <source url="https://focuspress.ro/autoritatea-pentru-energie-atomica-din-uk-vizata-de-un-atac-cibernetic-serviciile-care-nu-pot-fi-accesate-de-angajati-26db66e6e/">FocusPress</source>
-      <description>Instituția britanică UKAEA a blocat preventiv accesul angajaților la poșta electronică și platforma Teams, în urma unui incident informatic declanșat miercuri, potrivit informațiilor publicate de Financial Times și preluate de Reuters.</description>
+      <description>Rezumat generat automat de IZZ.ro. Instituția britanică UKAEA a blocat preventiv accesul angajaților la poșta electronică și platforma Teams, în urma unui incident informatic declanșat miercuri, potrivit informațiilor publicate de Financial Times și preluate de Reuters.</description>
     </item>
     <item>
       <title>Elon Musk și giganții tech cer trecerea urgentă la noi standarde de criptare</title>
@@ -31,7 +40,7 @@
       <pubDate>Fri, 11 Dec 2026 20:29:04 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.digi24.ro/stiri/externe/sua/elon-musk-avertizeaza-ca-vechile-sisteme-de-securitate-de-pe-internet-nu-mai-sunt-sigure-apple-google-si-microsoft-cer-masuri-urgente-4076189">Digi24 Extern</source>
-      <description>Agenția Națională de Securitate a SUA a semnalat că evoluția inteligenței artificiale expune vechile metode de criptare. Apple, Google, Microsoft, OpenAI și Elon Musk solicită actualizarea rapidă a protocoalelor pentru securizarea comunicațiilor.</description>
+      <description>Rezumat generat automat de IZZ.ro. Agenția Națională de Securitate a SUA a semnalat că evoluția inteligenței artificiale expune vechile metode de criptare. Apple, Google, Microsoft, OpenAI și Elon Musk solicită actualizarea rapidă a protocoalelor pentru securizarea comunicațiilor.</description>
     </item>
     <item>
       <title>Platforma SEAP a fost suspendată temporar din cauza unor vulnerabilități informatice critice</title>
@@ -40,7 +49,7 @@
       <pubDate>Fri, 11 Dec 2026 08:32:38 +0000</pubDate>
       <category>tech</category>
       <source url="https://economedia.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html">Economedia</source>
-      <description>Autoritatea pentru Digitalizarea României a anunțat întreruperea accesului la Sistemul Electronic de Achiziții Publice. Decizia a fost luată de Directoratul Național de Securitate Cibernetică după ce compania Microsoft a identificat probleme grave de securitate.</description>
+      <description>Rezumat generat automat de IZZ.ro. Autoritatea pentru Digitalizarea României a anunțat întreruperea accesului la Sistemul Electronic de Achiziții Publice. Decizia a fost luată de Directoratul Național de Securitate Cibernetică după ce compania Microsoft a identificat probleme grave de securitate.</description>
     </item>
     <item>
       <title>România ocupă locul 70 mondial în topul atacurilor cibernetice, conform unui raport Microsoft</title>
@@ -49,7 +58,7 @@
       <pubDate>Mon, 07 Dec 2026 19:50:20 +0000</pubDate>
       <category>tech</category>
       <source url="https://economedia.ro/romania-pe-locul-70-in-lume-in-clasamentul-tarilor-afectate-de-atacuri-cibernetice-microsoft-avertizeaza-ca-ai-a-redus-durata-unui-atac-de-la-zile-la-minute.html">Economedia</source>
-      <description>Raportul Microsoft Digital Defense pe 2026 arată că atacurile informatice care vizau utilizatorii din România sunt tot mai rapide, instrumentele de inteligență artificială reducând durata de desfășurare a acestora de la câteva zile la doar câteva minute.</description>
+      <description>Rezumat generat automat de IZZ.ro. Raportul Microsoft Digital Defense pe 2026 arată că atacurile informatice care vizau utilizatorii din România sunt tot mai rapide, instrumentele de inteligență artificială reducând durata de desfășurare a acestora de la câteva zile la doar câteva minute.</description>
     </item>
     <item>
       <title>Microsoft elimină din Windows 11 suportul pentru perifericele USB și Bluetooth vechi</title>
@@ -58,7 +67,7 @@
       <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
       <category>tech</category>
       <source url="https://zonait.ro/drivere-windows-11/">ZonaIT</source>
-      <description>Compania Microsoft renunță la driverele învechite pentru porturi USB, accesorii Bluetooth și dispozitive FireWire pentru a bloca atacurile cibernetice asistate de inteligență artificială. Măsura vizează înlăturarea breșelor de securitate din noul sistem de operare.</description>
+      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft renunță la driverele învechite pentru porturi USB, accesorii Bluetooth și dispozitive FireWire pentru a bloca atacurile cibernetice asistate de inteligență artificială. Măsura vizează înlăturarea breșelor de securitate din noul sistem de operare.</description>
     </item>
     <item>
       <title>Microsoft a lansat o actualizare DirectX 12 ce integrează tehnologii de procesare neurală</title>
@@ -67,7 +76,7 @@
       <pubDate>Thu, 03 Dec 2026 10:10:42 +0000</pubDate>
       <category>tech</category>
       <source url="https://zonait.ro/directx-12-1-621/">ZonaIT</source>
-      <description>Noua versiune a API-ului DirectX 12 oferă dezvoltatorilor de jocuri instrumente avansate de randare neuronală. Tehnologiile incluse în Shader Model 6.10 pot crește de până la zece ori viteza motoarelor grafice moderne.</description>
+      <description>Rezumat generat automat de IZZ.ro. Noua versiune a API-ului DirectX 12 oferă dezvoltatorilor de jocuri instrumente avansate de randare neuronală. Tehnologiile incluse în Shader Model 6.10 pot crește de până la zece ori viteza motoarelor grafice moderne.</description>
     </item>
     <item>
       <title>ASUS consideră că 8GB RAM sunt suficienți pentru laptopurile din gama de buget</title>
@@ -76,7 +85,7 @@
       <pubDate>Wed, 02 Dec 2026 13:49:17 +0000</pubDate>
       <category>tech</category>
       <source url="https://zonait.ro/asus-8gb-ram/">ZonaIT</source>
-      <description>Producătorul de tehnologie ASUS estimează că echiparea laptopurilor de nivel mediu și economic cu 8GB de memorie RAM rămâne o opțiune viabilă pentru anii 2026-2027, în urma colaborării cu Microsoft.</description>
+      <description>Rezumat generat automat de IZZ.ro. Producătorul de tehnologie ASUS estimează că echiparea laptopurilor de nivel mediu și economic cu 8GB de memorie RAM rămâne o opțiune viabilă pentru anii 2026-2027, în urma colaborării cu Microsoft.</description>
     </item>
     <item>
       <title>Amazon lansează aplicațiile Quick Docs, Sheets și Slides pentru a rivaliza cu Google</title>
@@ -85,7 +94,7 @@
       <pubDate>Mon, 30 Nov 2026 17:30:15 +0000</pubDate>
       <category>tech</category>
       <source url="https://economedia.ro/amazon-web-services-concureaza-direct-cu-google-si-microsoft-compania-lanseaza-quick-docs-quick-sheets-si-quick-slide.html">Economedia</source>
-      <description>Divizia Amazon Web Services a lansat noi instrumente de productivitate bazate pe inteligență artificială. Aplicațiile sunt concepute ca alternative native la produsele similare furnizate de Microsoft și Google pe piața spațiilor de lucru digitale.</description>
+      <description>Rezumat generat automat de IZZ.ro. Divizia Amazon Web Services a lansat noi instrumente de productivitate bazate pe inteligență artificială. Aplicațiile sunt concepute ca alternative native la produsele similare furnizate de Microsoft și Google pe piața spațiilor de lucru digitale.</description>
     </item>
     <item>
       <title>Franța și statele UE au niveluri diferite de dependență de giganții tehnologici americani</title>
@@ -94,7 +103,7 @@
       <pubDate>Fri, 27 Nov 2026 09:41:42 +0000</pubDate>
       <category>extern</category>
       <source url="https://www.politico.eu/article/ue-tech-americaine-dependance-souverainete-ia-cloud/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>O cercetare recentă arată că țările Uniunii Europene înregistrează discrepanțe majore în utilizarea serviciilor digitale furnizate de companii americane precum Amazon, Microsoft și Google pentru infrastructura publică.</description>
+      <description>Rezumat generat automat de IZZ.ro. O cercetare recentă arată că țările Uniunii Europene înregistrează discrepanțe majore în utilizarea serviciilor digitale furnizate de companii americane precum Amazon, Microsoft și Google pentru infrastructura publică.</description>
     </item>
     <item>
       <title>Microsoft instituie starea de alertă internă după o pană globală de sistem</title>
@@ -103,7 +112,7 @@
       <pubDate>Wed, 25 Nov 2026 21:00:20 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.g4media.ro/microsoft-declanseaza-cod-rosu-dupa-o-intrerupere-globala-o-defectiune-informatica-nedetectata-a-afectat-servicii-la-nivel-mondial.html">G4Media</source>
-      <description>Gigantul tehnologic a declanșat procedura „Code Red” în urma unei defecțiuni informatice de 24 de ore care a afectat aplicații majore, precum Outlook, Teams și Exchange, la scară mondială.</description>
+      <description>Rezumat generat automat de IZZ.ro. Gigantul tehnologic a declanșat procedura „Code Red” în urma unei defecțiuni informatice de 24 de ore care a afectat aplicații majore, precum Outlook, Teams și Exchange, la scară mondială.</description>
     </item>
     <item>
       <title>Microsoft testează o actualizare software pentru Xbox Series X pentru creșterea performanței</title>
@@ -112,7 +121,7 @@
       <pubDate>Sun, 22 Nov 2026 08:00:00 +0000</pubDate>
       <category>tech</category>
       <source url="https://zonait.ro/microsoft-actualizare-xbox/">ZonaIT</source>
-      <description>Compania Microsoft optimizează sistemul Xbox Series X cu ajutorul unui compilator experimental dezvoltat alături de comunitatea Linux și Valve. Actualizarea pregătește consola pentru lansarea GTA VI, oferind un spor de performanță de până la 16 procente.</description>
+      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft optimizează sistemul Xbox Series X cu ajutorul unui compilator experimental dezvoltat alături de comunitatea Linux și Valve. Actualizarea pregătește consola pentru lansarea GTA VI, oferind un spor de performanță de până la 16 procente.</description>
     </item>
     <item>
       <title>Donald Trump amenință cu tarife vamale companiile care construiesc centre de date în afara SUA</title>
@@ -121,7 +130,7 @@
       <pubDate>Sat, 21 Nov 2026 10:45:05 +0000</pubDate>
       <category>economic</category>
       <source url="https://economedia.ro/trump-ameninta-cu-taxe-uriase-companiile-care-construiesc-centre-de-date-in-strainatate.html">Economedia</source>
-      <description>Liderul american a anunțat impunerea unor taxe substanțiale pentru firmele din tehnologie care dezvoltă infrastructură digitală în străinătate. Măsura ar putea influența strategia unor corporații majore precum Google, Amazon și Microsoft.</description>
+      <description>Rezumat generat automat de IZZ.ro. Liderul american a anunțat impunerea unor taxe substanțiale pentru firmele din tehnologie care dezvoltă infrastructură digitală în străinătate. Măsura ar putea influența strategia unor corporații majore precum Google, Amazon și Microsoft.</description>
     </item>
     <item>
       <title>Șeful Microsoft explică valul de plecări voluntare din companie</title>
@@ -130,7 +139,7 @@
       <pubDate>Thu, 19 Nov 2026 13:08:31 +0000</pubDate>
       <category>tech</category>
       <source url="https://cursdeguvernare.ro/ceo-ul-microsoft-satya-nadella-explica-de-ce-a-cerut-unui-numar-de-60-000-de-angajati-sa-plece-din-companie-din-cauza-ai-dar-nu-la-modul-in-care-v-ati-putea-astepta.html">Curs de Guvernare</source>
-      <description>Satya Nadella a justificat oferirea de pachete compensatorii pentru 60.000 de angajați prin prisma noilor cerințe impuse de evoluția inteligenței artificiale pe piața muncii actuale.</description>
+      <description>Rezumat generat automat de IZZ.ro. Satya Nadella a justificat oferirea de pachete compensatorii pentru 60.000 de angajați prin prisma noilor cerințe impuse de evoluția inteligenței artificiale pe piața muncii actuale.</description>
     </item>
     <item>
       <title>Microsoft integrează aplicațiile Office în Copilot, pe care îl consideră noul sistem de operare pentru muncă</title>
@@ -139,7 +148,7 @@
       <pubDate>Thu, 19 Nov 2026 10:49:38 +0000</pubDate>
       <category>ai</category>
       <source url="https://zonait.ro/microsoft-copilot-office/">ZonaIT</source>
-      <description>Directorul executiv al companiei Microsoft, Satya Nadella, a lansat oficial versiunile Word, Excel și PowerPoint integrate direct în asistentul Copilot. Tehnologia este promovată ca un nou ecosistem digital menit să redefinească modul în care angajații își desfășoară activitatea.</description>
+      <description>Rezumat generat automat de IZZ.ro. Directorul executiv al companiei Microsoft, Satya Nadella, a lansat oficial versiunile Word, Excel și PowerPoint integrate direct în asistentul Copilot. Tehnologia este promovată ca un nou ecosistem digital menit să redefinească modul în care angajații își desfășoară activitatea.</description>
     </item>
     <item>
       <title>Un proiect open-source încearcă să recreeze Windows 11 fără tehnologia Microsoft</title>
@@ -148,7 +157,7 @@
       <pubDate>Wed, 18 Nov 2026 12:49:01 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.connect.ro/2026/11/18/entuziastii-recreaza-windows-11-fara-microsoft/">Connect.ro</source>
-      <description>Inițiativa LiberNT propune o alternativă de tip open-source inspirată din ReactOS, menită să ofere compatibilitate cu aplicațiile moderne de Windows și Linux, aflându-se momentan într-o fază experimentală.</description>
+      <description>Rezumat generat automat de IZZ.ro. Inițiativa LiberNT propune o alternativă de tip open-source inspirată din ReactOS, menită să ofere compatibilitate cu aplicațiile moderne de Windows și Linux, aflându-se momentan într-o fază experimentală.</description>
     </item>
     <item>
       <title>Microsoft dezvoltă consola Xbox Project Helix capabilă să ruleze jocuri create pentru PC-uri</title>
@@ -157,7 +166,7 @@
       <pubDate>Mon, 16 Nov 2026 10:22:38 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.connect.ro/2026/11/16/project-helix-va-fi-o-consola-capabila-sa-ruleze-jocuri-de-pc-nu-invers/">Connect.ro</source>
-      <description>Vicepreședintele diviziei Xbox, Jason Ronald, a oferit detalii despre viitoarea consolă Project Helix. Noul dispozitiv dezvoltat de Microsoft va rula jocuri create pentru PC și va include tehnologii avansate de randare neuronală.</description>
+      <description>Rezumat generat automat de IZZ.ro. Vicepreședintele diviziei Xbox, Jason Ronald, a oferit detalii despre viitoarea consolă Project Helix. Noul dispozitiv dezvoltat de Microsoft va rula jocuri create pentru PC și va include tehnologii avansate de randare neuronală.</description>
     </item>
     <item>
       <title>Microsoft elimină suportul pentru documentele Word create anterior versiunii Office 2010</title>
@@ -166,7 +175,7 @@
       <pubDate>Sun, 15 Nov 2026 08:00:00 +0000</pubDate>
       <category>tech</category>
       <source url="https://zonait.ro/microsoft-formatare-word/">ZonaIT</source>
-      <description>Compania Microsoft renunță la suportul oferit pentru documentele Word vechi deschise în modul de compatibilitate. Fișierele create cu versiuni anterioare ediției Office 2010 pot fi vizualizate în continuare, însă formatarea originală a textelor nu va mai fi păstrată.</description>
+      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft renunță la suportul oferit pentru documentele Word vechi deschise în modul de compatibilitate. Fișierele create cu versiuni anterioare ediției Office 2010 pot fi vizualizate în continuare, însă formatarea originală a textelor nu va mai fi păstrată.</description>
     </item>
     <item>
       <title>O pană globală a serviciilor Microsoft 365 a blocat activitatea numeroaselor instituții publice și companii</title>
@@ -175,7 +184,7 @@
       <pubDate>Sun, 15 Nov 2026 00:38:25 +0000</pubDate>
       <category>tech</category>
       <source url="https://adevarul.ro/economie/cum-a-reusit-o-defectiune-microsoft-sa-blocheze-2571557.html">Adevărul</source>
-      <description>Defecțiunea tehnică de amploare înregistrată de sistemul Microsoft 365 a paralizat temporar activitatea din spitale, instanțe, școli și agenții guvernamentale din întreaga lume, evidențiind riscurile dependenței tehnologice de un singur furnizor de software.</description>
+      <description>Rezumat generat automat de IZZ.ro. Defecțiunea tehnică de amploare înregistrată de sistemul Microsoft 365 a paralizat temporar activitatea din spitale, instanțe, școli și agenții guvernamentale din întreaga lume, evidențiind riscurile dependenței tehnologice de un singur furnizor de software.</description>
     </item>
     <item>
       <title>Microsoft a remediat pana globală care a afectat serviciile destinate utilizatorilor și companiilor</title>
@@ -184,7 +193,7 @@
       <pubDate>Sat, 14 Nov 2026 10:03:00 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.profit.ro/povesti-cu-profit/it-c/anunt-microsoft-pana-globala-care-i-a-blocat-serviciile-a-fost-rezolvata-ce-probleme-mai-persista-pentru-companii-22986984?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
-      <description>Compania tehnologică Microsoft a anunțat restabilirea completă a serviciilor destinate consumatorilor individuali, după o întrerupere majoră la nivel mondial care blocase temporar accesul utilizatorilor și al companiilor.</description>
+      <description>Rezumat generat automat de IZZ.ro. Compania tehnologică Microsoft a anunțat restabilirea completă a serviciilor destinate consumatorilor individuali, după o întrerupere majoră la nivel mondial care blocase temporar accesul utilizatorilor și al companiilor.</description>
     </item>
     <item>
       <title>Microsoft a restabilit complet serviciile digitale după pana globală</title>
@@ -193,7 +202,7 @@
       <pubDate>Sat, 14 Nov 2026 09:01:00 +0000</pubDate>
       <category>tech</category>
       <source url="https://observatornews.ro/tehnologie/microsoft-anunta-ca-functionarea-normala-a-serviciului-outlook-a-fost-restabilita-672330.html">Observator, Curs de Guvernare, Ziua de Cluj, News Brașov, Economica</source>
-      <description>Compania Microsoft a anunțat remedierea completă a serviciilor sale în urma unei penei informatice globale care a durat peste 24 de ore. Întreruperea tehnică a vizat platformele Outlook, Microsoft Teams și asistentul bazat pe inteligență artificială Copilot. Pana informatică a afectat utilizatori și instituții din peste 70 de țări.</description>
+      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft a anunțat remedierea completă a serviciilor sale în urma unei penei informatice globale care a durat peste 24 de ore. Întreruperea tehnică a vizat platformele Outlook, Microsoft Teams și asistentul bazat pe inteligență artificială Copilot. Pana informatică a afectat utilizatori și instituții din peste 70 de țări.</description>
     </item>
     <item>
       <title>Serviciile Outlook și Teams au revenit la normal după o pană globală de 24 de ore</title>
@@ -202,7 +211,7 @@
       <pubDate>Sat, 14 Nov 2026 00:14:02 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.dobrogeaonline.ro/outlook-si-teams-isi-reiau-functionarea-normala-dupa-o-intrerupere-globala-de-aproape-24-de-ore/">Dobrogea Online</source>
-      <description>Microsoft a remediat întreruperea majoră care a afectat utilizatorii Outlook și Teams din 74 de țări timp de aproape o zi, compania precizând că nu a fost vorba despre un atac cibernetic.</description>
+      <description>Rezumat generat automat de IZZ.ro. Microsoft a remediat întreruperea majoră care a afectat utilizatorii Outlook și Teams din 74 de țări timp de aproape o zi, compania precizând că nu a fost vorba despre un atac cibernetic.</description>
     </item>
     <item>
       <title>Defecțiunea Microsoft ar putea deveni cea mai costisitoare pană IT din istorie</title>
@@ -211,7 +220,7 @@
       <pubDate>Fri, 13 Nov 2026 19:54:05 +0000</pubDate>
       <category>tech</category>
       <source url="https://stirileprotv.ro/stiri/international/incidentul-microsoft-ar-putea-deveni-unul-dintre-cele-mai-costisitoare-intreruperi-tehnologice-din-istorie.html">Știrile ProTV</source>
-      <description>După aproape o zi întreagă de perturbări majore, serviciile companiei Microsoft au revenit la parametri normali, însă impactul economic și tehnic negativ va continua să se resimtă pe termen lung.</description>
+      <description>Rezumat generat automat de IZZ.ro. După aproape o zi întreagă de perturbări majore, serviciile companiei Microsoft au revenit la parametri normali, însă impactul economic și tehnic negativ va continua să se resimtă pe termen lung.</description>
     </item>
     <item>
       <title>Pana Microsoft relansează discuțiile privind suveranitatea digitală în Europa</title>
@@ -220,7 +229,7 @@
       <pubDate>Fri, 13 Nov 2026 17:32:11 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.politico.eu/article/microsoft-outage-renews-european-calls-to-detox-from-us-tech/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>Incidentul informatic recent cu produsele Microsoft determină oficialii europeni să solicite urgent controlul asupra propriei infrastructuri digitale, având în vedere că doar o mică parte din servicii rulează pe sisteme locale.</description>
+      <description>Rezumat generat automat de IZZ.ro. Incidentul informatic recent cu produsele Microsoft determină oficialii europeni să solicite urgent controlul asupra propriei infrastructuri digitale, având în vedere că doar o mică parte din servicii rulează pe sisteme locale.</description>
     </item>
     <item>
       <title>Instituțiile UE au rămas neafectate de pana globală Microsoft</title>
@@ -229,7 +238,7 @@
       <pubDate>Fri, 13 Nov 2026 13:36:35 +0000</pubDate>
       <category>extern</category>
       <source url="https://www.politico.eu/article/eu-institutions-survive-microsoft-outage-unscathed/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</source>
-      <description>Sistemele informatice ale Comisiei Europene, Consiliului UE și Parlamentului European au funcționat în regim normal, evitând blocajele majore generate de pana globală a gigantului american Microsoft.</description>
+      <description>Rezumat generat automat de IZZ.ro. Sistemele informatice ale Comisiei Europene, Consiliului UE și Parlamentului European au funcționat în regim normal, evitând blocajele majore generate de pana globală a gigantului american Microsoft.</description>
     </item>
     <item>
       <title>Căutarea din Windows 11 permite modificarea setărilor sistemului direct din interfață</title>
@@ -238,7 +247,7 @@
       <pubDate>Fri, 13 Nov 2026 09:48:13 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.connect.ro/2026/11/13/cautarea-din-windows-11-poate-modifica-setarile-fara-a-mai-deschide-alta-fereastra/">Connect.ro</source>
-      <description>Microsoft a introdus opțiunea de acțiuni integrate în bara de căutare din Windows 11 pentru membrii programului Insider. Utilizatorii pot ajusta acum volumul, setările generale sau ferestrele aplicațiilor fără să mai deschidă meniuri suplimentare din sistem.</description>
+      <description>Rezumat generat automat de IZZ.ro. Microsoft a introdus opțiunea de acțiuni integrate în bara de căutare din Windows 11 pentru membrii programului Insider. Utilizatorii pot ajusta acum volumul, setările generale sau ferestrele aplicațiilor fără să mai deschidă meniuri suplimentare din sistem.</description>
     </item>
     <item>
       <title>Pană globală și erori de remediere la Microsoft</title>
@@ -247,7 +256,7 @@
       <pubDate>Fri, 13 Nov 2026 07:03:25 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.economica.net/alerta-la-microsoft-eforturile-de-remediere-a-penei-nu-au-functionat-asa-cum-era-prevazut-anuntul-gigantului-pentru-utilizatori_994925.html">Economica</source>
-      <description>Microsoft a întâmpinat dificultăți majore în soluționarea problemelor tehnice care au afectat platformele Outlook, Teams și Copilot. Întreruperile serviciilor au perturbat activitatea companiilor și guvernelor la nivel mondial.</description>
+      <description>Rezumat generat automat de IZZ.ro. Microsoft a întâmpinat dificultăți majore în soluționarea problemelor tehnice care au afectat platformele Outlook, Teams și Copilot. Întreruperile serviciilor au perturbat activitatea companiilor și guvernelor la nivel mondial.</description>
     </item>
     <item>
       <title>Pană informatică globală la Microsoft afectează zeci de țări</title>
@@ -256,7 +265,7 @@
       <pubDate>Fri, 13 Nov 2026 07:00:43 +0000</pubDate>
       <category>tech</category>
       <source url="https://newsbv.ro/pana-globala-microsoft-afecteaza-milioane-de-utilizatori/">News Brașov</source>
-      <description>Serviciile digitale Microsoft, incluzând Outlook și Teams, au suferit întreruperi majore în 74 de state, afectând zeci de mii de utilizatori din cauza unor probleme tehnice extinse.</description>
+      <description>Rezumat generat automat de IZZ.ro. Serviciile digitale Microsoft, incluzând Outlook și Teams, au suferit întreruperi majore în 74 de state, afectând zeci de mii de utilizatori din cauza unor probleme tehnice extinse.</description>
     </item>
     <item>
       <title>Pană globală afectează serviciile Microsoft Outlook și Microsoft 365</title>
@@ -265,7 +274,7 @@
       <pubDate>Fri, 13 Nov 2026 06:42:00 +0000</pubDate>
       <category>tech</category>
       <source url="https://observatornews.ro/tehnologie/pana-globala-la-microsoft-outlook-teams-si-copilot-afectate-remedierea-nu-decurge-conform-asteptarilor-672209.html">Observator, Digi24 Extern</source>
-      <description>Microsoft a anunțat că măsurile luate pentru remedierea problemei nu funcționează conform aștetărilor. Pana s-a răspândit global în decurs de o oră, afectând servicii din 74 de țări și regiuni, conform platformei Downdetector.</description>
+      <description>Rezumat generat automat de IZZ.ro. Microsoft a anunțat că măsurile luate pentru remedierea problemei nu funcționează conform aștetărilor. Pana s-a răspândit global în decurs de o oră, afectând servicii din 74 de țări și regiuni, conform platformei Downdetector.</description>
     </item>
     <item>
       <title>Serviciile Microsoft au fost afectate de o pană majoră resimțită și în România</title>
@@ -274,7 +283,7 @@
       <pubDate>Thu, 12 Nov 2026 22:01:35 +0000</pubDate>
       <category>tech</category>
       <source url="https://adevarul.ro/stil-de-viata/tehnologie/pana-majora-la-microsoft-probleme-raportate-joi-2571141.html">Adevărul</source>
-      <description>Utilizatori din mai multe regiuni ale lumii, inclusiv din România, au întâmpinat dificultăți majore în accesarea serviciilor digitale oferite de compania Microsoft în cursul serii de joi.</description>
+      <description>Rezumat generat automat de IZZ.ro. Utilizatori din mai multe regiuni ale lumii, inclusiv din România, au întâmpinat dificultăți majore în accesarea serviciilor digitale oferite de compania Microsoft în cursul serii de joi.</description>
     </item>
     <item>
       <title>Serviciul de e-mail Outlook a suferit o pană globală de funcționare</title>
@@ -283,7 +292,7 @@
       <pubDate>Thu, 12 Nov 2026 21:14:54 +0000</pubDate>
       <category>tech</category>
       <source url="https://stirileprotv.ro/stiri/international/pana-globala-la-outlook-peste-97-000-de-utilizatori-au-raportat-probleme-de-acces-chiar-si-in-romania.html">Știrile ProTV</source>
-      <description>Aplicația Outlook a Microsoft s-a confruntat cu o întrerupere majoră de funcționare, zeci de mii de utilizatori din întreaga lume, inclusiv din România, raportând dificultăți majore de acces.</description>
+      <description>Rezumat generat automat de IZZ.ro. Aplicația Outlook a Microsoft s-a confruntat cu o întrerupere majoră de funcționare, zeci de mii de utilizatori din întreaga lume, inclusiv din România, raportând dificultăți majore de acces.</description>
     </item>
     <item>
       <title>Microsoft introduce opțiunea de dezactivare a răspunsurilor AI în motorul Bing</title>
@@ -292,7 +301,7 @@
       <pubDate>Thu, 12 Nov 2026 15:30:53 +0000</pubDate>
       <category>ai</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/microsoft-le-permite-utilizatorilor-sa-dezactiveze-raspunsurile-ai-din-bing-google-merge-in-directia-opusa.html">Monitorul de Galați</source>
-      <description>Spre deosebire de Google, care integrează forțat funcțiile bazate pe inteligență artificială în căutări, Microsoft a lansat extensii care permit utilizatorilor să dezactiveze rezultatele generate de AI pe Bing.</description>
+      <description>Rezumat generat automat de IZZ.ro. Spre deosebire de Google, care integrează forțat funcțiile bazate pe inteligență artificială în căutări, Microsoft a lansat extensii care permit utilizatorilor să dezactiveze rezultatele generate de AI pe Bing.</description>
     </item>
     <item>
       <title>Microsoft lansează extensii pentru dezactivarea AI în Bing</title>
@@ -301,7 +310,7 @@
       <pubDate>Thu, 12 Nov 2026 09:22:29 +0000</pubDate>
       <category>ai</category>
       <source url="https://zonait.ro/microsoft-extensii-chrome-bing/">ZonaIT</source>
-      <description>Compania Microsoft oferă o extensie nouă pentru browserele Chrome și Edge care permite utilizatorilor să elimine definitiv rezultatele generate de inteligența artificială în căutările Bing.</description>
+      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft oferă o extensie nouă pentru browserele Chrome și Edge care permite utilizatorilor să elimine definitiv rezultatele generate de inteligența artificială în căutările Bing.</description>
     </item>
     <item>
       <title>Anthropic lansează instrumente de productivitate concurente Microsoft și Google</title>
@@ -310,7 +319,7 @@
       <pubDate>Wed, 11 Nov 2026 15:48:28 +0000</pubDate>
       <category>ai</category>
       <source url="https://www.connect.ro/2026/11/11/claude-sheets-whiteboards-data/">Connect.ro</source>
-      <description>Compania Anthropic a introdus Claude Whiteboards, Sheets și Data pentru abonații plătitori, intrând în competiție directă cu suitele office dezvoltate de Microsoft și Google.</description>
+      <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a introdus Claude Whiteboards, Sheets și Data pentru abonații plătitori, intrând în competiție directă cu suitele office dezvoltate de Microsoft și Google.</description>
     </item>
     <item>
       <title>Microsoft înlocuiește interfețele vechi de tip Windows 95 din sistemul Windows 11</title>
@@ -319,7 +328,7 @@
       <pubDate>Wed, 11 Nov 2026 15:33:30 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.connect.ro/2026/11/11/windows-11-modernizare-interfata/">Connect.ro</source>
-      <description>Gigantul american lucrează la modernizarea ferestrelor de dialog și a instrumentelor administrative învechite care persistă în Windows 11, conform anunțului făcut de oficialul companiei Marcus Ash.</description>
+      <description>Rezumat generat automat de IZZ.ro. Gigantul american lucrează la modernizarea ferestrelor de dialog și a instrumentelor administrative învechite care persistă în Windows 11, conform anunțului făcut de oficialul companiei Marcus Ash.</description>
     </item>
     <item>
       <title>GTA VI va fi disponibil prin Xbox Cloud Gaming din 19 noiembrie</title>
@@ -328,7 +337,7 @@
       <pubDate>Wed, 11 Nov 2026 10:03:39 +0000</pubDate>
       <category>tech</category>
       <source url="https://start-up.ro/gta-6-va-putea-fi-jucat-prin-xbox-cloud-gaming-de-pe-19-noiembrie/">Start-up.ro</source>
-      <description>Microsoft a confirmat că mult așteptatul joc Grand Theft Auto VI va putea fi accesat în cloud prin platforma Xbox chiar din ziua lansării, fiind compatibil inclusiv cu vechea consolă Xbox One.</description>
+      <description>Rezumat generat automat de IZZ.ro. Microsoft a confirmat că mult așteptatul joc Grand Theft Auto VI va putea fi accesat în cloud prin platforma Xbox chiar din ziua lansării, fiind compatibil inclusiv cu vechea consolă Xbox One.</description>
     </item>
     <item>
       <title>Samsung înlocuiește integrarea serviciului OneDrive cu Google Photos în aplicația Gallery</title>
@@ -337,7 +346,7 @@
       <pubDate>Wed, 11 Nov 2026 07:50:59 +0000</pubDate>
       <category>tech</category>
       <source url="https://zonait.ro/samsung-gallery-sincronizare-google/">ZonaIT, Monitorul de Galați</source>
-      <description>Samsung a încheiat colaborarea cu Microsoft privind integrarea serviciului OneDrive pe telefoanele Galaxy. Sincronizarea fotografiilor și videoclipurilor din aplicația Samsung Gallery se va realiza prin intermediul Google Photos. Deși Samsung deține o soluție proprie de stocare în cloud, compania preferă să lase datele utilizatorilor în seama unor furnizori externi. Sincronizarea directă este disponibilă inițial pe terminalele cu One UI 9, urmând să fie extinsă și pe modele anterioare.</description>
+      <description>Rezumat generat automat de IZZ.ro. Samsung a încheiat colaborarea cu Microsoft privind integrarea serviciului OneDrive pe telefoanele Galaxy. Sincronizarea fotografiilor și videoclipurilor din aplicația Samsung Gallery se va realiza prin intermediul Google Photos. Deși Samsung deține o soluție proprie de stocare în cloud, compania preferă să lase datele utilizatorilor în seama unor furnizori externi. Sincronizarea directă este disponibilă inițial pe terminalele cu One UI 9, urmând să fie extinsă și pe modele anterioare.</description>
     </item>
     <item>
       <title>Microsoft intenționează să închirieze puterea PC-urilor de gaming ale utilizatorilor pentru antrenarea modelelor AI</title>
@@ -346,7 +355,7 @@
       <pubDate>Tue, 10 Nov 2026 09:25:08 +0000</pubDate>
       <category>ai</category>
       <source url="https://zonait.ro/microsoft-antrenare-ai-gaming-pc/">ZonaIT</source>
-      <description>Compania Microsoft analizează posibilitatea de a utiliza calculatoarele de jocuri inactive pentru procesarea datelor de inteligență artificială. În schimbul resurselor hardware oferite, utilizatorii ar urmat să primească bani, credite de joc și diverse beneficii virtuale.</description>
+      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft analizează posibilitatea de a utiliza calculatoarele de jocuri inactive pentru procesarea datelor de inteligență artificială. În schimbul resurselor hardware oferite, utilizatorii ar urmat să primească bani, credite de joc și diverse beneficii virtuale.</description>
     </item>
     <item>
       <title>Microsoft pregătește actualizarea majoră Windows 11 27H2 pentru anul 2027</title>
@@ -355,7 +364,7 @@
       <pubDate>Mon, 09 Nov 2026 07:33:23 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.connect.ro/2026/11/09/windows-11-27h2-actualizare-majora/">Connect.ro</source>
-      <description>Gigantul american planifică lansarea unei versiuni extinse a sistemului de operare axată pe performanță și stabilitate, care va înlocui sau modifica elemente centrale ale platformei Windows, urmând un model similar ediției 24H2.</description>
+      <description>Rezumat generat automat de IZZ.ro. Gigantul american planifică lansarea unei versiuni extinse a sistemului de operare axată pe performanță și stabilitate, care va înlocui sau modifica elemente centrale ale platformei Windows, urmând un model similar ediției 24H2.</description>
     </item>
     <item>
       <title>Poliția olandeză a dispersat activiști de pe șantierul unui centru de date Microsoft</title>
@@ -364,7 +373,7 @@
       <pubDate>Fri, 06 Nov 2026 19:34:00 +0000</pubDate>
       <category>extern</category>
       <source url="https://www.antena3.ro/externe/activistii-au-invadat-santierul-unui-centru-de-date-microsoft-in-olanda-politia-a-intervenit-cu-gaze-lacrimogene-noi-proteste-sambata-810278.html">Antena 3 CNN</source>
-      <description>Forțele de ordine din Olanda au folosit gaze lacrimogene pentru a evacua protestatarii care au pătruns pe șantierul centrului de date Microsoft. Noi manifestații sunt programate pentru ziua de sâmbătă.</description>
+      <description>Rezumat generat automat de IZZ.ro. Forțele de ordine din Olanda au folosit gaze lacrimogene pentru a evacua protestatarii care au pătruns pe șantierul centrului de date Microsoft. Noi manifestații sunt programate pentru ziua de sâmbătă.</description>
     </item>
     <item>
       <title>Microsoft a lansat o versiune complet redesenată a aplicației Xbox pentru PC</title>
@@ -373,7 +382,7 @@
       <pubDate>Fri, 06 Nov 2026 15:54:55 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/microsoft-lanseaza-o-aplicatie-xbox-pentru-pc-complet-redesenata.html">Monitorul de Galați</source>
-      <description>Noua aplicație Xbox destinată sistemului de operare Windows aduce timpi de încărcare îmbunătățiți, o interfață simplificată similară consolei și este disponibilă inițial pentru membrii programului de testare.</description>
+      <description>Rezumat generat automat de IZZ.ro. Noua aplicație Xbox destinată sistemului de operare Windows aduce timpi de încărcare îmbunătățiți, o interfață simplificată similară consolei și este disponibilă inițial pentru membrii programului de testare.</description>
     </item>
     <item>
       <title>Toyota a fost desemnată cel mai valoros brand auto din lume în 2026</title>
@@ -382,7 +391,7 @@
       <pubDate>Thu, 05 Nov 2026 08:37:39 +0000</pubDate>
       <category>auto</category>
       <source url="https://www.autocritica.ro/live-news/toyota-cel-mai-valoros-brand-auto-din-lume-in-2026/">AutoCritica</source>
-      <description>Conform raportului Interbrand „Best Global Brands 2026”, constructorul japonez Toyota rămâne cel mai valoros brand auto global, fiind evaluat la 59,5 miliarde de dolari și ocupând locul 9 în clasamentul general.</description>
+      <description>Rezumat generat automat de IZZ.ro. Conform raportului Interbrand „Best Global Brands 2026”, constructorul japonez Toyota rămâne cel mai valoros brand auto global, fiind evaluat la 59,5 miliarde de dolari și ocupând locul 9 în clasamentul general.</description>
     </item>
     <item>
       <title>Cel mai vechi program compatibil cu Windows 11 a fost lansat în 1992</title>
@@ -391,7 +400,7 @@
       <pubDate>Wed, 04 Nov 2026 15:04:50 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.connect.ro/2026/11/04/cea-mai-veche-aplicatie-care-functioneaza-pe-windows-11-a-fost-lansata-acum-34-de-ani/">Connect.ro</source>
-      <description>Un pasionat de tehnologie a descoperit că un player audio pe 16 biți lansat în noiembrie 1992 este cea mai veche aplicație grafică funcțională pe Windows 11.</description>
+      <description>Rezumat generat automat de IZZ.ro. Un pasionat de tehnologie a descoperit că un player audio pe 16 biți lansat în noiembrie 1992 este cea mai veche aplicație grafică funcțională pe Windows 11.</description>
     </item>
     <item>
       <title>Rishi Sunak obține milioane din colaborări cu firme majore</title>
@@ -400,7 +409,7 @@
       <pubDate>Thu, 29 Oct 2026 16:03:00 +0000</pubDate>
       <category>economic</category>
       <source url="https://www.antena3.ro/externe/mapamond/cat-castiga-rishi-sunak-din-colaborarile-cu-anthropic-microsoft-si-goldman-sachs-sume-de-necrezut-pentru-cateva-ore-de-munca-809211.html">Antena 3 CNN</source>
-      <description>Fostul premier britanic Rishi Sunak încasează sume uriașe pentru colaborări punctuale cu giganți tehnologici și financiari precum Microsoft și Goldman Sachs, în timp ce își menține mandatul de parlamentar.</description>
+      <description>Rezumat generat automat de IZZ.ro. Fostul premier britanic Rishi Sunak încasează sume uriașe pentru colaborări punctuale cu giganți tehnologici și financiari precum Microsoft și Goldman Sachs, în timp ce își menține mandatul de parlamentar.</description>
     </item>
     <item>
       <title>Apple și Microsoft sunt obligate să predea datele utilizatorilor către serviciile secrete ruse</title>
@@ -409,6 +418,6 @@
       <pubDate>Thu, 29 Oct 2026 14:49:50 +0000</pubDate>
       <category>tech</category>
       <source url="https://zonait.ro/apple-si-microsoft-comunicatiile-utilizatorilor/">ZonaIT</source>
-      <description>Noile reglementări din Rusia impun giganților tehnologici să stocheze toate comunicațiile cetățenilor și să le pună la dispoziția autorităților de securitate, măsură obligatorie pentru a putea continua vânzarea de dispozitive pe piața rusă.</description>
+      <description>Rezumat generat automat de IZZ.ro. Noile reglementări din Rusia impun giganților tehnologici să stocheze toate comunicațiile cetățenilor și să le pună la dispoziția autorităților de securitate, măsură obligatorie pentru a putea continua vânzarea de dispozitive pe piața rusă.</description>
     </item>
 </channel></rss>

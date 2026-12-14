@@ -28,16 +28,18 @@
   <link rel="alternate" type="application/rss+xml" title="Corecții IZZ.ro" href="/corectii/feed.xml">
   <link rel="preload" href="/static/fonts/Newsreader-600.ro.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/Inter-400.ro.woff2" as="font" type="font/woff2" crossorigin>
-<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=d1f4eedf">
+<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=ac3689d4">
   <script src="/static/theme.js?v=a85cf26f"></script>
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://izz.ro/#organization", "@type": ["Organization", "NewsMediaOrganization"], "actionableFeedbackPolicy": "https://izz.ro/legal/contact/", "correctionsPolicy": "https://izz.ro/legal/corrections/", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "email": "contact@izz.ro", "logo": {"@id": "https://izz.ro/#logo", "@type": "ImageObject", "height": 512, "url": "https://izz.ro/static/logo.png", "width": 512}, "name": "IZZ.ro", "publishingPrinciples": "https://izz.ro/legal/method/", "url": "https://izz.ro"}, {"@id": "https://izz.ro/#website", "@type": "WebSite", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "inLanguage": "ro", "name": "IZZ.ro", "publisher": {"@id": "https://izz.ro/#organization"}, "url": "https://izz.ro/"}, {"@id": "https://izz.ro/surse/#webpage", "@type": "WebPage", "inLanguage": "ro", "isPartOf": {"@id": "https://izz.ro/#website"}, "url": "https://izz.ro/surse/"}]}</script>
   <script defer src="/static/judet.js?v=1bb10b2c"></script>
   <script defer src="/static/pwa.js?v=dfe83b63"></script>
   <script defer src="/static/editorial-updates.js?v=9d2a6457"></script>
+  <script defer src="/static/copiaza-adresa.js?v=c7136551"></script>
   <script defer src="/static/push.js?v=6eff9fac"></script>
 </head>
 <body>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
   <div class="site-header-group">
   <header class="site-header">
     <a class="brand" href="/">
@@ -72,7 +74,7 @@
   <p class="dateline">
     <span class="dateline-date">Luni, 14 decembrie 2026</span>  </p>
 
-  <main>
+  <main id="continut">
     <div id="editorial-copy-status" class="notice" role="status" hidden></div>
   <h1 class="section-title">Surse</h1>
   <p class="page-intro">Tragem din <b>657 surse</b> cu RSS oficial: publicații
@@ -128,7 +130,7 @@
             </tr>
             <tr>
               <td><a href="https://antena3.ro/" target="_blank" rel="noopener noreferrer">Antena 3 CNN</a><span class="source-publisher">Antena 3 S.A. · Intact Media Group</span></td>
-              <td>42</td><td>117</td><td>36%</td><td>2</td><td>  Nemăsurat<br><small>0/42 articole recitite</small></td>
+              <td>42</td><td>118</td><td>36%</td><td>2</td><td>  Nemăsurat<br><small>0/42 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://digi24.ro/" target="_blank" rel="noopener noreferrer">Digi24</a></td>
@@ -136,8 +138,8 @@
             </tr>
             <tr>
               <td><a href="https://hotnews.ro/" target="_blank" rel="noopener noreferrer">HotNews</a></td>
-              <td>64</td><td>137</td><td>47%</td><td>0</td><td>  <strong>13/13</strong> recitiri fără schimbare materială<br>
-  <small>10/64 articole recitite ·
+              <td>65</td><td>138</td><td>47%</td><td>0</td><td>  <strong>13/13</strong> recitiri fără schimbare materială<br>
+  <small>10/65 articole recitite ·
     <time datetime="2026-11-07T13:09:31+00:00">2026-11-07 13:09</time> –
     <time datetime="2026-11-21T02:23:12+00:00">2026-11-21 02:23</time> UTC</small>
 </td>
@@ -164,8 +166,8 @@
             </tr>
             <tr>
               <td><a href="https://stirileprotv.ro/" target="_blank" rel="noopener noreferrer">Știrile ProTV</a><span class="source-publisher">PRO TV S.R.L. · PRO TV</span></td>
-              <td>45</td><td>147</td><td>31%</td><td>5</td><td>  <strong>1/5</strong> recitiri fără schimbare materială<br>
-  <small>5/45 articole recitite ·
+              <td>46</td><td>148</td><td>31%</td><td>5</td><td>  <strong>1/5</strong> recitiri fără schimbare materială<br>
+  <small>5/46 articole recitite ·
     <time datetime="2026-11-12T11:17:54+00:00">2026-11-12 11:17</time> –
     <time datetime="2026-11-27T12:29:27+00:00">2026-11-27 12:29</time> UTC</small>
 </td>
@@ -193,7 +195,7 @@
           <tbody>
             <tr>
               <td><a href="https://criticarad.ro/" target="_blank" rel="noopener noreferrer">Critic Arad</a></td>
-              <td>16</td><td>30</td><td>53%</td><td>5</td><td>  Nemăsurat<br><small>0/16 articole recitite</small></td>
+              <td>17</td><td>32</td><td>53%</td><td>5</td><td>  Nemăsurat<br><small>0/17 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://cronicaolteniei.ro/" target="_blank" rel="noopener noreferrer">Cronica Olteniei</a></td>
@@ -201,7 +203,7 @@
             </tr>
             <tr>
               <td><a href="https://dobrogeaonline.ro/" target="_blank" rel="noopener noreferrer">Dobrogea Online</a></td>
-              <td>28</td><td>246</td><td>11%</td><td>4</td><td>  Nemăsurat<br><small>0/28 articole recitite</small></td>
+              <td>28</td><td>248</td><td>11%</td><td>4</td><td>  Nemăsurat<br><small>0/28 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://dobrogeanews.ro/" target="_blank" rel="noopener noreferrer">DobrogeaNews</a></td>
@@ -209,7 +211,7 @@
             </tr>
             <tr>
               <td><a href="https://expressdebanat.ro/" target="_blank" rel="noopener noreferrer">Express de Banat</a></td>
-              <td>22</td><td>48</td><td>46%</td><td>0</td><td>  Nemăsurat<br><small>0/22 articole recitite</small></td>
+              <td>23</td><td>49</td><td>47%</td><td>0</td><td>  Nemăsurat<br><small>0/23 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://gazetadetransilvania.ro/" target="_blank" rel="noopener noreferrer">Gazeta de Transilvania</a></td>
@@ -245,7 +247,7 @@
             </tr>
             <tr>
               <td><a href="https://ziuadevest.ro/" target="_blank" rel="noopener noreferrer">Ziua de Vest</a></td>
-              <td>25</td><td>72</td><td>35%</td><td>0</td><td>  Nemăsurat<br><small>0/25 articole recitite</small></td>
+              <td>26</td><td>74</td><td>35%</td><td>0</td><td>  Nemăsurat<br><small>0/26 articole recitite</small></td>
             </tr>
           </tbody>
         </table>
@@ -275,7 +277,7 @@
             </tr>
             <tr>
               <td><a href="https://alba24.ro/" target="_blank" rel="noopener noreferrer">Alba24</a></td>
-              <td>20</td><td>48</td><td>42%</td><td>0</td><td>  <strong>5/5</strong> recitiri fără schimbare materială<br>
+              <td>20</td><td>47</td><td>43%</td><td>0</td><td>  <strong>5/5</strong> recitiri fără schimbare materială<br>
   <small>3/20 articole recitite ·
     <time datetime="2026-11-06T19:34:59+00:00">2026-11-06 19:34</time> –
     <time datetime="2026-11-13T00:33:15+00:00">2026-11-13 00:33</time> UTC</small>
@@ -283,7 +285,7 @@
             </tr>
             <tr>
               <td><a href="https://aradon.ro/" target="_blank" rel="noopener noreferrer">ARADON</a><span class="source-publisher">Inform Media Press S.R.L. · Russmedia</span></td>
-              <td>25</td><td>83</td><td>30%</td><td>1</td><td>  Nemăsurat<br><small>0/25 articole recitite</small></td>
+              <td>24</td><td>82</td><td>29%</td><td>1</td><td>  Nemăsurat<br><small>0/24 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://argesulonline.ro/" target="_blank" rel="noopener noreferrer">Argeș Online</a></td>
@@ -299,7 +301,7 @@
             </tr>
             <tr>
               <td><a href="https://bizbrasov.ro/" target="_blank" rel="noopener noreferrer">BizBrașov</a></td>
-              <td>77</td><td>102</td><td>75%</td><td>4</td><td>  Nemăsurat<br><small>0/76 articole recitite</small></td>
+              <td>78</td><td>103</td><td>76%</td><td>4</td><td>  Nemăsurat<br><small>0/77 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://bzi.ro/" target="_blank" rel="noopener noreferrer">BZI Iași</a></td>
@@ -323,7 +325,7 @@
             </tr>
             <tr>
               <td><a href="https://desteptarea.ro/" target="_blank" rel="noopener noreferrer">Desteptarea.ro</a></td>
-              <td>12</td><td>19</td><td>63%</td><td>1</td><td>  Nemăsurat<br><small>0/12 articole recitite</small></td>
+              <td>13</td><td>20</td><td>65%</td><td>1</td><td>  Nemăsurat<br><small>0/13 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://emaramures.ro/" target="_blank" rel="noopener noreferrer">eMaramureș</a></td>
@@ -331,11 +333,11 @@
             </tr>
             <tr>
               <td><a href="https://estnews.ro/" target="_blank" rel="noopener noreferrer">Est News</a></td>
-              <td>5</td><td>17</td><td>29%</td><td>0</td><td>  Nemăsurat<br><small>0/5 articole recitite</small></td>
+              <td>6</td><td>18</td><td>33%</td><td>0</td><td>  Nemăsurat<br><small>0/6 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://focuspress.ro/" target="_blank" rel="noopener noreferrer">FocusPress</a></td>
-              <td>149</td><td>214</td><td>70%</td><td>1</td><td>  Nemăsurat<br><small>0/149 articole recitite</small></td>
+              <td>151</td><td>217</td><td>70%</td><td>1</td><td>  Nemăsurat<br><small>0/151 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://gazetadecluj.ro/" target="_blank" rel="noopener noreferrer">Gazeta de Cluj</a></td>
@@ -351,7 +353,7 @@
             </tr>
             <tr>
               <td><a href="https://monitorulbt.ro/" target="_blank" rel="noopener noreferrer">Monitorul de Botoșani</a></td>
-              <td>12</td><td>26</td><td>46%</td><td>1</td><td>  Nemăsurat<br><small>0/12 articole recitite</small></td>
+              <td>12</td><td>27</td><td>44%</td><td>1</td><td>  Nemăsurat<br><small>0/12 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://monitoruldegalati.ro/" target="_blank" rel="noopener noreferrer">Monitorul de Galați</a></td>
@@ -371,11 +373,11 @@
             </tr>
             <tr>
               <td><a href="https://newsbv.ro/" target="_blank" rel="noopener noreferrer">News Brașov</a></td>
-              <td>28</td><td>98</td><td>29%</td><td>0</td><td>  Nemăsurat<br><small>0/28 articole recitite</small></td>
+              <td>28</td><td>99</td><td>28%</td><td>0</td><td>  Nemăsurat<br><small>0/28 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://observatorulph.ro/" target="_blank" rel="noopener noreferrer">Observatorul Prahovean</a></td>
-              <td>17</td><td>37</td><td>46%</td><td>0</td><td>  Nemăsurat<br><small>0/17 articole recitite</small></td>
+              <td>18</td><td>38</td><td>47%</td><td>0</td><td>  Nemăsurat<br><small>0/18 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://opiniatimisoarei.ro/" target="_blank" rel="noopener noreferrer">Opinia Timișoarei</a></td>
@@ -383,19 +385,19 @@
             </tr>
             <tr>
               <td><a href="https://pandurul.ro/" target="_blank" rel="noopener noreferrer">Pandurul</a></td>
-              <td>22</td><td>61</td><td>36%</td><td>0</td><td>  Nemăsurat<br><small>0/22 articole recitite</small></td>
+              <td>22</td><td>62</td><td>35%</td><td>0</td><td>  Nemăsurat<br><small>0/22 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://presasm.ro/" target="_blank" rel="noopener noreferrer">PresaSM</a></td>
-              <td>4</td><td>6</td><td>67%</td><td>1</td><td>  Nemăsurat<br><small>0/4 articole recitite</small></td>
+              <td>4</td><td>7</td><td>57%</td><td>1</td><td>  Nemăsurat<br><small>0/4 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://pressalert.ro/" target="_blank" rel="noopener noreferrer">PressAlert Timișoara</a></td>
-              <td>18</td><td>45</td><td>40%</td><td>1</td><td>  Nemăsurat<br><small>0/18 articole recitite</small></td>
+              <td>19</td><td>46</td><td>41%</td><td>1</td><td>  Nemăsurat<br><small>0/19 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://rasunetul.ro/" target="_blank" rel="noopener noreferrer">Răsunetul</a></td>
-              <td>11</td><td>38</td><td>29%</td><td>3</td><td>  <strong>1/1</strong> recitiri fără schimbare materială<br>
+              <td>11</td><td>39</td><td>28%</td><td>3</td><td>  <strong>1/1</strong> recitiri fără schimbare materială<br>
   <small>1/11 articole recitite ·
     <time datetime="2026-11-14T22:34:56+00:00">2026-11-14 22:34</time> –
     <time datetime="2026-11-15T02:48:41+00:00">2026-11-15 02:48</time> UTC</small>
@@ -427,19 +429,19 @@
             </tr>
             <tr>
               <td><a href="https://tion.ro/" target="_blank" rel="noopener noreferrer">Timiș Online</a><span class="source-publisher">Inform Media Press S.R.L. · Russmedia</span></td>
-              <td>44</td><td>93</td><td>47%</td><td>2</td><td>  Nemăsurat<br><small>0/43 articole recitite</small></td>
+              <td>44</td><td>95</td><td>46%</td><td>2</td><td>  Nemăsurat<br><small>0/43 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://timponline.ro/" target="_blank" rel="noopener noreferrer">TimpOnline.ro</a></td>
-              <td>25</td><td>41</td><td>61%</td><td>3</td><td>  Nemăsurat<br><small>0/25 articole recitite</small></td>
+              <td>27</td><td>43</td><td>63%</td><td>3</td><td>  Nemăsurat<br><small>0/27 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://turnulsfatului.ro/" target="_blank" rel="noopener noreferrer">Turnul Sfatului</a></td>
-              <td>6</td><td>21</td><td>29%</td><td>1</td><td>  Nemăsurat<br><small>0/6 articole recitite</small></td>
+              <td>6</td><td>22</td><td>27%</td><td>1</td><td>  Nemăsurat<br><small>0/6 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://vremeanoua.ro/" target="_blank" rel="noopener noreferrer">Vremea Nouă</a></td>
-              <td>6</td><td>26</td><td>23%</td><td>0</td><td>  Nemăsurat<br><small>0/6 articole recitite</small></td>
+              <td>7</td><td>27</td><td>26%</td><td>0</td><td>  Nemăsurat<br><small>0/7 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://zi-de-zi.ro/" target="_blank" rel="noopener noreferrer">Zi de Zi</a></td>
@@ -447,7 +449,7 @@
             </tr>
             <tr>
               <td><a href="https://zcj.ro/" target="_blank" rel="noopener noreferrer">Ziua de Cluj</a></td>
-              <td>24</td><td>58</td><td>41%</td><td>1</td><td>  <strong>11/11</strong> recitiri fără schimbare materială<br>
+              <td>24</td><td>59</td><td>41%</td><td>1</td><td>  <strong>11/11</strong> recitiri fără schimbare materială<br>
   <small>7/24 articole recitite ·
     <time datetime="2026-11-08T16:08:14+00:00">2026-11-08 16:08</time> –
     <time datetime="2026-12-01T02:09:56+00:00">2026-12-01 02:09</time> UTC</small>
@@ -1521,19 +1523,19 @@
             </tr>
             <tr>
               <td><a href="https://economedia.ro/" target="_blank" rel="noopener noreferrer">Economedia</a></td>
-              <td>32</td><td>92</td><td>35%</td><td>0</td><td>  <strong>4/4</strong> recitiri fără schimbare materială<br>
-  <small>3/32 articole recitite ·
+              <td>33</td><td>95</td><td>35%</td><td>0</td><td>  <strong>4/4</strong> recitiri fără schimbare materială<br>
+  <small>3/33 articole recitite ·
     <time datetime="2026-11-12T19:04:57+00:00">2026-11-12 19:04</time> –
     <time datetime="2026-11-22T15:27:08+00:00">2026-11-22 15:27</time> UTC</small>
 </td>
             </tr>
             <tr>
               <td><a href="https://economica.net/" target="_blank" rel="noopener noreferrer">Economica</a></td>
-              <td>53</td><td>120</td><td>44%</td><td>0</td><td>  Nemăsurat<br><small>0/53 articole recitite</small></td>
+              <td>54</td><td>123</td><td>44%</td><td>0</td><td>  Nemăsurat<br><small>0/54 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://profit.ro/" target="_blank" rel="noopener noreferrer">Profit.ro</a><span class="source-publisher">Clever Media Network S.R.L. · Grupul Media Clever</span></td>
-              <td>37</td><td>87</td><td>43%</td><td>3</td><td>  Nemăsurat<br><small>0/37 articole recitite</small></td>
+              <td>38</td><td>89</td><td>43%</td><td>3</td><td>  Nemăsurat<br><small>0/38 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://zf.ro/" target="_blank" rel="noopener noreferrer">Ziarul Financiar</a></td>
@@ -1562,7 +1564,7 @@
             </tr>
             <tr>
               <td><a href="https://digi24.ro/" target="_blank" rel="noopener noreferrer">Digi24 Extern</a></td>
-              <td>53</td><td>118</td><td>45%</td><td>0</td><td>  Nemăsurat<br><small>0/53 articole recitite</small></td>
+              <td>53</td><td>119</td><td>45%</td><td>0</td><td>  Nemăsurat<br><small>0/53 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://moldova.europalibera.org/" target="_blank" rel="noopener noreferrer">Europa Liberă</a></td>
@@ -1599,7 +1601,7 @@
           <tbody>
             <tr>
               <td><a href="https://as.ro/" target="_blank" rel="noopener noreferrer">Antena Sport</a></td>
-              <td>31</td><td>86</td><td>36%</td><td>1</td><td>  <strong>6/6</strong> recitiri fără schimbare materială<br>
+              <td>31</td><td>87</td><td>36%</td><td>1</td><td>  <strong>6/6</strong> recitiri fără schimbare materială<br>
   <small>5/31 articole recitite ·
     <time datetime="2026-11-07T22:00:30+00:00">2026-11-07 22:00</time> –
     <time datetime="2026-11-28T04:03:10+00:00">2026-11-28 04:03</time> UTC</small>
@@ -1615,15 +1617,15 @@
             </tr>
             <tr>
               <td><a href="https://gsp.ro/" target="_blank" rel="noopener noreferrer">GSP</a><span class="source-publisher">Ringier Sportal S.R.L. · Grupul Ringier</span></td>
-              <td>55</td><td>87</td><td>63%</td><td>3</td><td>  Nemăsurat<br><small>0/55 articole recitite</small></td>
+              <td>56</td><td>88</td><td>64%</td><td>3</td><td>  Nemăsurat<br><small>0/56 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://prosport.ro/" target="_blank" rel="noopener noreferrer">ProSport</a><span class="source-publisher">Titluri Quality S.R.L. · Grupul ARCMEDIA</span></td>
-              <td>23</td><td>62</td><td>37%</td><td>0</td><td>  Nemăsurat<br><small>0/23 articole recitite</small></td>
+              <td>23</td><td>63</td><td>37%</td><td>0</td><td>  Nemăsurat<br><small>0/23 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://sport.ro/" target="_blank" rel="noopener noreferrer">Sport.ro</a><span class="source-publisher">PRO TV S.R.L. · PRO TV</span></td>
-              <td>40</td><td>86</td><td>47%</td><td>2</td><td>  Nemăsurat<br><small>0/40 articole recitite</small></td>
+              <td>41</td><td>87</td><td>47%</td><td>2</td><td>  Nemăsurat<br><small>0/41 articole recitite</small></td>
             </tr>
           </tbody>
         </table>
@@ -1673,11 +1675,11 @@
           <tbody>
             <tr>
               <td><a href="https://autocritica.ro/" target="_blank" rel="noopener noreferrer">AutoCritica</a></td>
-              <td>16</td><td>42</td><td>38%</td><td>0</td><td>  Nemăsurat<br><small>0/16 articole recitite</small></td>
+              <td>16</td><td>45</td><td>36%</td><td>0</td><td>  Nemăsurat<br><small>0/16 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://automarket.ro/" target="_blank" rel="noopener noreferrer">AutoMarket</a></td>
-              <td>27</td><td>43</td><td>63%</td><td>0</td><td>  Nemăsurat<br><small>0/27 articole recitite</small></td>
+              <td>30</td><td>46</td><td>65%</td><td>0</td><td>  Nemăsurat<br><small>0/30 articole recitite</small></td>
             </tr>
             <tr>
               <td><a href="https://piataauto.md/" target="_blank" rel="noopener noreferrer">Piata Auto MD</a></td>

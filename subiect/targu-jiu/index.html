@@ -28,16 +28,18 @@
   <link rel="alternate" type="application/rss+xml" title="Corecții IZZ.ro" href="/corectii/feed.xml">
   <link rel="preload" href="/static/fonts/Newsreader-600.ro.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/Inter-400.ro.woff2" as="font" type="font/woff2" crossorigin>
-<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=d1f4eedf">
+<style>/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py). Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie. Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI, iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */ @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/Inter-400.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/Inter-600.ro.woff2) format('woff2'); } @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/Inter-700.ro.woff2) format('woff2'); }</style>  <link rel="stylesheet" href="/static/styles.css?v=ac3689d4">
   <script src="/static/theme.js?v=a85cf26f"></script>
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://izz.ro/#organization", "@type": ["Organization", "NewsMediaOrganization"], "actionableFeedbackPolicy": "https://izz.ro/legal/contact/", "correctionsPolicy": "https://izz.ro/legal/corrections/", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "email": "contact@izz.ro", "logo": {"@id": "https://izz.ro/#logo", "@type": "ImageObject", "height": 512, "url": "https://izz.ro/static/logo.png", "width": 512}, "name": "IZZ.ro", "publishingPrinciples": "https://izz.ro/legal/method/", "url": "https://izz.ro"}, {"@id": "https://izz.ro/#website", "@type": "WebSite", "description": "\u0218tiri rom\u00e2ne\u0219ti, cu surse la vedere", "inLanguage": "ro", "name": "IZZ.ro", "publisher": {"@id": "https://izz.ro/#organization"}, "url": "https://izz.ro/"}, {"@id": "https://izz.ro/subiect/targu-jiu/#webpage", "@type": "WebPage", "inLanguage": "ro", "isPartOf": {"@id": "https://izz.ro/#website"}, "url": "https://izz.ro/subiect/targu-jiu/"}]}</script>
 <link rel="alternate" type="application/rss+xml" title="Târgu Jiu — IZZ.ro" href="/subiect/targu-jiu/feed.xml">  <script defer src="/static/judet.js?v=1bb10b2c"></script>
   <script defer src="/static/pwa.js?v=dfe83b63"></script>
   <script defer src="/static/editorial-updates.js?v=9d2a6457"></script>
+  <script defer src="/static/copiaza-adresa.js?v=c7136551"></script>
   <script defer src="/static/push.js?v=6eff9fac"></script>
 </head>
 <body>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
   <div class="site-header-group">
   <header class="site-header">
     <a class="brand" href="/">
@@ -72,14 +74,30 @@
   <p class="dateline">
     <span class="dateline-date">Luni, 14 decembrie 2026</span>  </p>
 
-  <main>
+  <main id="continut">
     <div id="editorial-copy-status" class="notice" role="status" hidden></div>
   <h1 class="section-title">Subiect: Târgu Jiu</h1>
   <p class="follow"><a href="/subiect/targu-jiu/feed.xml">Urmărește acest subiect (RSS) &rarr;</a></p>
   <p class="connections">Conexiuni:
-<a href="/subiect/gorj/">Gorj</a> · <a href="/subiect/universitatea-constantin-brancusi/">Universitatea Constantin Brâncuși</a> · <a href="/subiect/constantin-brancusi/">Constantin Brâncuși</a> · <a href="/subiect/marcel-romanescu/">Marcel Romanescu</a> · <a href="/subiect/ipj-gorj/">IPJ Gorj</a> · <a href="/subiect/teatrul-dramatic-elvira-godeanu/">Teatrul Dramatic Elvira Godeanu</a></p>
+<a href="/subiect/gorj/">Gorj</a> · <a href="/subiect/universitatea-constantin-brancusi/">Universitatea Constantin Brâncuși</a> · <a href="/subiect/constantin-brancusi/">Constantin Brâncuși</a> · <a href="/subiect/marcel-romanescu/">Marcel Romanescu</a> · <a href="/subiect/aparegio-gorj/">Aparegio Gorj</a> · <a href="/subiect/ipj-gorj/">IPJ Gorj</a></p>
   <p>Aceste conexiuni arată coapariția entităților în relatările disponibile, fără să demonstreze cauzalitate, responsabilitate sau identitatea unor persoane cu același nume.</p>
   <ol class="timeline">
+    <li>
+      <time datetime="2026-12-14T15:42:49+00:00">14 decembrie 2026, 17:42</time>
+      <a href="/local/discutii-privind-comasarea-voluntara-unor-comune-judetul-gorj/">Discuții privind comasarea voluntară a unor comune din județul Gorj</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T15:34:00+00:00">14 decembrie 2026, 17:34</time>
+      <a href="/judetean/sute-locuri-munca-noi-parcurile-industriale-gorj-dolj/">Sute de locuri de muncă noi în parcurile industriale din Gorj și Dolj</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T15:16:25+00:00">14 decembrie 2026, 17:16</time>
+      <a href="/local/elev-targu-jiu-fost-premiat-concurs-national/">Un elev din Târgu Jiu a fost premiat la un concurs național</a>
+    </li>
+    <li>
+      <time datetime="2026-12-14T13:35:00+00:00">14 decembrie 2026, 15:35</time>
+      <a href="/local/aparegio-avertizeaza-asupra-aruncarii-deseurilor-toaleta/">Aparegio avertizează asupra aruncării deșeurilor în toaletă</a>
+    </li>
     <li>
       <time datetime="2026-12-13T22:21:18+00:00">14 decembrie 2026, 00:21</time>
       <a href="/local/artistii-plastici-targu-jiu-expun-lucrari-contemporane-salonul-artelor-2027/">Artiștii plastici din Târgu Jiu expun lucrări contemporane la Salonul Artelor 2027</a>
@@ -755,10 +773,6 @@
     <li>
       <time datetime="2026-11-04T09:25:18+00:00">4 noiembrie 2026, 11:25</time>
       <a href="/local/doua-spatii-comerciale-din-targu-jiu-sanctionate-de-politie/">Două spații comerciale din Târgu Jiu sancționate de poliție</a>
-    </li>
-    <li>
-      <time datetime="2026-11-03T22:18:25+00:00">4 noiembrie 2026, 00:18</time>
-      <a href="/local/elev-din-targu-jiu-premiat-la-concursul-national-de-robotica-nextlab-tech/">Elev din Târgu Jiu, premiat la Concursul Național de Robotică NextLab.Tech</a>
     </li>
     <li>
       <time datetime="2026-11-03T10:21:56+00:00">3 noiembrie 2026, 12:21</time>
