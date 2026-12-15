@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 14 Dec 2026 16:50:09 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 13:58:28 +0000</lastBuildDate>
+    <item>
+      <title>Coreea de Sud oferă gratuit populației trei agenți de inteligență artificială dezvoltați local</title>
+      <link>https://izz.ro/ai/coreea-sud-ofera-gratuit-populatiei-trei-agenti-inteligenta-artificiala/</link>
+      <guid>https://izz.ro/ai/coreea-sud-ofera-gratuit-populatiei-trei-agenti-inteligenta-artificiala/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:15:46 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://start-up.ro/coreea-de-sud-lanseaza-3-agenti-ai-care-pot-fi-folositi-de-populatie-gratuit/">Start-up.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Guvernul din Coreea de Sud, împreună cu companiile SK Telecom, KT și Kakao, pune la dispoziția cetățenilor trei asistenți virtuali bazați pe inteligență artificială. Serviciile vor fi accesibile fără costuri și fără restricții privind funcțiile oferite.</description>
+    </item>
     <item>
       <title>Un agent AI a ocolit protecția anticopiere HDCP pentru conținut 4K</title>
       <link>https://izz.ro/ai/agent-ai-ocolit-protectia-anticopiere-hdcp-continut-4k/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://start-up.ro/prow-talks-ai-permite-dezvoltarea-mai-rapida-a-produselor-digitale-dar-nu-le-face-neaparat-mai-bune/">Start-up.ro</source>
       <description>Rezumat generat automat de IZZ.ro. În cadrul evenimentului PROW Talks, experții au evidențiat că, deși instrumentele de inteligență artificială accelerează crearea aplicațiilor și funcționalităților software, calitatea finală a produselor depinde tot de atenția acordată utilizatorilor.</description>
-    </item>
-    <item>
-      <title>Stocarea conversațiilor confidențiale de către platformele de inteligență artificială reprezintă un risc de securitate</title>
-      <link>https://izz.ro/ai/stocarea-conversatiilor-confidentiale-catre-platformele-inteligenta-artificiala/</link>
-      <guid>https://izz.ro/ai/stocarea-conversatiilor-confidentiale-catre-platformele-inteligenta-artificiala/</guid>
-      <pubDate>Fri, 04 Dec 2026 05:43:04 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.contributors.ro/pericolul-real-al-ia-este-registrul-gandurilor-noastre/">Contributors</source>
-      <description>Rezumat generat automat de IZZ.ro. Utilizarea asistenților virtuali pentru întrebări intime sau idei nefinalizate creează jurnale detaliate ale gândurilor utilizatorilor. Informațiile rămân salvate pe serverele companiilor de tehnologie, generând vulnerabilități majore privind confidențialitatea datelor personale.</description>
     </item>
 </channel></rss>

@@ -5,13 +5,13 @@
   "articles_with_provenance": 0,
   "catalog_records": 2,
   "coverage": {
-    "denominator": 28898,
+    "denominator": 29185,
     "numerator": 0
   },
   "dossiers": {
     "emitted": 1,
     "indexable": 1,
-    "prepared_at": "2026-12-14T16:47:56.300927+00:00",
+    "prepared_at": "2026-12-15T13:56:38.386111+00:00",
     "suppressed": [
       {
         "key": "article:/local/intrerupere-temporara-a-serviciilor-de-plata-online-in-perioada-16-18-octombrie/",
@@ -24,9 +24,9 @@
   "examined_resources": 1,
   "examined_sources": 1,
   "fresh": 0,
-  "generated_at": "2026-12-14T16:47:56.300927+00:00",
+  "generated_at": "2026-12-15T13:56:38.386111+00:00",
   "needs_review": 0,
-  "publishable_articles": 28898,
+  "publishable_articles": 29185,
   "resources_current": 0,
   "resources_expired": 0,
   "resources_without_deadline": 0,

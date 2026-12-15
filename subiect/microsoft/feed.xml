@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 14 Dec 2026 16:48:48 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 13:57:23 +0000</lastBuildDate>
+    <item>
+      <title>Actualizările Windows 11 din noiembrie 2026 provoacă blocaje pe calculatoarele necompatibile</title>
+      <link>https://izz.ro/tech/actualizarile-windows-11-noiembrie-2026-provoaca-blocaje-calculatoarele/</link>
+      <guid>https://izz.ro/tech/actualizarile-windows-11-noiembrie-2026-provoaca-blocaje-calculatoarele/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:01:55 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/windows-11-tpm-2-0/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Pachetul recent de securitate emis de Microsoft încetinește grav performanța sistemelor pe care s-a forțat instalarea Windows 11 fără modul TPM. Utilizatorii raportau scăderi drastice de viteză și blocări frecvente ale calculatoarelor.</description>
+    </item>
     <item>
       <title>Microsoft a remediat eroarea din Windows 11 care bloca apelurile Bluetooth</title>
       <link>https://izz.ro/tech/microsoft-remediat-eroarea-windows-11-bloca-apelurile-bluetooth/</link>
