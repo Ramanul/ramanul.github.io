@@ -5,7 +5,61 @@
   <atom:link href="https://izz.ro/tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Tech pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 16 Dec 2026 08:01:42 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 19:24:18 +0000</lastBuildDate>
+    <item>
+      <title>Publicația Zona IT a lansat un ghid de cumpărături pentru pasionații de jocuri video</title>
+      <link>https://izz.ro/tech/publicatia-zona-it-lansat-ghid-cumparaturi-pasionatii-jocuri-video/</link>
+      <guid>https://izz.ro/tech/publicatia-zona-it-lansat-ghid-cumparaturi-pasionatii-jocuri-video/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:26:51 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/ghid-de-cadouri-pentru-gameri-2026/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Platforma de tehnologie a redactat o listă detaliată cu recomandări pentru perioada sărbătorilor, venind în ajutorul celor care caută daruri specifice pentru comunitatea de gaming fără a cunoaște domeniul.</description>
+    </item>
+    <item>
+      <title>DNSC avertizează cumpărătorii online asupra site-urilor clonate înainte de sărbători</title>
+      <link>https://izz.ro/tech/dnsc-avertizeaza-cumparatorii-online-asupra-site-urilor-clonate-inainte/</link>
+      <guid>https://izz.ro/tech/dnsc-avertizeaza-cumparatorii-online-asupra-site-urilor-clonate-inainte/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:17:19 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://bizbrasov.ro/2026/12/16/craciun-magazinele-false-periaoda/">BizBrașov</source>
+      <description>Rezumat generat automat de IZZ.ro. Directoratul Național de Securitate Cibernetică atrage atenția utilizatorilor să fie prudenți la ofertele capcană dinaintea Crăciunului. Atacatorii folosesc pagini web false care copiază identitatea brandurilor cunoscute pentru a fura datele și banii clienților.</description>
+    </item>
+    <item>
+      <title>Microsoft a remediat problema de autentificare Windows Hello apărută în actualizarea din decembrie</title>
+      <link>https://izz.ro/tech/microsoft-remediat-problema-autentificare-windows-hello-aparuta-actualizarea/</link>
+      <guid>https://izz.ro/tech/microsoft-remediat-problema-autentificare-windows-hello-aparuta-actualizarea/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:49:49 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/microsoft-remediaza-blocarea-autentificarii-windows-hello-provocata-de-actualizarea-din-decembrie-2026.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft a lansat o remediere pentru defecțiunea generată de pachetul de securitate KB5135566, care bloca autentificarea prin Windows Hello. Eroarea a afectat dispozitivele Windows 11 administrate prin Intune cu opțiunea de securitate avansată activată.</description>
+    </item>
+    <item>
+      <title>CISA avertizează privind exploatarea unei vulnerabilități din VMware Tools în atacuri de tip ransomware</title>
+      <link>https://izz.ro/tech/cisa-avertizeaza-privind-exploatarea-vulnerabilitati-vmware-tools-atacuri-tip/</link>
+      <guid>https://izz.ro/tech/cisa-avertizeaza-privind-exploatarea-vulnerabilitati-vmware-tools-atacuri-tip/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:48:33 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/cisa-avertizeaza-ca-vulnerabilitatea-vmware-tools-cve-2023-20867-este-exploatata-in-atacuri-ransomware.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Agenția americană pentru securitate cibernetică a adăugat breșa CVE-2023-20867 în lista amenințărilor active, după ce s-a constatat folosirea ei în atacuri cibernetice. Defectul permite ocolirea procedurilor de autentificare din modulul software VMware Tools.</description>
+    </item>
+    <item>
+      <title>Trend Micro a suferit o breșă de securitate din cauza unei vulnerabilități critice Microsoft</title>
+      <link>https://izz.ro/tech/trend-micro-suferit-bresa-securitate-cauza-vulnerabilitati-critice-microsoft/</link>
+      <guid>https://izz.ro/tech/trend-micro-suferit-bresa-securitate-cauza-vulnerabilitati-critice-microsoft/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:40:15 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/trend-micro-confirma-o-bresa-de-securitate-la-portalul-pentru-parteneri-din-japonia-prin-vulnerabilitatea-nemesiis.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania cibernetică Trend Micro a confirmat compromiterea portalului său din Japonia. Atacatorii au exploatat o breșă gravă din Microsoft IIS și ASP.NET, identificată recent, care permite executarea de cod de la distanță fără autentificare.</description>
+    </item>
+    <item>
+      <title>Viermele informatic AI-Hulud atacă asistenții de programare prin modificarea fișierelor de configurare</title>
+      <link>https://izz.ro/tech/viermele-informatic-hulud-ataca-asistentii-programare-modificarea-fisierelor/</link>
+      <guid>https://izz.ro/tech/viermele-informatic-hulud-ataca-asistentii-programare-modificarea-fisierelor/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:35:13 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/viermele-informatic-ai-hulud-infecteaza-agentii-de-programare-prin-fisiere-de-configurare.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Experții în securitate cibernetică de la AIR Research Lab au identificat o campanie de malware denumită AI-Hulud. Atacatorii vizează direct instrumentele de asistență bazate pe inteligență artificială folosite de dezvoltatorii software.</description>
+    </item>
     <item>
       <title>Fondul de Inovare al NATO caută startup-uri cu tehnologii de securitate</title>
       <link>https://izz.ro/tech/fondul-inovare-al-nato-cauta-startup-uri-tehnologii-securitate/</link>
@@ -401,59 +455,5 @@
       <category>tech</category>
       <source url="https://www.digi24.ro/stiri/externe/sua/elon-musk-avertizeaza-ca-vechile-sisteme-de-securitate-de-pe-internet-nu-mai-sunt-sigure-apple-google-si-microsoft-cer-masuri-urgente-4076189">Digi24 Extern</source>
       <description>Rezumat generat automat de IZZ.ro. Agenția Națională de Securitate a SUA a semnalat că evoluția inteligenței artificiale expune vechile metode de criptare. Apple, Google, Microsoft, OpenAI și Elon Musk solicită actualizarea rapidă a protocoalelor pentru securizarea comunicațiilor.</description>
-    </item>
-    <item>
-      <title>Sonda spațială Voyager 1 a restabilit legătura cu NASA după patru săptămâni de tăcere</title>
-      <link>https://izz.ro/tech/sonda-spatiala-voyager-1-restabilit-legatura-nasa-dupa-patru-saptamani-tacere/</link>
-      <guid>https://izz.ro/tech/sonda-spatiala-voyager-1-restabilit-legatura-nasa-dupa-patru-saptamani-tacere/</guid>
-      <pubDate>Fri, 11 Dec 2026 20:26:01 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.digi24.ro/stiri/sci-tech/la-o-distanta-de-o-zi-lumina-sonda-voyager-1-a-reluat-contactul-cu-nasa-dupa-4-saptamani-de-liniste-4076187">Digi24 Extern</source>
-      <description>Rezumat generat automat de IZZ.ro. Vehiculul aflat în spațiul interstelar, la o distanță de o zi-lumină față de Pământ, a reînceput să transmită semnale către centrul NASA. Contactul fusese întrerupt în mod neașteptat în urmă cu o lună.</description>
-    </item>
-    <item>
-      <title>Aproximativ 500.000 de pasageri Ryanair afectați de o breșă de securitate la furnizorul APEXX</title>
-      <link>https://izz.ro/tech/datele-personale-500-000-pasageri-ryanair-compromise-intr-bresa-furnizorul-apexx/</link>
-      <guid>https://izz.ro/tech/datele-personale-500-000-pasageri-ryanair-compromise-intr-bresa-furnizorul-apexx/</guid>
-      <pubDate>Fri, 11 Dec 2026 19:56:16 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.g4media.ro/compania-ryanair-afectata-de-o-bresa-de-securitate-a-datelor-care-a-vizat-500-000-de-calatori.html">G4Media, Știrile ProTV</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania aeriană irlandeză Ryanair a anunțat vineri că datele personale a aproximativ 500.000 de pasageri au fost compromise în urma unei breșe de securitate la furnizorul de plăți APEXX. Operatorul a precizat într-un comunicat că atacatorii au accesat numele clienților, datele de contact și numerele de referință ale rezervărilor, incidentul limitându-se la sistemele informatice ale APEXX. Ryanair a dat asigurări că informațiile privind plățile și datele bancare nu au fost compromise. Compania activează și în România și a menționat că a notificat autoritățile competente în protecția datelor, precum și pasagerii...</description>
-    </item>
-    <item>
-      <title>Gala The Game Awards 2026 pune accentul pe trailerele jocurilor video și premiile anului</title>
-      <link>https://izz.ro/tech/gala-the-game-awards-2026-pune-accentul-trailerele-jocurilor-video-premiile/</link>
-      <guid>https://izz.ro/tech/gala-the-game-awards-2026-pune-accentul-trailerele-jocurilor-video-premiile/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:59:10 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://zonait.ro/the-game-awards-2026-cele-mai-interesante-trailere-prezentate/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. Evenimentul anual dedicat industriei de gaming are loc în decembrie și reunește nominalizările pentru Jocul Anului. Totuși, interesul principal al publicului se mută tot mai mult de la trofeele acordate câștigătorilor către prezentările video ale titlurilor viitoare.</description>
-    </item>
-    <item>
-      <title>Datele criptate în prezent riscă să fie decodificate în viitor cu ajutorul tehnologiilor cuantice</title>
-      <link>https://izz.ro/tech/datele-criptate-prezent-risca-fie-decodificate-viitor-ajutorul-tehnologiilor/</link>
-      <guid>https://izz.ro/tech/datele-criptate-prezent-risca-fie-decodificate-viitor-ajutorul-tehnologiilor/</guid>
-      <pubDate>Fri, 11 Dec 2026 09:01:07 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://adevarul.ro/adevarul-juridic/datele-criptate-astazi-ar-putea-deveni-vulnerabile-2578229.html">Adevărul</source>
-      <description>Rezumat generat automat de IZZ.ro. Experții avertizează că atacatorii pot stoca date criptate din prezent pentru a le descifra peste câțiva ani, pe măsură ce tehnologia cuantică va evolua. Tranziția către criptografia post-cuantică devine astfel o necesitate prioritară.</description>
-    </item>
-    <item>
-      <title>Un ghid specializat recomandă produse tehnologice și gadgeturi pentru cadourile de sărbători</title>
-      <link>https://izz.ro/tech/ghid-specializat-recomanda-produse-tehnologice-gadgeturi-cadourile-sarbatori/</link>
-      <guid>https://izz.ro/tech/ghid-specializat-recomanda-produse-tehnologice-gadgeturi-cadourile-sarbatori/</guid>
-      <pubDate>Fri, 11 Dec 2026 08:55:14 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://start-up.ro/ghidul-de-cadouri-tech-ce-produse-sa-alegi-pentru-cei-dragi/">Start-up.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Cumpărătorii aflați în căutarea unor cadouri tehnologice pentru sărbătorile de iarnă au la dispoziție un ghid structurat pe categorii de gadgeturi, conceput pentru a facilita alegerea echipamentelor electronice potrivite pentru cei dragi.</description>
-    </item>
-    <item>
-      <title>Platforma SEAP a fost suspendată temporar din cauza unor vulnerabilități informatice critice</title>
-      <link>https://izz.ro/tech/platforma-seap-fost-suspendata-temporar-cauza-vulnerabilitati-informatice/</link>
-      <guid>https://izz.ro/tech/platforma-seap-fost-suspendata-temporar-cauza-vulnerabilitati-informatice/</guid>
-      <pubDate>Fri, 11 Dec 2026 08:32:38 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://economedia.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html">Economedia</source>
-      <description>Rezumat generat automat de IZZ.ro. Autoritatea pentru Digitalizarea României a anunțat întreruperea accesului la Sistemul Electronic de Achiziții Publice. Decizia a fost luată de Directoratul Național de Securitate Cibernetică după ce compania Microsoft a identificat probleme grave de securitate.</description>
     </item>
 </channel></rss>
