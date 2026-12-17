@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 07:26:37 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 15:29:59 +0000</lastBuildDate>
+    <item>
+      <title>Agenții guvernamentale din Statele Unite au fost ținta unui atac cibernetic bazat pe inteligență artificială</title>
+      <link>https://izz.ro/tech/agentii-guvernamentale-statele-unite-tinta-atac-cibernetic-bazat-inteligenta/</link>
+      <guid>https://izz.ro/tech/agentii-guvernamentale-statele-unite-tinta-atac-cibernetic-bazat-inteligenta/</guid>
+      <pubDate>Thu, 17 Dec 2026 11:17:30 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://vremeanoua.ro/un-nou-atac-cibernetic-a-vizat-guvernul-american-la-toate-nivelurile-sale-folosind-ai-le-permite-sa-actioneze-de-pana-la-100-de-ori-mai-rapid/">Vremea Nouă</source>
+      <description>Rezumat generat automat de IZZ.ro. NASA, Departamentul Energiei și zeci de instituții americane au fost vizate de atacuri informatice asistate de inteligență artificială. Hackerii au exploatarea o vulnerabilitate din software-ul Microsoft pentru a acționa de o sută de ori mai rapid.</description>
+    </item>
     <item>
       <title>Microsoft a remediat problema de autentificare Windows Hello apărută în actualizarea din decembrie</title>
       <link>https://izz.ro/tech/microsoft-remediat-problema-autentificare-windows-hello-aparuta-actualizarea/</link>
@@ -446,14 +455,5 @@
       <category>economic</category>
       <source url="https://www.antena3.ro/externe/mapamond/cat-castiga-rishi-sunak-din-colaborarile-cu-anthropic-microsoft-si-goldman-sachs-sume-de-necrezut-pentru-cateva-ore-de-munca-809211.html">Antena 3 CNN</source>
       <description>Rezumat generat automat de IZZ.ro. Fostul premier britanic Rishi Sunak încasează sume uriașe pentru colaborări punctuale cu giganți tehnologici și financiari precum Microsoft și Goldman Sachs, în timp ce își menține mandatul de parlamentar.</description>
-    </item>
-    <item>
-      <title>Apple și Microsoft sunt obligate să predea datele utilizatorilor către serviciile secrete ruse</title>
-      <link>https://izz.ro/tech/apple-si-microsoft-sunt-obligate-sa-predea-datele-utilizatorilor-catre/</link>
-      <guid>https://izz.ro/tech/apple-si-microsoft-sunt-obligate-sa-predea-datele-utilizatorilor-catre/</guid>
-      <pubDate>Thu, 29 Oct 2026 14:49:50 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://zonait.ro/apple-si-microsoft-comunicatiile-utilizatorilor/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. Noile reglementări din Rusia impun giganților tehnologici să stocheze toate comunicațiile cetățenilor și să le pună la dispoziția autorităților de securitate, măsură obligatorie pentru a putea continua vânzarea de dispozitive pe piața rusă.</description>
     </item>
 </channel></rss>
