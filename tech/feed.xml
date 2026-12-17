@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Tech pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 16 Dec 2026 19:24:18 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:57:11 +0000</lastBuildDate>
+    <item>
+      <title>Alegerea cartușelor compatibile după cod reduce costurile de printare la imprimantele HP</title>
+      <link>https://izz.ro/tech/alegerea-cartuselor-compatibile-dupa-cod-reduce-costurile-printare-imprimantele/</link>
+      <guid>https://izz.ro/tech/alegerea-cartuselor-compatibile-dupa-cod-reduce-costurile-printare-imprimantele/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:49:25 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.elle.ro/advertorial/cum-alegi-cartuse-pentru-imprimanta-hp-de-acasa-fara-sa-platesti-mai-mult-decat-trebuie-1105919">Elle România</source>
+      <description>Rezumat generat automat de IZZ.ro. Utilizatorii imprimantelor HP de uz casnic își pot micșora cheltuielile pe pagină verificând codul exact al consumabilului și modelul aparatului. Opțiunile compatibile oferă o alternativă economică pentru tipărirea ocazională a documentelor, biletelor, rețetelor sau fișelor școlare de acasă.</description>
+    </item>
     <item>
       <title>Publicația Zona IT a lansat un ghid de cumpărături pentru pasionații de jocuri video</title>
       <link>https://izz.ro/tech/publicatia-zona-it-lansat-ghid-cumparaturi-pasionatii-jocuri-video/</link>
@@ -59,6 +68,24 @@
       <category>tech</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/viermele-informatic-ai-hulud-infecteaza-agentii-de-programare-prin-fisiere-de-configurare.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Experții în securitate cibernetică de la AIR Research Lab au identificat o campanie de malware denumită AI-Hulud. Atacatorii vizează direct instrumentele de asistență bazate pe inteligență artificială folosite de dezvoltatorii software.</description>
+    </item>
+    <item>
+      <title>Utilitarul 1Root-S26 exploatează o vulnerabilitate One UI pentru acces ROOT pe Samsung Galaxy S26</title>
+      <link>https://izz.ro/tech/utilitarul-1root-s26-exploateaza-vulnerabilitate-one-ui-acces-root-samsung/</link>
+      <guid>https://izz.ro/tech/utilitarul-1root-s26-exploateaza-vulnerabilitate-one-ui-acces-root-samsung/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:11:56 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/root-galaxy-s26/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Instrumentul software 1Root-S26 permite obținerea privilegiilor de administrator pe dispozitivele Samsung Galaxy S26 fără deblocarea bootloaderului și fără pierderea datelor. Soluția se bazează pe breșa de securitate CVE-2026-99491 și a fost testată pe sistemul One UI 9.5 Beta 3.</description>
+    </item>
+    <item>
+      <title>Milioane de SSD-uri Micron se defectează după exact 65.535 de ore de funcționare</title>
+      <link>https://izz.ro/tech/milioane-ssd-uri-micron-defecteaza-dupa-exact-65-535-ore-functionare/</link>
+      <guid>https://izz.ro/tech/milioane-ssd-uri-micron-defecteaza-dupa-exact-65-535-ore-functionare/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:05:15 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/ssd-micron-firmware-bug/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Unitățile SATA M.2 din seriile Micron 5100, 5200, 5300 și 5400 necesită urgent o actualizare de firmware pentru a nu se defecta după 65.535 de ore. Producătorul întârzie remedierea, în contextul retragerii de pe piața pentru consumatori.</description>
     </item>
     <item>
       <title>Fondul de Inovare al NATO caută startup-uri cu tehnologii de securitate</title>
@@ -428,32 +455,5 @@
       <category>tech</category>
       <source url="https://www.profit.ro/povesti-cu-profit/auto-transporturi/ultima-ora-wizz-air-anunta-victima-unui-incident-securitate-dupa-ryanair-terta-parte-neautorizata-accesat-adrese-e-mail-asociate-contului-clientilor-inclusiv-sirul-caractere-generat-parole-23049623?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Compania aeriană maghiară Wizz Air și-a avertizat pasagerii că un atac informatic a permis accesul ilegal la adresele de e-mail ale clienților și la variantele criptate ale parolelor, după o breșă asemănătoare raportată de Ryanair.</description>
-    </item>
-    <item>
-      <title>NSA avertizează că inteligența artificială și calculul cuantic pot compromite criptarea datelor personale</title>
-      <link>https://izz.ro/tech/nsa-avertizeaza-inteligenta-artificiala-calculul-cuantic-pot-compromite/</link>
-      <guid>https://izz.ro/tech/nsa-avertizeaza-inteligenta-artificiala-calculul-cuantic-pot-compromite/</guid>
-      <pubDate>Fri, 11 Dec 2026 22:07:00 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://spotmedia.ro/stiri/it/secretele-noastre-de-pe-internet-ar-putea-deveni-publice-mai-devreme-decat-ne-am-astepta-cum-ne-mai-putem-proteja-datele">Spotmedia</source>
-      <description>Rezumat generat automat de IZZ.ro. Agenția Națională de Securitate a Statelor Unite atrage atenția că avansul rapid al inteligenței artificiale și al sistemelor cuantice riscă să expună mai curând decât se anticipa informațiile private, inclusiv datele bancare, medicale și mesajele criptate.</description>
-    </item>
-    <item>
-      <title>Datele a 500.000 de pasageri Ryanair au fost compromise după un atac cibernetic</title>
-      <link>https://izz.ro/tech/datele-500-000-pasageri-ryanair-compromise-dupa-atac-cibernetic/</link>
-      <guid>https://izz.ro/tech/datele-500-000-pasageri-ryanair-compromise-dupa-atac-cibernetic/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:20:00 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.antena3.ro/externe/mapamond/atac-cibernetic-la-un-furnizor-de-plati-al-ryanair-datele-a-500-000-de-pasageri-au-fost-compromise-814671.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. Aproximativ jumătate de milion de clienți ai operatorului aerian Ryanair au avut datele personale expuse în urma unei breșe de securitate produse la unul dintre furnizorii de servicii de plată utilizați de companie.</description>
-    </item>
-    <item>
-      <title>Elon Musk și giganții tech cer trecerea urgentă la noi standarde de criptare</title>
-      <link>https://izz.ro/tech/elon-musk-gigantii-tech-cer-trecerea-urgenta-noi-standarde-criptare/</link>
-      <guid>https://izz.ro/tech/elon-musk-gigantii-tech-cer-trecerea-urgenta-noi-standarde-criptare/</guid>
-      <pubDate>Fri, 11 Dec 2026 20:29:04 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.digi24.ro/stiri/externe/sua/elon-musk-avertizeaza-ca-vechile-sisteme-de-securitate-de-pe-internet-nu-mai-sunt-sigure-apple-google-si-microsoft-cer-masuri-urgente-4076189">Digi24 Extern</source>
-      <description>Rezumat generat automat de IZZ.ro. Agenția Națională de Securitate a SUA a semnalat că evoluția inteligenței artificiale expune vechile metode de criptare. Apple, Google, Microsoft, OpenAI și Elon Musk solicită actualizarea rapidă a protocoalelor pentru securizarea comunicațiilor.</description>
     </item>
 </channel></rss>

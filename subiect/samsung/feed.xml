@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/samsung/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Samsung pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 16 Dec 2026 19:23:11 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:56:03 +0000</lastBuildDate>
+    <item>
+      <title>Utilitarul 1Root-S26 exploatează o vulnerabilitate One UI pentru acces ROOT pe Samsung Galaxy S26</title>
+      <link>https://izz.ro/tech/utilitarul-1root-s26-exploateaza-vulnerabilitate-one-ui-acces-root-samsung/</link>
+      <guid>https://izz.ro/tech/utilitarul-1root-s26-exploateaza-vulnerabilitate-one-ui-acces-root-samsung/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:11:56 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/root-galaxy-s26/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Instrumentul software 1Root-S26 permite obținerea privilegiilor de administrator pe dispozitivele Samsung Galaxy S26 fără deblocarea bootloaderului și fără pierderea datelor. Soluția se bazează pe breșa de securitate CVE-2026-99491 și a fost testată pe sistemul One UI 9.5 Beta 3.</description>
+    </item>
     <item>
       <title>Samsung a lansat SSD-ul portabil P7 Wanderer dotat cu inel magnetic și conectivitate USB4</title>
       <link>https://izz.ro/tech/samsung-lansat-ssd-ul-portabil-p7-wanderer-dotat-inel-magnetic-conectivitate/</link>

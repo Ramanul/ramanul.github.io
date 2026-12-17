@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anm/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANM pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 16 Dec 2026 19:23:11 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:56:03 +0000</lastBuildDate>
+    <item>
+      <title>ANM neagă lansarea baloanelor meteorologice observate în spațiul aerian al României</title>
+      <link>https://izz.ro/general/anm-neaga-lansarea-baloanelor-meteorologice-observate-spatiul-aerian-al-romaniei/</link>
+      <guid>https://izz.ro/general/anm-neaga-lansarea-baloanelor-meteorologice-observate-spatiul-aerian-al-romaniei/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:56:13 +0000</pubDate>
+      <category>general</category>
+      <source url="https://szekelyhon.ro/aktualis/tisztazta-a-meteorologiai-szolgalat-hogy-van-e-koze-a-roman-legterben-eszlelt-ballonokhoz">Székelyhon</source>
+      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a transmis printr-un comunicat oficial că nu are nicio legătură cu baloanele observate marți seară pe cerul țării, informație preluată din declarațiile instituției citate de agenția Agerpres.</description>
+    </item>
     <item>
       <title>ANM explică viteza baloanelor care au declanșat alerte aeriene și ridicarea avioanelor F-16</title>
       <link>https://izz.ro/general/anm-explica-viteza-baloanelor-declansat-alerte-aeriene-ridicarea-avioanelor-f-16/</link>
@@ -446,14 +455,5 @@
       <category>general</category>
       <source url="https://mytex.ro/expres/furtuna-talia-loveste-romania-coduri-de-vreme-severa-ploi-torentiale-si-rafale-de-120-km-h-anuntate-de-anm/">MyTex</source>
       <description>Rezumat generat automat de IZZ.ro. După ce a provocat pagube în mai multe state europene, sistemul meteorologic extrem generează coduri de vreme severă emise de ANM, cu rafale de vânt de până la 120 km/h.</description>
-    </item>
-    <item>
-      <title>Vremea se va răci accentuat în România la sfârșitul lunii noiembrie</title>
-      <link>https://izz.ro/general/vremea-va-raci-accentuat-romania-sfarsitul-lunii-noiembrie/</link>
-      <guid>https://izz.ro/general/vremea-va-raci-accentuat-romania-sfarsitul-lunii-noiembrie/</guid>
-      <pubDate>Mon, 16 Nov 2026 11:03:00 +0000</pubDate>
-      <category>general</category>
-      <source url="https://www.antena3.ro/meteo/de-la-18-grade-la-temperaturi-sub-zero-cum-se-schimba-vremea-in-romania-pana-la-sfarsitul-lunii-noiembrie-811307.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis prognoza pentru ultimele două săptămâni din noiembrie, anunțând o perioadă scurtă de încălzire urmată de o scădere bruscă a temperaturilor, care vor coborî sub pragul de îngheț.</description>
     </item>
 </channel></rss>
