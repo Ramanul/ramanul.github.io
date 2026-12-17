@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anaf/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANAF pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 15:29:58 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 19:54:03 +0000</lastBuildDate>
+    <item>
+      <title>ANAF verifică veniturile nedeclarate a 25 de interpreți de manele folosind inteligența artificială</title>
+      <link>https://izz.ro/economic/anaf-verifica-veniturile-nedeclarate-25-interpreti-manele-folosind-inteligenta/</link>
+      <guid>https://izz.ro/economic/anaf-verifica-veniturile-nedeclarate-25-interpreti-manele-folosind-inteligenta/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:13:00 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://observatornews.ro/eveniment/manelistii-sunati-de-inspectori-anaf-si-intrebati-ce-tarife-au-cum-lea-aflat-fiscul-averile-ascunse-676003.html">Observator</source>
+      <description>Rezumat generat automat de IZZ.ro. Inspectorii antifraudă calculează încasările reale obținute la evenimente de mai mulți cântăreți cunoscuți, printre care Florin Salam și Tzancă Uraganu. Fiscul a apelat la algoritmi inteligenți pentru a emite somații de plată pentru sumele nedeclarate.</description>
+    </item>
     <item>
       <title>Inspectorii ANAF controlează 25 de interpreți muzicali suspectați de venituri nedeclarate</title>
       <link>https://izz.ro/economic/inspectorii-anaf-controleaza-25-interpreti-muzicali-suspectati-venituri/</link>
@@ -446,14 +455,5 @@
       <category>judetean</category>
       <source url="https://www.gorjeanul.ro/economie-2/veste-importanta-pentru-gorjenii-care-au-rude-la-munca-in-strainatate-banii-trimisi-acasa-nu-se-impoziteaza-ce-trebuie-sa-stie-familiile-pentru-a-nu-avea-probleme-cu-anaf/">Gorjeanul</source>
       <description>Rezumat generat automat de IZZ.ro. Familiile din județul Gorj care primesc bani de la rudele muncitoare din afara țării nu trebuie să plătească taxe și nici să declare aceste sume primite ca donații sau ajutoare financiare.</description>
-    </item>
-    <item>
-      <title>ANAF a descoperit o fraudă fiscală de 26 de milioane de lei prin tranzacții fictive</title>
-      <link>https://izz.ro/economic/anaf-descoperit-frauda-fiscala-26-milioane-lei-tranzactii-fictive/</link>
-      <guid>https://izz.ro/economic/anaf-descoperit-frauda-fiscala-26-milioane-lei-tranzactii-fictive/</guid>
-      <pubDate>Wed, 18 Nov 2026 13:28:06 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://focuspress.ro/anaf-circuit-financiar-fraudulos-de-26-de-milioane-de-lei-cu-doua-firme-implicate-8f61b0cac/">FocusPress</source>
-      <description>Rezumat generat automat de IZZ.ro. Inspectorii antifraudă au identificat două firme implicate în schimburi comerciale nerealizate cu programe software. Companiile au încercat să obțină ilegal rambursări de TVA în valoare de 7,5 milioane de lei.</description>
     </item>
 </channel></rss>

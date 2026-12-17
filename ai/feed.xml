@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 15:31:28 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 19:55:12 +0000</lastBuildDate>
+    <item>
+      <title>Google lansează Gemini Titanium pentru securitate cibernetică</title>
+      <link>https://izz.ro/ai/google-lanseaza-gemini-titanium-securitate-cibernetica/</link>
+      <guid>https://izz.ro/ai/google-lanseaza-gemini-titanium-securitate-cibernetica/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:50:20 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/google-lanseaza-gemini-titanium-primul-sau-model-ai-dedicat-exclusiv-securitatii-cibernetice.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania Google a dezvăluit primul său sistem de inteligență artificială creat special pentru domeniul securității cibernetice, destinat analizării vulnerabilităților și gestionării amenințărilor.</description>
+    </item>
+    <item>
+      <title>Foști angajați acuză OpenAI și Anthropic de compromiterea siguranței în cursa comercială</title>
+      <link>https://izz.ro/ai/fosti-angajati-acuza-openai-anthropic-compromiterea-sigurantei-cursa-comerciala/</link>
+      <guid>https://izz.ro/ai/fosti-angajati-acuza-openai-anthropic-compromiterea-sigurantei-cursa-comerciala/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:44:19 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/fosti-cercetatori-acuza-openai-si-anthropic-de-relaxarea-normelor-de-siguranta-sub-presiunea-competitiei.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Declanșate de un proces intentat de mai mulți procurori generali americani, mărturiile foștilor cercetători arată că normele interne de protecție au fost reduse pentru a accelera lansarea produselor pe piață.</description>
+    </item>
     <item>
       <title>Un cercetător chinez a folosit inteligența artificială OpenAI pentru atacarea teoretică a algoritmilor de criptare</title>
       <link>https://izz.ro/ai/cercetator-chinez-folosit-inteligenta-artificiala-openai-atacarea-teoretica/</link>
@@ -437,23 +455,5 @@
       <category>ai</category>
       <source url="https://hotnews.ro/sistemele-informatice-ale-mai-multor-agentii-americane-sparte-cu-instrumente-ai-de-hackeri-afiliati-chinei-2423370">HotNews</source>
       <description>Rezumat generat automat de IZZ.ro. Grupări cibernetice sprijinite de autoritățile de la Beijing au compromis infrastructuri informatice ale agențiilor federale americane, vizând inclusiv date confidențiale din rețelele interne utilizate de CIA și FBI.</description>
-    </item>
-    <item>
-      <title>YouTube vrea să elimine plățile drepturilor de autor pentru muzica produsă de inteligența artificială</title>
-      <link>https://izz.ro/ai/youtube-vrea-elimine-platile-drepturilor-autor-muzica-produsa-inteligenta/</link>
-      <guid>https://izz.ro/ai/youtube-vrea-elimine-platile-drepturilor-autor-muzica-produsa-inteligenta/</guid>
-      <pubDate>Sat, 05 Dec 2026 19:13:54 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.aradon.ro/mapamond/youtube-ar-putea-sa-nu-mai-plateasca-drepturi-de-autor-pentru-muzica-realizata-cu-ai-si-sa-introduca-un-detector-pentru-voci-clonate-2280975/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator">ARADON</source>
-      <description>Rezumat generat automat de IZZ.ro. Platforma video pregătește excluderea melodiilor generate complet prin algoritmi generativi din repartizarea veniturilor obținute din abonamente. Măsura include și implementarea unui instrument pentru identificarea vocilor clonate fără acordul interpreților originali.</description>
-    </item>
-    <item>
-      <title>OpenAI și Anthropic avertizează asupra vulnerabilităților majore de securitate din infrastructura internetului</title>
-      <link>https://izz.ro/ai/openai-anthropic-avertizeaza-asupra-vulnerabilitatilor-majore-securitate/</link>
-      <guid>https://izz.ro/ai/openai-anthropic-avertizeaza-asupra-vulnerabilitatilor-majore-securitate/</guid>
-      <pubDate>Sat, 05 Dec 2026 18:55:00 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://observatornews.ro/extern/anthropic-si-openai-descoperire-uriasa-modelele-lor-aflate-in-teste-au-aratat-ca-internetul-e-slab-securizat-674535.html">Observator</source>
-      <description>Rezumat generat automat de IZZ.ro. Companiile americane de inteligență artificială au transmis un semnal de alarmă comun, dezvăluind că testarea noilor modele a scos la iveală slăbiciuni critice în securitatea cibernetică a rețelelor globale din spațiul virtual.</description>
     </item>
 </channel></rss>

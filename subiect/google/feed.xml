@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 15:29:59 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 19:54:03 +0000</lastBuildDate>
+    <item>
+      <title>Google limitează căutările desktop fără cont la primele trei pagini</title>
+      <link>https://izz.ro/tech/google-limiteaza-cautarile-desktop-cont-primele-trei-pagini/</link>
+      <guid>https://izz.ro/tech/google-limiteaza-cautarile-desktop-cont-primele-trei-pagini/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:55:24 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/google-limiteaza-cautarile-fara-autentificare-pe-desktop-la-primele-trei-pagini-de-rezultate.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Utilizatorii care folosesc browsere desktop fără a fi autentificați într-un cont Google nu mai pot accesa rezultatele de căutare situate dincolo de prima treizie de pagini, începând din 17 decembrie 2026.</description>
+    </item>
+    <item>
+      <title>Google lansează Gemini Titanium pentru securitate cibernetică</title>
+      <link>https://izz.ro/ai/google-lanseaza-gemini-titanium-securitate-cibernetica/</link>
+      <guid>https://izz.ro/ai/google-lanseaza-gemini-titanium-securitate-cibernetica/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:50:20 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/google-lanseaza-gemini-titanium-primul-sau-model-ai-dedicat-exclusiv-securitatii-cibernetice.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania Google a dezvăluit primul său sistem de inteligență artificială creat special pentru domeniul securității cibernetice, destinat analizării vulnerabilităților și gestionării amenințărilor.</description>
+    </item>
     <item>
       <title>Patru state americane dau în judecată marile companii de inteligență artificială pentru siguranță</title>
       <link>https://izz.ro/ai/patru-state-americane-dau-judecata-marile-companii-inteligenta-artificiala/</link>
@@ -437,23 +455,5 @@
       <category>tech</category>
       <source url="https://www.connect.ro/2026/10/30/discord-va-lasa-google-sa-indexeze-mesajele-publice/">Connect.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Platforma Discord își modifică politica pentru a oferi motoarelor de căutare acces la discuțiile publice. Măsura are rolul de a crește traficul și de a face informațiile utile accesibile oricărui utilizator de pe internet, fără cont.</description>
-    </item>
-    <item>
-      <title>Muncitorii de la construcția centrelor de date din Europa se confruntă cu riscuri majore și exploatare</title>
-      <link>https://izz.ro/extern/muncitorii-de-la-constructia-centrelor-de-date-din-europa-se-confrunta-cu/</link>
-      <guid>https://izz.ro/extern/muncitorii-de-la-constructia-centrelor-de-date-din-europa-se-confrunta-cu/</guid>
-      <pubDate>Fri, 30 Oct 2026 05:00:46 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.theguardian.com/global-development/2026/oct/30/electrocutions-disease-and-no-pay-how-workers-risk-exploitation-in-europes-datacentres">The Guardian</source>
-      <description>Rezumat generat automat de IZZ.ro. O investigație jurnalistică arată că mii de muncitori care ridică centre de date pentru giganți tehnologici sunt expuși la condiții periculoase de muncă, salarii neplătite și abuzuri.</description>
-    </item>
-    <item>
-      <title>Google testează din nou plățile contactless fără deblocarea telefonului</title>
-      <link>https://izz.ro/tech/google-testeaza-din-nou-platile-contactless-fara-deblocarea-telefonului/</link>
-      <guid>https://izz.ro/tech/google-testeaza-din-nou-platile-contactless-fara-deblocarea-telefonului/</guid>
-      <pubDate>Thu, 29 Oct 2026 18:45:24 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/google-wallet-testeaza-platile-contactless-fara-deblocarea-telefonului.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Gigantul american reintroduce experimental opțiunea care permite efectuarea cumpărăturilor de valoare redusă prin aplicația Wallet fără a necesita autentificarea prealabilă a utilizatorului pe ecranul dispozitivului.</description>
     </item>
 </channel></rss>

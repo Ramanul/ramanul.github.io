@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>NVIDIA — IZZ.ro</title>
+  <title>Nvidia — IZZ.ro</title>
   <link>https://izz.ro/subiect/nvidia/</link>
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre NVIDIA pe IZZ.ro</description>
+  <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 15:29:59 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 19:54:03 +0000</lastBuildDate>
+    <item>
+      <title>SUA pregătesc acuzarea penală a fostei șefe Megaspeed, apropiată a CEO-ului Nvidia</title>
+      <link>https://izz.ro/extern/sua-pregatesc-acuzarea-penala-fostei-sefe-megaspeed-apropiata-ceo-ului-nvidia/</link>
+      <guid>https://izz.ro/extern/sua-pregatesc-acuzarea-penala-fostei-sefe-megaspeed-apropiata-ceo-ului-nvidia/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:57:47 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://www.g4media.ro/amanta-chineza-a-ceo-ului-nvidia-ar-urma-sa-fie-pusa-sub-acuzare.html">G4Media</source>
+      <description>Rezumat generat automat de IZZ.ro. Secretarul american al Comerțului a anunțat că Alice Huang, fosta directoare a companiei Megaspeed, și asociatul ei riscă să fie puși sub acuzare de către procurorii federali în perioada imediat următoare.</description>
+    </item>
     <item>
       <title>Primul sistem de operare dedicat agenților AI rulează exclusiv pe plăci video NVIDIA</title>
       <link>https://izz.ro/ai/primul-sistem-operare-dedicat-agentilor-ruleaza-exclusiv-placi-video-nvidia/</link>
@@ -16,13 +25,13 @@
       <description>Rezumat generat automat de IZZ.ro. Dezvoltat de Generated Computers, noul sistem de operare rulează direct pe plăcile video NVIDIA și permite executarea agenților AI locali fără implicarea procesorului central.</description>
     </item>
     <item>
-      <title>Poliția din California a recuperat cipuri Nvidia furate din camioane</title>
-      <link>https://izz.ro/tech/politia-california-recuperat-cipuri-nvidia-furate-camioane/</link>
-      <guid>https://izz.ro/tech/politia-california-recuperat-cipuri-nvidia-furate-camioane/</guid>
+      <title>Poliția din California a recuperat cipuri Nvidia de peste 200 de milioane de dolari</title>
+      <link>https://izz.ro/extern/politia-california-recuperat-cipuri-nvidia-furate-camioane/</link>
+      <guid>https://izz.ro/extern/politia-california-recuperat-cipuri-nvidia-furate-camioane/</guid>
       <pubDate>Thu, 17 Dec 2026 05:42:54 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://hotnews.ro/cipuri-nvidia-de-peste-200-000-000-de-dolari-interceptate-in-doua-camioane-furate-in-sua-cine-este-in-spatele-loviturii-2434829">HotNews</source>
-      <description>Rezumat generat automat de IZZ.ro. Autoritățile americane au recuperat componente hardware produse de Nvidia, în valoare de peste 200 de milioane de dolari, care fuseseră sustrase din două camioane în sudul Californiei.</description>
+      <category>extern</category>
+      <source url="https://hotnews.ro/cipuri-nvidia-de-peste-200-000-000-de-dolari-interceptate-in-doua-camioane-furate-in-sua-cine-este-in-spatele-loviturii-2434829">HotNews, Profit.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Poliția din Statele Unite a recuperat dintr-un total de două camioane furate cipuri Nvidia evaluate la peste 200 de milioane de dolari. Polițiștii au interceptat săptămâna trecută un camion în orașul Ontario, situat la est de Los Angeles, arestându-l pe Amrinder Singh, în vârstă de 25 de ani. Al doilea vehicul a fost depistat în Palmdale, iar un alt suspect în vârstă de 36 de ani, Partap Rana Bhanu, a fost arestat în aceeași cauză. Conform declarațiilor reprezentantului poliției Nathan Weiske pentru postul ABC7, furtul ar fi acțiunea unei grupări...</description>
     </item>
     <item>
       <title>Șeful Nvidia a recunoscut relații cu femei străine în fața Congresului</title>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://www.digi24.ro/stiri/externe/sua/scandalul-de-la-nvidia-ajunge-la-casa-alba-ce-stia-donald-trump-despre-suspiciunile-privind-legaturile-cu-serviciile-secrete-chineze-4035801">Digi24 Extern</source>
       <description>Rezumat generat automat de IZZ.ro. O presupusă legătură amoroasă și suspiciunile privind legăturile cu serviciile secrete chineze ale unei persoane din anturajul directorului Nvidia au pus presiune pe administrația condusă de Donald Trump.</description>
-    </item>
-    <item>
-      <title>Fostul șef Nvidia și secretarul pentru Comerț al SUA, chemați la audieri în Congres</title>
-      <link>https://izz.ro/extern/fostul-sef-nvidia-secretarul-comert-al-sua-chemati-audieri-congres/</link>
-      <guid>https://izz.ro/extern/fostul-sef-nvidia-secretarul-comert-al-sua-chemati-audieri-congres/</guid>
-      <pubDate>Fri, 13 Nov 2026 15:45:09 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://cursdeguvernare.ro/jensen-huang-nvidia-howard-lutnick-comert-audiati-congres.html">Curs de Guvernare</source>
-      <description>Rezumat generat automat de IZZ.ro. Congresul American îl audiază pe Jensen Huang și pe oficialul federal Howard Lutnick în urma investigațiilor privind viața privată a fondatorului Nvidia și presupusele sale legături externe.</description>
     </item>
 </channel></rss>
