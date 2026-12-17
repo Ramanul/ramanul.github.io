@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Târgu-Jiu — IZZ.ro</title>
+  <title>Târgu Jiu — IZZ.ro</title>
   <link>https://izz.ro/subiect/targu-jiu/</link>
   <atom:link href="https://izz.ro/subiect/targu-jiu/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Târgu-Jiu pe IZZ.ro</description>
+  <description>Știri despre Târgu Jiu pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 00:56:03 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 07:26:36 +0000</lastBuildDate>
+    <item>
+      <title>CSM Târgu Jiu U19, învinsă de liderul Politehnica Timișoara la handbal</title>
+      <link>https://izz.ro/sport/csm-targu-jiu-u19-invinsa-liderul-politehnica-timisoara-handbal/</link>
+      <guid>https://izz.ro/sport/csm-targu-jiu-u19-invinsa-liderul-politehnica-timisoara-handbal/</guid>
+      <pubDate>Wed, 16 Dec 2026 22:16:56 +0000</pubDate>
+      <category>sport</category>
+      <source url="https://www.gorjeanul.ro/sport-2/infrangere-in-ultimul-meci-la-targu-jiu-pentru-handbalistii-u19/">Gorjeanul</source>
+      <description>Rezumat generat automat de IZZ.ro. Handbaliștii de la CSM Târgu Jiu U19 au pierdut ultimul meci pe teren propriu din acest an, fiind învinși de SCM Politehnica Timișoara cu scorul de 33-44, în etapa a 13-a a Campionatului Național Juniori 1.</description>
+    </item>
     <item>
       <title>Filiala ASCOR Târgu-Jiu organizează o campanie de donații pentru sprijinirea persoanelor vulnerabile</title>
       <link>https://izz.ro/general/filiala-ascor-targu-jiu-organizeaza-campanie-donatii-sprijinirea-persoanelor/</link>
@@ -446,14 +455,5 @@
       <category>regional</category>
       <source url="https://stirileolteniei.ro/1-decembrie-2026-in-oltenia-programul-de-ziua-nationala-la-craiova-slatina-targu-jiu-drobeta-turnu-severin-si-ramnicu-valcea/">Știrile Olteniei</source>
       <description>Rezumat generat automat de IZZ.ro. Manifestările dedicate împlinirii a 108 ani de la Marea Unire au loc pe 1 decembrie în toate cele cinci județe oltene, incluzând ceremonii religioase, defilări militare, concerte populare și pornirea luminilor de Crăciun.</description>
-    </item>
-    <item>
-      <title>Sara Maria Pârcălăbu a câștigat două trofee la un concurs folcloric în Gorj</title>
-      <link>https://izz.ro/local/sara-maria-parcalabu-castigat-doua-trofee-concurs-folcloric-gorj/</link>
-      <guid>https://izz.ro/local/sara-maria-parcalabu-castigat-doua-trofee-concurs-folcloric-gorj/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:00:40 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.gorjeanul.ro/ultima-ora/doua-trofee-pentru-o-tanara-interpreta-din-gorj-sara-maria-parcalabu-a-castigat-ambele-sectiuni-la-gala-castigatorilor/">Gorjeanul</source>
-      <description>Rezumat generat automat de IZZ.ro. Tânăra interpretă a Școlii Populare de Arte din Târgu Jiu s-a clasat pe primul loc la ambele secțiuni ale competiției Gala Câștigătorilor desfășurate la Târgu Cărbunești. Artista a fost distinsă cu trofeele pentru doină și cântec popular.</description>
     </item>
 </channel></rss>

@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/cluj/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Cluj pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 00:56:03 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 07:26:36 +0000</lastBuildDate>
+    <item>
+      <title>Incendiu la un saivan cu peste 1.000 de animale în localitatea clujeană Gărbău</title>
+      <link>https://izz.ro/local/incendiu-saivan-peste-1-000-animale-localitatea-clujeana-garbau/</link>
+      <guid>https://izz.ro/local/incendiu-saivan-peste-1-000-animale-localitatea-clujeana-garbau/</guid>
+      <pubDate>Thu, 17 Dec 2026 05:41:00 +0000</pubDate>
+      <category>local</category>
+      <source url="https://zcj.ro/eveniment/incendiu-in-cluj-la-un-saivan-unde-se-afla-peste-1000-de-animale--305871.html">Ziua de Cluj</source>
+      <description>Rezumat generat automat de IZZ.ro. Pompierii din județul Cluj intervin în localitatea Cornești din comuna Gărbău pentru stingerea unui incendiu izbucnit la un saivan. În adăpostul afectat de flăcări se aflau peste 1.000 de animale.</description>
+    </item>
     <item>
       <title>O firmă din Cluj cu active de 14 milioane de lei funcționează fără autorizație și evită impozitele</title>
       <link>https://izz.ro/local/firma-cluj-active-14-milioane-lei-functioneaza-autorizatie-evita-impozitele/</link>
@@ -446,14 +455,5 @@
       <category>judetean</category>
       <source url="https://gazetadecluj.ro/spitalul-judetean-din-cluj-pregateste-o-achizitie-de-peste-65-milioane-de-euro-pentru-monitorizarea-glicemiei-pacientilor/">Gazeta de Cluj</source>
       <description>Rezumat generat automat de IZZ.ro. Spitalul Clinic Județean de Urgență Cluj a inițiat o procedură de achiziție publică estimată la 34,87 milioane de lei pe o perioadă de trei ani, vizând echipamente moderne și consumabile pentru monitorizarea glicemiei pacienților.</description>
-    </item>
-    <item>
-      <title>Șapte administrații locale din județul Cluj cheltuie mai mult pe salarii decât încasează</title>
-      <link>https://izz.ro/local/sapte-administratii-locale-judetul-cluj-cheltuie-mai-mult-salarii-incaseaza/</link>
-      <guid>https://izz.ro/local/sapte-administratii-locale-judetul-cluj-cheltuie-mai-mult-salarii-incaseaza/</guid>
-      <pubDate>Thu, 26 Nov 2026 13:44:57 +0000</pubDate>
-      <category>local</category>
-      <source url="https://gazetadecluj.ro/sapte-primarii-din-judetul-cluj-cheltuie-pe-salarii-mai-mult-decat-incaseaza/">Gazeta de Cluj</source>
-      <description>Rezumat generat automat de IZZ.ro. Potrivit unei analize a execuțiilor bugetare din 2025, șapte primării clujene au depășit veniturile proprii din cauza lefilor pentru personal. Localitatea Măguri-Răcătău înregistrează cel mai scăzut grad de acoperire, de doar 77%.</description>
     </item>
 </channel></rss>
