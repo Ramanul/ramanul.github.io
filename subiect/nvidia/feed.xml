@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>NVIDIA — IZZ.ro</title>
+  <title>Nvidia — IZZ.ro</title>
   <link>https://izz.ro/subiect/nvidia/</link>
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre NVIDIA pe IZZ.ro</description>
+  <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 18 Dec 2026 17:24:06 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 22:27:45 +0000</lastBuildDate>
+    <item>
+      <title>Nvidia trece la închirierea serverelor AI pentru a preveni contrabanda</title>
+      <link>https://izz.ro/ai/nvidia-trece-inchirierea-serverelor-pentru-preveni-contrabanda/</link>
+      <guid>https://izz.ro/ai/nvidia-trece-inchirierea-serverelor-pentru-preveni-contrabanda/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:29:20 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.monitoruldegalati.ro/mapamond/nvidia-trece-la-inchirierea-serverelor-ai-cu-5-dolari-pe-ora-de-gpu-pentru-a-opri-contrabanda-de-cipuri.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Gigantul american Nvidia va închiria infrastructură hardware pentru inteligență artificială prin contracte multianuale, păstrând dreptul de proprietate asupra echipamentelor livrate în afara SUA.</description>
+    </item>
     <item>
       <title>ASUS lansează ProArt GR1X, un sistem de calcul bazat pe platforma NVIDIA RTX Spark</title>
       <link>https://izz.ro/tech/asus-lanseaza-proart-gr1x-sistem-calcul-bazat-platforma-nvidia-rtx-spark/</link>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://www.profit.ro/povesti-cu-profit/it-c/surpriza-la-nvidia-compania-il-curteaza-pe-seful-producatorului-britanic-de-cipuri-arm-pentru-a-l-inlocui-pe-jensen-huang-22986781?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Consiliul de administrație al gigantului tehnologic Nvidia l-a abordat pe Rene Haas, directorul executiv al Arm Holdings, pentru a analiza posibilitatea ca acesta să preia conducerea companiei în locul actualului CEO, Jensen Huang.</description>
-    </item>
-    <item>
-      <title>Scandalul legat de șeful Nvidia ajunge la Casa Albă</title>
-      <link>https://izz.ro/extern/scandalul-legat-seful-nvidia-ajunge-casa-alba/</link>
-      <guid>https://izz.ro/extern/scandalul-legat-seful-nvidia-ajunge-casa-alba/</guid>
-      <pubDate>Fri, 13 Nov 2026 18:36:19 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.digi24.ro/stiri/externe/sua/scandalul-de-la-nvidia-ajunge-la-casa-alba-ce-stia-donald-trump-despre-suspiciunile-privind-legaturile-cu-serviciile-secrete-chineze-4035801">Digi24 Extern</source>
-      <description>Rezumat generat automat de IZZ.ro. O presupusă legătură amoroasă și suspiciunile privind legăturile cu serviciile secrete chineze ale unei persoane din anturajul directorului Nvidia au pus presiune pe administrația condusă de Donald Trump.</description>
     </item>
 </channel></rss>

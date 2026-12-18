@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 18 Dec 2026 17:24:06 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 22:27:44 +0000</lastBuildDate>
+    <item>
+      <title>Un cercetător Google a demisionat din cauza riscurilor legate de inteligența artificială</title>
+      <link>https://izz.ro/ai/cercetator-google-demisionat-cauza-riscurilor-legate-inteligenta-artificiala/</link>
+      <guid>https://izz.ro/ai/cercetator-google-demisionat-cauza-riscurilor-legate-inteligenta-artificiala/</guid>
+      <pubDate>Fri, 18 Dec 2026 20:55:22 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.digi24.ro/stiri/sci-tech/un-cercetator-de-top-de-la-google-demisioneaza-si-avertizeaza-asupra-riscului-unui-cernobil-al-inteligentei-artificiale-4087167">Digi24</source>
+      <description>Rezumat generat automat de IZZ.ro. Un specialist de top de la Google DeepMind a renunțat la funcție, avertizând public că ritmul actual de dezvoltare a tehnologiei poate duce la pierderea controlului asupra sistemelor avansate.</description>
+    </item>
+    <item>
+      <title>Google Pixel 11a a fost expus prematur în Australia</title>
+      <link>https://izz.ro/tech/google-pixel-11a-fost-expus-prematur-australia/</link>
+      <guid>https://izz.ro/tech/google-pixel-11a-fost-expus-prematur-australia/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:31:21 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/google-pixel-11a-ar-fi-fost-dezvaluit-prematur-de-un-lant-australian-de-electronice.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Informații și materiale promoționale despre viitorul telefon accesibil Google Pixel 11a au fost descoperite din greșeală pe un terminal dintr-un magazin fizic din Australia.</description>
+    </item>
     <item>
       <title>Google restricționează afișarea rezultatelor de căutare pentru utilizatorii care nu sunt autentificați</title>
       <link>https://izz.ro/tech/google-restrictioneaza-afisarea-rezultatelor-cautare-utilizatorii-nu-sunt/</link>
@@ -437,23 +455,5 @@
       <category>tech</category>
       <source url="https://zonait.ro/android-sms/">ZonaIT, Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. O vulnerabilitate Android etichetată CVE-2026-58882 permite blocarea telefoanelor neactualizate folosind un mesaj SMS. Exploatarea se bazează pe un mesaj WAP Push malformat de opt octeți trimis către portul 2948 care generează valoarea -2147483648. Valoarea negativă determină o eroare NegativeArraySizeException care blochează procesul com.android.phone și întrerupe apelurile. Atacul de tip zero-click DoS nu necesită deschiderea mesajului sau interacțiunea utilizatorului. Google a remediat problema pentru versiunile mai noi de Android, dar dispozitivele fără actualizări rămân vulnerabile.</description>
-    </item>
-    <item>
-      <title>Alphabet, compania-mamă Google, a pierdut 500 miliarde dolari după prăbușirea acțiunilor</title>
-      <link>https://izz.ro/economic/alphabet-compania-mama-google-a-pierdut-500-miliarde-dolari-dupa-prabusirea/</link>
-      <guid>https://izz.ro/economic/alphabet-compania-mama-google-a-pierdut-500-miliarde-dolari-dupa-prabusirea/</guid>
-      <pubDate>Fri, 30 Oct 2026 06:56:00 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://www.antena3.ro/economic/companii/alphabet-compania-mama-a-google-a-pierdut-aproape-500-de-miliarde-de-dolari-intr-o-singura-zi-actiunile-s-au-prabusit-809262.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. Acțiunile Alphabet s-au prăbușit cu 12,6% într-o singură ședință bursieră, provocând o pierdere de aproape 500 de miliarde de dolari din valoarea de piață din cauza îngrijorărilor investitorilor.</description>
-    </item>
-    <item>
-      <title>Poliția din Finlanda investighează Google pentru o defrișare masivă</title>
-      <link>https://izz.ro/extern/politia-din-finlanda-investigheaza-google-pentru-o-defrisare-masiva/</link>
-      <guid>https://izz.ro/extern/politia-din-finlanda-investigheaza-google-pentru-o-defrisare-masiva/</guid>
-      <pubDate>Fri, 30 Oct 2026 06:03:00 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.antena3.ro/externe/finlanda-a-deschis-o-ancheta-dupa-ce-google-a-taiat-400-000-de-copaci-ca-sa-construiasca-un-centru-de-date-809237.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. Autoritățile finndeze au deschis o anchetă penală împotriva unei subsidiare Google, acuzată că a tăiat 400.000 de copaci pentru construirea unui centru de date fără a aștepta finalizarea evaluărilor de mediu.</description>
     </item>
 </channel></rss>

@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Administratia Nationala de Meteorologie — IZZ.ro</title>
+  <title>Administrația Națională de Meteorologie — IZZ.ro</title>
   <link>https://izz.ro/subiect/administratia-nationala-de-meteorologie/</link>
   <atom:link href="https://izz.ro/subiect/administratia-nationala-de-meteorologie/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Administratia Nationala de Meteorologie pe IZZ.ro</description>
+  <description>Știri despre Administrația Națională de Meteorologie pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 18 Dec 2026 17:24:06 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 22:27:45 +0000</lastBuildDate>
+    <item>
+      <title>Prognoza meteo publicată de Administrația Națională de Meteorologie</title>
+      <link>https://izz.ro/general/prognoza-meteo-publicata-administratia-nationala-meteorologie/</link>
+      <guid>https://izz.ro/general/prognoza-meteo-publicata-administratia-nationala-meteorologie/</guid>
+      <pubDate>Fri, 18 Dec 2026 20:01:00 +0000</pubDate>
+      <category>general</category>
+      <source url="https://www.zf.ro/eveniment/ce-vesti-ne-aduc-meteorologii-cum-va-fi-vremea-pana-la-jumatatea-lunii-ianuarie-2027-23309393">Ziarul Financiar</source>
+      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a anunțat că, până la mijlocul lunii ianuarie 2027, temperaturile vor depăși media obișnuită a perioadei, în timp ce precipitațiile se vor menține în limite normale.</description>
+    </item>
     <item>
       <title>Cod galben de ceață densă și ghețuș pe drumurile din județul Galați</title>
       <link>https://izz.ro/judetean/cod-galben-ceata-densa-ghetus-drumurile-judetul-galati/</link>
@@ -14,15 +23,6 @@
       <category>judetean</category>
       <source url="https://www.monitoruldegalati.ro/eveniment/atentie-soferi-cod-galben-de-ceata-densa-si-risc-de-ghetus-in-judetul-galati-pana-la-ora-12-00.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Meteorologii au emis o avertizare nowcasting valabilă până la prânz, semnalând vizibilitate redusă sub 200 de metri și pericol de polei pe șosele.</description>
-    </item>
-    <item>
-      <title>Meteorologii anunță o schimbare bruscă a vremii și posibile ninsori de Crăciun</title>
-      <link>https://izz.ro/general/meteorologii-anunta-schimbare-brusca-vremii-posibile-ninsori-craciun/</link>
-      <guid>https://izz.ro/general/meteorologii-anunta-schimbare-brusca-vremii-posibile-ninsori-craciun/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:54:24 +0000</pubDate>
-      <category>general</category>
-      <source url="https://bizbrasov.ro/2026/12/17/meteo-rasturnare-temperaturi-val-aer/">BizBrașov</source>
-      <description>Rezumat generat automat de IZZ.ro. După o perioadă cu temperaturi neobișnuit de ridicate, de până la 17 grade, România va fi traversată de un front de aer rece care ar putea aduce ninsori în perioada sărbătorilor.</description>
     </item>
     <item>
       <title>ANM anunță că baloanele meteo semnalate deasupra României nu îi aparțin</title>
@@ -293,14 +293,5 @@
       <category>general</category>
       <source url="https://zcj.ro/utile/vesti-noi-de-la-meteorologi-cum-va-fi-vremea-in-minivacanta-de-sf-andrei-si-1-decembrie--303966.html">Ziua de Cluj</source>
       <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a publicat estimările evoluției vremii pentru următoarele patru săptămâni, incluzând perioada liberă de Sfântul Andrei și Ziua Națională a României.</description>
-    </item>
-    <item>
-      <title>Administrația Națională de Meteorologie a publicat prognoza meteo pentru luna noiembrie</title>
-      <link>https://izz.ro/general/administratia-nationala-de-meteorologie-a-publicat-prognoza-meteo-pentru-luna/</link>
-      <guid>https://izz.ro/general/administratia-nationala-de-meteorologie-a-publicat-prognoza-meteo-pentru-luna/</guid>
-      <pubDate>Fri, 30 Oct 2026 06:45:11 +0000</pubDate>
-      <category>general</category>
-      <source url="https://alba24.ro/vremea-in-luna-noiembrie-zile-mai-reci-perioade-cu-ploi-precipitatii-mixte-si-ninsori-prognoza-anm-pe-patru-saptamani-1165217.html">Alba24</source>
-      <description>Rezumat generat automat de IZZ.ro. Prognoza ANM pe patru săptămâni indică o vreme specifică finalului de toamnă, cu temperaturi oscilante în jurul pragului de 10 grade, averse frecvente de ploaie, precipitații mixte și ninsori la altitudini mari.</description>
     </item>
 </channel></rss>
