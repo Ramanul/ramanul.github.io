@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 19:54:03 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:06:55 +0000</lastBuildDate>
+    <item>
+      <title>Bosch și Microsoft își extind parteneriatul pentru integrarea inteligenței artificiale auto</title>
+      <link>https://izz.ro/ai/bosch-microsoft-isi-extind-parteneriatul-integrarea-inteligentei-artificiale/</link>
+      <guid>https://izz.ro/ai/bosch-microsoft-isi-extind-parteneriatul-integrarea-inteligentei-artificiale/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:14:01 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.economica.net/de-la-voce-la-miscare-bosch-si-microsoft-isi-extind-colaborarea-pentru-a-aduce-inteligenta-artificiala-mai-profund-in-vehicule-ai-ul-comun-pentru-cockpit-debuteaza-la-ces-2027_1006144.html">Economica</source>
+      <description>Rezumat generat automat de IZZ.ro. Cele două companii dezvoltă un asistent bazat pe AI capabil să controleze funcțiile vehiculului, navigația și sistemele de asistență pentru șofer, tehnologie ce va fi lansată la CES 2027.</description>
+    </item>
     <item>
       <title>Vulnerabilitatea IIS2Bleed din Windows este exploatată cibernetic</title>
       <link>https://izz.ro/tech/vulnerabilitatea-iis2bleed-windows-exploatata-cibernetic/</link>
@@ -446,14 +455,5 @@
       <category>auto</category>
       <source url="https://www.autocritica.ro/live-news/toyota-cel-mai-valoros-brand-auto-din-lume-in-2026/">AutoCritica</source>
       <description>Rezumat generat automat de IZZ.ro. Conform raportului Interbrand „Best Global Brands 2026”, constructorul japonez Toyota rămâne cel mai valoros brand auto global, fiind evaluat la 59,5 miliarde de dolari și ocupând locul 9 în clasamentul general.</description>
-    </item>
-    <item>
-      <title>Cel mai vechi program compatibil cu Windows 11 a fost lansat în 1992</title>
-      <link>https://izz.ro/tech/cel-mai-vechi-program-compatibil-cu-windows-11-a-fost-lansat-in-1992/</link>
-      <guid>https://izz.ro/tech/cel-mai-vechi-program-compatibil-cu-windows-11-a-fost-lansat-in-1992/</guid>
-      <pubDate>Wed, 04 Nov 2026 15:04:50 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.connect.ro/2026/11/04/cea-mai-veche-aplicatie-care-functioneaza-pe-windows-11-a-fost-lansata-acum-34-de-ani/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Un pasionat de tehnologie a descoperit că un player audio pe 16 biți lansat în noiembrie 1992 este cea mai veche aplicație grafică funcțională pe Windows 11.</description>
     </item>
 </channel></rss>

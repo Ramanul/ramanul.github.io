@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Thu, 17 Dec 2026 19:54:03 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:06:56 +0000</lastBuildDate>
     <item>
       <title>Google limitează căutările desktop fără cont la primele trei pagini</title>
       <link>https://izz.ro/tech/google-limiteaza-cautarile-desktop-cont-primele-trei-pagini/</link>
@@ -23,6 +23,15 @@
       <category>ai</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/google-lanseaza-gemini-titanium-primul-sau-model-ai-dedicat-exclusiv-securitatii-cibernetice.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Compania Google a dezvăluit primul său sistem de inteligență artificială creat special pentru domeniul securității cibernetice, destinat analizării vulnerabilităților și gestionării amenințărilor.</description>
+    </item>
+    <item>
+      <title>Google condiționează afișarea completă a rezultatelor de autentificarea în cont</title>
+      <link>https://izz.ro/tech/google-conditioneaza-afisarea-completa-rezultatelor-autentificarea-cont/</link>
+      <guid>https://izz.ro/tech/google-conditioneaza-afisarea-completa-rezultatelor-autentificarea-cont/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:19:22 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/google-search-login/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Google a introdus o nouă politică pentru utilizatorii de desktop, limitând vizibilitatea rezultatelor din motorul de căutare la primele trei pagini pentru persoanele care nu sunt autentificate într-un cont.</description>
     </item>
     <item>
       <title>Patru state americane dau în judecată marile companii de inteligență artificială pentru siguranță</title>
@@ -266,15 +275,6 @@
       <category>ai</category>
       <source url="https://zonait.ro/apple-carplay-gemini-live/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Șoferii care folosesc dispozitive iPhone pot accesa acum aplicația Gemini pe sistemul Apple CarPlay pentru conversații hands-free și gestionarea sarcinilor zilnice direct din mașină.</description>
-    </item>
-    <item>
-      <title>Directorul Google laudă eficiența agenților bazați pe inteligență artificială</title>
-      <link>https://izz.ro/ai/directorul-google-lauda-eficienta-agentilor-bazati-inteligenta-artificiala/</link>
-      <guid>https://izz.ro/ai/directorul-google-lauda-eficienta-agentilor-bazati-inteligenta-artificiala/</guid>
-      <pubDate>Thu, 12 Nov 2026 10:33:02 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://vremeanoua.ro/seful-google-lauda-angajatii-care-pot-lucra-24-de-ore-din-24-7-zile-din-7-activitatea-continua-fara-intrerupere/">Vremea Nouă</source>
-      <description>Rezumat generat automat de IZZ.ro. Sundar Pichai a explicat într-un podcast că utilizează echipe de agenți virtuali AI pentru a menține operațiunile companiei active și eficiente în regim continuu, douăzeci și patru de ore din șapte.</description>
     </item>
     <item>
       <title>Microsoft lansează extensii pentru dezactivarea AI în Bing</title>
