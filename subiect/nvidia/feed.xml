@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Nvidia — IZZ.ro</title>
+  <title>NVIDIA — IZZ.ro</title>
   <link>https://izz.ro/subiect/nvidia/</link>
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Nvidia pe IZZ.ro</description>
+  <description>Știri despre NVIDIA pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 18 Dec 2026 11:27:18 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 17:24:06 +0000</lastBuildDate>
+    <item>
+      <title>ASUS lansează ProArt GR1X, un sistem de calcul bazat pe platforma NVIDIA RTX Spark</title>
+      <link>https://izz.ro/tech/asus-lanseaza-proart-gr1x-sistem-calcul-bazat-platforma-nvidia-rtx-spark/</link>
+      <guid>https://izz.ro/tech/asus-lanseaza-proart-gr1x-sistem-calcul-bazat-platforma-nvidia-rtx-spark/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:41:58 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/asus-proart-gr1x-computer-review/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Noul computer ProArt GR1X marchează o schimbare majoră în modul de lucru, utilizând soluția bazată pe inteligență artificială NVIDIA RTX Spark pentru a executa autonom sarcini complexe în locul utilizatorului.</description>
+    </item>
     <item>
       <title>SUA pregătesc acuzarea penală a fostei șefe Megaspeed, apropiată a CEO-ului Nvidia</title>
       <link>https://izz.ro/extern/sua-pregatesc-acuzarea-penala-fostei-sefe-megaspeed-apropiata-ceo-ului-nvidia/</link>
@@ -365,15 +374,6 @@
       <category>tech</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/nvidia-aduce-puterea-unui-mini-supercomputer-pe-biroul-cercetatorilor-poate-rula-modele-ai-cu-700-de-miliarde-de-parametri.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Noua soluție hardware destinată cercetătorilor permite procesarea modelelor de inteligență artificială cu până la 700 de miliarde de parametri direct pe birou. Dispozitivul reduce dependența comunității academice de centrele de date externe.</description>
-    </item>
-    <item>
-      <title>NVIDIA promovează noul cip RTX Spark prin testarea laptopului Asus ProArt P16</title>
-      <link>https://izz.ro/tech/nvidia-promoveaza-noul-cip-rtx-spark-testarea-laptopului-asus-proart-p16/</link>
-      <guid>https://izz.ro/tech/nvidia-promoveaza-noul-cip-rtx-spark-testarea-laptopului-asus-proart-p16/</guid>
-      <pubDate>Wed, 18 Nov 2026 08:36:39 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://zonait.ro/rtx-spark-asus-proart-p16-review/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. Dispozitivul RTX Spark marchează o nouă etapă tehnologică în domeniul inteligenței artificiale propusă de NVIDIA, fiind analizat în cadrul unei recenzii pe platforma Zona IT pentru performanțele sale.</description>
     </item>
     <item>
       <title>Noutăți din tehnologie: lansări, achiziții și teste de aplicații</title>
