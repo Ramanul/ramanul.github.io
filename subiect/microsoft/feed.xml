@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 18 Dec 2026 03:10:36 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 11:27:18 +0000</lastBuildDate>
+    <item>
+      <title>Microsoft va introduce criptarea post-cuantică în sistemul de operare Windows 11 din 2027</title>
+      <link>https://izz.ro/tech/microsoft-va-introduce-criptarea-post-cuantica-sistemul-operare-windows-11-2027/</link>
+      <guid>https://izz.ro/tech/microsoft-va-introduce-criptarea-post-cuantica-sistemul-operare-windows-11-2027/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:28:34 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.connect.ro/2026/12/18/windows-11-va-primi-protectie-post-cuantica-in-a-doua-parte-a-anului-2027/">Connect.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Gigantul tehnologic intenționează să adauge protecție nativă împotriva atacurilor informatice cuantice în actualizarea Windows 11 din toamna anului 2027. Măsura vizează securizarea datelor prin mecanisme criptografice avansate livrate ca opțiune standard.</description>
+    </item>
     <item>
       <title>Bosch și Microsoft își extind parteneriatul pentru integrarea inteligenței artificiale auto</title>
       <link>https://izz.ro/ai/bosch-microsoft-isi-extind-parteneriatul-integrarea-inteligentei-artificiale/</link>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/microsoft-lanseaza-o-aplicatie-xbox-pentru-pc-complet-redesenata.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Noua aplicație Xbox destinată sistemului de operare Windows aduce timpi de încărcare îmbunătățiți, o interfață simplificată similară consolei și este disponibilă inițial pentru membrii programului de testare.</description>
-    </item>
-    <item>
-      <title>Toyota a fost desemnată cel mai valoros brand auto din lume în 2026</title>
-      <link>https://izz.ro/auto/toyota-a-fost-desemnata-cel-mai-valoros-brand-auto-din-lume-in-2026/</link>
-      <guid>https://izz.ro/auto/toyota-a-fost-desemnata-cel-mai-valoros-brand-auto-din-lume-in-2026/</guid>
-      <pubDate>Thu, 05 Nov 2026 08:37:39 +0000</pubDate>
-      <category>auto</category>
-      <source url="https://www.autocritica.ro/live-news/toyota-cel-mai-valoros-brand-auto-din-lume-in-2026/">AutoCritica</source>
-      <description>Rezumat generat automat de IZZ.ro. Conform raportului Interbrand „Best Global Brands 2026”, constructorul japonez Toyota rămâne cel mai valoros brand auto global, fiind evaluat la 59,5 miliarde de dolari și ocupând locul 9 în clasamentul general.</description>
     </item>
 </channel></rss>

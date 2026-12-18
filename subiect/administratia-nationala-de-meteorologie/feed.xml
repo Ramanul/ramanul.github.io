@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Administrația Națională de Meteorologie — IZZ.ro</title>
+  <title>Administratia Nationala de Meteorologie — IZZ.ro</title>
   <link>https://izz.ro/subiect/administratia-nationala-de-meteorologie/</link>
   <atom:link href="https://izz.ro/subiect/administratia-nationala-de-meteorologie/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Administrația Națională de Meteorologie pe IZZ.ro</description>
+  <description>Știri despre Administratia Nationala de Meteorologie pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 18 Dec 2026 03:10:36 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 11:27:18 +0000</lastBuildDate>
+    <item>
+      <title>Cod galben de ceață densă și ghețuș pe drumurile din județul Galați</title>
+      <link>https://izz.ro/judetean/cod-galben-ceata-densa-ghetus-drumurile-judetul-galati/</link>
+      <guid>https://izz.ro/judetean/cod-galben-ceata-densa-ghetus-drumurile-judetul-galati/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:36:04 +0000</pubDate>
+      <category>judetean</category>
+      <source url="https://www.monitoruldegalati.ro/eveniment/atentie-soferi-cod-galben-de-ceata-densa-si-risc-de-ghetus-in-judetul-galati-pana-la-ora-12-00.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Meteorologii au emis o avertizare nowcasting valabilă până la prânz, semnalând vizibilitate redusă sub 200 de metri și pericol de polei pe șosele.</description>
+    </item>
     <item>
       <title>Meteorologii anunță o schimbare bruscă a vremii și posibile ninsori de Crăciun</title>
       <link>https://izz.ro/general/meteorologii-anunta-schimbare-brusca-vremii-posibile-ninsori-craciun/</link>
@@ -23,15 +32,6 @@
       <category>general</category>
       <source url="https://hotnews.ro/anm-noi-precizari-despre-baloanele-meteo-care-au-intrat-marti-seara-in-spatiul-aerian-al-romaniei-ce-sunt-si-cum-functioneaza-2434617">HotNews</source>
       <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a precizat că sondele atmosferice observate în spațiul aerian românesc nu provin de la stațiile proprii. Instituția menționează că efectuează măsurători doar prin lansări zilnice controlate de la baza Afumați.</description>
-    </item>
-    <item>
-      <title>Administrația Națională de Meteorologie estimează temperaturi peste medii de Crăciun și Revelion</title>
-      <link>https://izz.ro/general/administratia-nationala-meteorologie-estimeaza-temperaturi-peste-medii-craciun/</link>
-      <guid>https://izz.ro/general/administratia-nationala-meteorologie-estimeaza-temperaturi-peste-medii-craciun/</guid>
-      <pubDate>Tue, 15 Dec 2026 10:41:39 +0000</pubDate>
-      <category>general</category>
-      <source url="https://bizbrasov.ro/2026/12/15/craciun-fara-ger-zapada/">BizBrașov, Cronica Olteniei</source>
-      <description>Rezumat generat automat de IZZ.ro. Estimările meteorologice emise de ANM pentru perioada 14 decembrie 2026 – 11 ianuarie 2027 indică temperaturi medii mai ridicate decât cele normale în cea mai mare parte a intervalului.</description>
     </item>
     <item>
       <title>ANM anunță ninsori, polei și Cod portocaliu de viscol în munții județului Cluj</title>
@@ -232,15 +232,6 @@
       <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis o alertă valabilă de joi seară până vineri dimineață. Locuitorii din regiune trebuie să se aștepte la cantități însemnate de precipitații pe parcursul intervalului menționat.</description>
     </item>
     <item>
-      <title>Meteorologii anunță temperaturi peste media perioadei</title>
-      <link>https://izz.ro/general/meteorologii-anunta-temperaturi-peste-media-perioadei/</link>
-      <guid>https://izz.ro/general/meteorologii-anunta-temperaturi-peste-media-perioadei/</guid>
-      <pubDate>Mon, 16 Nov 2026 16:48:16 +0000</pubDate>
-      <category>general</category>
-      <source url="https://estnews.ro/2026/11/16/estimari-pentru-perioada-16-noiembrie-14-decembrie-valorile-termice-se-vor-situa-usor-peste-cele-specifice/">Est News</source>
-      <description>Rezumat generat automat de IZZ.ro. După episodul de frig accentuat din acest weekend, prognoza meteo pentru următoarele patru săptămâni, valabilă între 16 noiembrie și 14 decembrie, indică o ușoară încălzire a vremii la nivel național.</description>
-    </item>
-    <item>
       <title>Vreme normală și șanse de ploaie în București</title>
       <link>https://izz.ro/local/vreme-normala-sanse-ploaie-bucuresti/</link>
       <guid>https://izz.ro/local/vreme-normala-sanse-ploaie-bucuresti/</guid>
@@ -275,15 +266,6 @@
       <category>general</category>
       <source url="https://www.pressalert.ro/2026/11/vant-puternic-ploi-si-ninsori-in-tara-prognoza-meteo-pentru-weekend/">PressAlert Timișoara</source>
       <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie anunță o răcire accentuată a vremii în toată țara, însoțită de ninsori și ploi. La munte, rafalele de vânt vor atinge viteze de până la 140 km/h, iar valorile termice vor deveni negative.</description>
-    </item>
-    <item>
-      <title>Cod galben de ploi și temperaturi scăzute în județul Giurgiu</title>
-      <link>https://izz.ro/judetean/cod-galben-ploi-temperaturi-scazute-judetul-giurgiu/</link>
-      <guid>https://izz.ro/judetean/cod-galben-ploi-temperaturi-scazute-judetul-giurgiu/</guid>
-      <pubDate>Fri, 13 Nov 2026 09:13:36 +0000</pubDate>
-      <category>judetean</category>
-      <source url="https://saptamanagiurgiuveana.ro/wp/2026/11/13/cod-galben-de-ploi/">Săptămâna Giurgiuveană</source>
-      <description>Rezumat generat automat de IZZ.ro. Meteorologii au emis o avertizare cod galben pentru județul Giurgiu, valabilă de sâmbătă dimineața, anunțând averse însemnate cantitativ și o răcire bruscă a vremii.</description>
     </item>
     <item>
       <title>Județul Sălaj vizat de avertizări meteo de ploi însemnate cantitativ și vânt puternic</title>
