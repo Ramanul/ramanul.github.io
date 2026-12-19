@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/piatra-neamt/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Piatra-Neamț pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 19 Dec 2026 18:58:44 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 22:27:55 +0000</lastBuildDate>
+    <item>
+      <title>Un incendiu a distrus un restaurant din orașul Roznov</title>
+      <link>https://izz.ro/local/incendiu-distrus-restaurant-orasul-roznov/</link>
+      <guid>https://izz.ro/local/incendiu-distrus-restaurant-orasul-roznov/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:35:43 +0000</pubDate>
+      <category>local</category>
+      <source url="https://monitorulneamt.ro/restaurant-din-roznov-facut-scrum/">Monitorul de Neamț</source>
+      <description>Rezumat generat automat de IZZ.ro. Pompierii din județul Neamț au intervenit pentru lichidarea unui incendiu puternic izbucnit la o unitate de alimentație publică din Roznov. Clădirea a fost sever afectată, însă nicio persoană nu se afla în interior.</description>
+    </item>
     <item>
       <title>Motocicliștii din Piatra-Neamț organizează o acțiune caritabilă de Crăciun</title>
       <link>https://izz.ro/local/motociclistii-piatra-neamt-organizeaza-actiune-caritabila-craciun/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://monitorulneamt.ro/extraordinara-pentru-transportul-public-si-ziua-nationala/">Monitorul de Neamț</source>
       <description>Rezumat generat automat de IZZ.ro. Aleșii locali din Piatra-Neamț se întrunesc în ședință extraordinară pe 5 noiembrie pentru a dezbate proiecte ce vizează transportul public local și organizarea evenimentelor dedicate Zilei Naționale.</description>
-    </item>
-    <item>
-      <title>Percheziții și arme ridicate de polițiști în județul Neamț</title>
-      <link>https://izz.ro/judetean/perchezitii-si-arme-ridicate-de-politisti-in-judetul-neamt/</link>
-      <guid>https://izz.ro/judetean/perchezitii-si-arme-ridicate-de-politisti-in-judetul-neamt/</guid>
-      <pubDate>Tue, 03 Nov 2026 15:48:42 +0000</pubDate>
-      <category>judetean</category>
-      <source url="https://zch.ro/sase-perchezitii-in-neamt-arma-detinuta-fara-drept-si-peste-70-de-cartuse-ridicate-de-politisti/?utm_medium=Feed&amp;utm_source=Syndication">ZCH News</source>
-      <description>Rezumat generat automat de IZZ.ro. Oamenii legii au efectuat șase descinderi în județul Neamț, în cadrul operațiunii JUPITER, confiscând o armă deținută ilegal și peste 70 de cartușe din dosare privind nerespectarea regimului armelor.</description>
     </item>
 </channel></rss>
