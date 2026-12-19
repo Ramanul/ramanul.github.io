@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 18 Dec 2026 22:27:45 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 02:20:41 +0000</lastBuildDate>
     <item>
       <title>Nvidia trece la închirierea serverelor AI pentru a preveni contrabanda</title>
       <link>https://izz.ro/ai/nvidia-trece-inchirierea-serverelor-pentru-preveni-contrabanda/</link>
@@ -23,6 +23,15 @@
       <category>tech</category>
       <source url="https://zonait.ro/asus-proart-gr1x-computer-review/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Noul computer ProArt GR1X marchează o schimbare majoră în modul de lucru, utilizând soluția bazată pe inteligență artificială NVIDIA RTX Spark pentru a executa autonom sarcini complexe în locul utilizatorului.</description>
+    </item>
+    <item>
+      <title>Samsung și NVIDIA integrează tehnologia HDR10+ GAMING pe televizoare prin serviciul cloud GeForce NOW</title>
+      <link>https://izz.ro/tech/samsung-nvidia-integreaza-tehnologia-hdr10-gaming-televizoare-serviciul-cloud/</link>
+      <guid>https://izz.ro/tech/samsung-nvidia-integreaza-tehnologia-hdr10-gaming-televizoare-serviciul-cloud/</guid>
+      <pubDate>Fri, 18 Dec 2026 11:47:15 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://start-up.ro/gaming-fara-pc-performant-samsung-si-nvidia-aduc-hdr10-gaming-pe-televizoarele-compatibile/">Start-up.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Producătorul Samsung s-a asociat cu NVIDIA pentru a transmite conținut cu grafică avansată prin serviciul GeForce NOW. Utilizatorii vor putea rula jocuri performante direct pe televizoarele compatibile, fără un calculator dedicat.</description>
     </item>
     <item>
       <title>SUA pregătesc acuzarea penală a fostei șefe Megaspeed, apropiată a CEO-ului Nvidia</title>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://www.profit.ro/povesti-cu-profit/it-c/trump-merge-in-china-alaturi-de-elon-musk-dar-evita-un-scandal-de-spionaj-care-zguduie-nvidia-ce-acuzatii-nu-vrea-sa-discute-cu-xi-jinping-22987964?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Președintele american intenționează să se întâlnească în China cu omologul său X. J., alături de E. M., însă oficialii SUA susțin că acuzațiile de spionaj referitoare la Jensen Huang nu vor fi abordate.</description>
-    </item>
-    <item>
-      <title>Nvidia îl ia în considerare pe șeful Arm, Rene Haas, ca succesor al lui Jensen Huang</title>
-      <link>https://izz.ro/tech/nvidia-il-ia-considerare-seful-arm-rene-haas-succesor-al-jensen-huang/</link>
-      <guid>https://izz.ro/tech/nvidia-il-ia-considerare-seful-arm-rene-haas-succesor-al-jensen-huang/</guid>
-      <pubDate>Sat, 14 Nov 2026 09:45:00 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.profit.ro/povesti-cu-profit/it-c/surpriza-la-nvidia-compania-il-curteaza-pe-seful-producatorului-britanic-de-cipuri-arm-pentru-a-l-inlocui-pe-jensen-huang-22986781?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Consiliul de administrație al gigantului tehnologic Nvidia l-a abordat pe Rene Haas, directorul executiv al Arm Holdings, pentru a analiza posibilitatea ca acesta să preia conducerea companiei în locul actualului CEO, Jensen Huang.</description>
     </item>
 </channel></rss>
