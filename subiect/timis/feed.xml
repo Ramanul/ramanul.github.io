@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Timiș — IZZ.ro</title>
+  <title>Timis — IZZ.ro</title>
   <link>https://izz.ro/subiect/timis/</link>
   <atom:link href="https://izz.ro/subiect/timis/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Timiș pe IZZ.ro</description>
+  <description>Știri despre Timis pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 19 Dec 2026 02:20:41 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:07:21 +0000</lastBuildDate>
+    <item>
+      <title>Sorin Grindeanu propune unificarea județelor Caraș-Severin și Timiș</title>
+      <link>https://izz.ro/judetean/sorin-grindeanu-propune-unificarea-judetelor-caras-severin-timis/</link>
+      <guid>https://izz.ro/judetean/sorin-grindeanu-propune-unificarea-judetelor-caras-severin-timis/</guid>
+      <pubDate>Sat, 19 Dec 2026 05:15:32 +0000</pubDate>
+      <category>judetean</category>
+      <source url="https://expressdebanat.ro/grindeanu-vede-caras-severinul-si-timisul-intr-un-singur-judet-banat/">Express de Banat</source>
+      <description>Rezumat generat automat de IZZ.ro. Liderul PSD susține crearea unor unități administrative cu cel puțin un milion de locuitori, sugerând fuzionarea județelor Caraș-Severin și Timiș într-o singură regiune administrativă numită Banat.</description>
+    </item>
     <item>
       <title>Un caz de pestă porcină africană a fost depistat la mistreți în județul Timiș</title>
       <link>https://izz.ro/local/caz-pesta-porcina-africana-fost-depistat-mistreti-judetul-timis/</link>
@@ -446,14 +455,5 @@
       <category>judetean</category>
       <source url="https://www.ziuadevest.ro/20-de-statii-de-monitorizare-a-calitatii-aerului-instalate-in-judetul-timis-printr-un-proiect-transfrontalier-romania-serbia/">Ziua de Vest</source>
       <description>Rezumat generat automat de IZZ.ro. Autoritățile au instalat 20 de stații de măsurare a poluării printr-un proiect transfrontalier realizat în colaborare cu parteneri din Serbia, destinat protejării mediului înconjurător.</description>
-    </item>
-    <item>
-      <title>O femeie din Timiș a fost ucisă în bătaie și lăsată în frig</title>
-      <link>https://izz.ro/judetean/femeie-timis-fost-ucisa-bataie-lasata-frig/</link>
-      <guid>https://izz.ro/judetean/femeie-timis-fost-ucisa-bataie-lasata-frig/</guid>
-      <pubDate>Fri, 27 Nov 2026 13:06:20 +0000</pubDate>
-      <category>judetean</category>
-      <source url="https://www.opiniatimisoarei.ro/moarte-cumplita-batuta-crunt-si-lasata-sa-zaca-in-frig-pana-s-a-stins-tragedie-in-timis/27/11/2026">Opinia Timișoarei</source>
-      <description>Rezumat generat automat de IZZ.ro. O femeie din județul Timiș și-a pierdut viața în mod tragic după ce a fost agresată fizic și abandonată la temperaturi scăzute în exteriorul locuinței.</description>
     </item>
 </channel></rss>

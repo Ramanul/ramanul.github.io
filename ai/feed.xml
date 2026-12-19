@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 19 Dec 2026 02:22:11 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:08:54 +0000</lastBuildDate>
+    <item>
+      <title>Cofondatorul Anthropic avertizează că inteligența artificială va avansa accelerat în 2027</title>
+      <link>https://izz.ro/ai/cofondatorul-anthropic-avertizeaza-inteligenta-artificiala-va-avansa-accelerat/</link>
+      <guid>https://izz.ro/ai/cofondatorul-anthropic-avertizeaza-inteligenta-artificiala-va-avansa-accelerat/</guid>
+      <pubDate>Sat, 19 Dec 2026 05:34:15 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.digi24.ro/stiri/sci-tech/descoperiri/cofondatorul-anthropic-ii-sfatuieste-pe-oameni-sa-doarma-bine-de-craciun-anul-2027-va-fi-de-zece-ori-mai-greu-din-cauza-ai-4084501">Digi24 Extern</source>
+      <description>Rezumat generat automat de IZZ.ro. Jack Clark, cofondatorul companiei Anthropic, prognozează o evoluție masivă a sistemelor AI, roboticii și cercetării științifice în anul 2027. Avertismentul privind dificultățile aduse de această accelerare a fost susținut și de Elon Musk.</description>
+    </item>
     <item>
       <title>Automatizarea prin inteligență artificială amenință indirect și locurile de muncă neautomatizabile</title>
       <link>https://izz.ro/ai/automatizarea-inteligenta-artificiala-ameninta-indirect-locurile-munca/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.zf.ro/techday/zf-tech-day-cristian-turcin-orange-business-aducem-romania-companii-institutii-publice-platforma-inteligenta-artificiala-generativa-folosita-lunar-50-000-dintre-angajatii-grupului-ganditi-primul-23297222">Ziarul Financiar</source>
       <description>Rezumat generat automat de IZZ.ro. Filiala locală a operatorului telecom pune la dispoziția companiilor și a instituțiilor publice o soluție internă de inteligență artificială. Instrumentul este deja utilizat lunar de peste 50.000 de salariați din cadrul grupului francez.</description>
-    </item>
-    <item>
-      <title>Un model de inteligență artificială a identificat un nou corp ceresc în arhivele NASA</title>
-      <link>https://izz.ro/ai/model-inteligenta-artificiala-identificat-nou-corp-ceresc-arhivele-nasa/</link>
-      <guid>https://izz.ro/ai/model-inteligenta-artificiala-identificat-nou-corp-ceresc-arhivele-nasa/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:04:29 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.libertatea.ro/stiri/inteligenta-artificiala-descoperit-posibila-planeta-pitica-marginea-sistemului-solar-sygjsr1">Libertatea</source>
-      <description>Rezumat generat automat de IZZ.ro. Un algoritm de inteligență artificială a detectat în doar cinci ore un corp ceresc necunoscut cu diametrul de 700-900 kilometri în datele publice ale NASA, descoperirea fiind confirmată ulterior și de cercetătorii de la MIT.</description>
     </item>
 </channel></rss>

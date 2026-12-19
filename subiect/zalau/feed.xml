@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Zalău — IZZ.ro</title>
+  <title>Zalau — IZZ.ro</title>
   <link>https://izz.ro/subiect/zalau/</link>
   <atom:link href="https://izz.ro/subiect/zalau/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Zalău pe IZZ.ro</description>
+  <description>Știri despre Zalau pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 19 Dec 2026 02:20:41 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:07:21 +0000</lastBuildDate>
+    <item>
+      <title>Chirurgia robotică la distanță a fost introdusă la Spitalul Județean din Zalău</title>
+      <link>https://izz.ro/local/chirurgia-robotica-distanta-fost-introdusa-spitalul-judetean-zalau/</link>
+      <guid>https://izz.ro/local/chirurgia-robotica-distanta-fost-introdusa-spitalul-judetean-zalau/</guid>
+      <pubDate>Sat, 19 Dec 2026 05:28:54 +0000</pubDate>
+      <category>local</category>
+      <source url="https://stirileprotv.ro/stiri/sanatate/chirurgii-ar-putea-opera-pacienti-de-la-mii-de-kilometri-distanta-tehnologia-de-ultima-generatie-disponibila-si-in-romania.html">Știrile ProTV</source>
+      <description>Rezumat generat automat de IZZ.ro. O intervenție chirurgicală asistată robotic a fost realizată la Spitalul Județean Zalău, marcând debutul unei tehnologii avansate care permite efectuarea de operații de la distanță, fără prezența fizică a medicului în sala de operații.</description>
+    </item>
     <item>
       <title>Zalăul rămâne printre cele mai ieftine orașe la chirii, cu o medie de 280 de euro</title>
       <link>https://izz.ro/local/zalaul-ramane-printre-cele-mai-ieftine-orase-chirii-cu-medie-280-euro/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.magazinsalajean.ro/eveniment/pregatiti-pentru-iarna-in-siguranta-pe-drum">Magazin Sălăjean</source>
       <description>Rezumat generat automat de IZZ.ro. În cadrul unei acțiuni desfășurate la un centru comercial din Zalău pe 12 noiembrie, agenții Biroului Rutier au oferit conducătorilor auto recomandări utile privind echiparea corespunzătoare a vehiculelor și adaptarea vitezei la condițiile meteorologice de iarnă.</description>
-    </item>
-    <item>
-      <title>Inspectoratul Școlar Sălaj a găzduit o delegație din Spania prin programul Erasmus+</title>
-      <link>https://izz.ro/local/inspectoratul-scolar-salaj-gazduit-delegatie-spania-programul-erasmus/</link>
-      <guid>https://izz.ro/local/inspectoratul-scolar-salaj-gazduit-delegatie-spania-programul-erasmus/</guid>
-      <pubDate>Sat, 14 Nov 2026 10:00:11 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.magazinsalajean.ro/invatamant/educatia-salajeana-in-dialog-cu-europa">Magazin Sălăjean</source>
-      <description>Rezumat generat automat de IZZ.ro. Cadre didactice și specialiști din Insulele Baleare au participat la Zalău la o serie de întrevederi axate pe incluziune școlară și sprijinirea elevilor vulnerabili din sistemul educațional.</description>
     </item>
 </channel></rss>
