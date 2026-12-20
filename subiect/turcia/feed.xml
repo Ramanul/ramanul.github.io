@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/turcia/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Turcia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 19:21:49 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 23:30:06 +0000</lastBuildDate>
+    <item>
+      <title>Un cutremur de magnitudine 5,7 a rănit cinci persoane și a avariat clădiri în Turcia</title>
+      <link>https://izz.ro/extern/cutremur-magnitudine-57-ranit-cinci-persoane-si-avariat-cladiri-turcia/</link>
+      <guid>https://izz.ro/extern/cutremur-magnitudine-57-ranit-cinci-persoane-si-avariat-cladiri-turcia/</guid>
+      <pubDate>Sun, 20 Dec 2026 15:57:02 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://www.observatorulph.ro/international/2807836-cutremur-cu-magnitudinea-57-in-estul-turciei-cinci-persoane-au-fost-ranite">Observatorul Prahovean</source>
+      <description>Rezumat generat automat de IZZ.ro. Un seism produs duminică dimineață în provincia Van din estul Turciei s-a soldat cu cinci persoane rănite și pagube materiale la mai multe imobile. Mișcarea telurică s-a înregistrat la o adâncime de zece kilometri.</description>
+    </item>
     <item>
       <title>Val de ger extrem în Turcia cu temperaturi de până la minus 31 de grade Celsius</title>
       <link>https://izz.ro/extern/val-ger-extrem-turcia-temperaturi-pana-minus-31-grade-celsius/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://www.dw.com/en/rights-court-rules-turkey-must-release-jailed-lawmaker-atalay/a-79972462?maca=en-rss-en-eu-2092-rdf">DW Europe</source>
       <description>Rezumat generat automat de IZZ.ro. CEDO a emis o decizie prin care solicită punerea în libertate a politicianului turc Can Atalay, aflat în detenție de aproape cinci ani în ciuda hotărârilor anterioare ale curții constituționale locale.</description>
-    </item>
-    <item>
-      <title>Cargoul fantomă Mariam M a eșuat pe plaja Vadu din Constanța</title>
-      <link>https://izz.ro/local/cargoul-fantoma-mariam-m-a-esuat-plaja-vadu-constanta/</link>
-      <guid>https://izz.ro/local/cargoul-fantoma-mariam-m-a-esuat-plaja-vadu-constanta/</guid>
-      <pubDate>Tue, 17 Nov 2026 14:15:00 +0000</pubDate>
-      <category>local</category>
-      <source url="https://observatornews.ro/eveniment/cat-costa-remorcarea-navei-esuate-pe-plaja-din-vadu-romania-a-cerut-turciei-sasi-ia-vasul-de-pe-tarm-672615.html">Observator</source>
-      <description>Rezumat generat automat de IZZ.ro. O navă de o sută de metri lungime, abandonată după un atac cu drone în apele Ucrainei, a eșuat pe țărmul românesc. Autoritățile române solicită Turciei să recupereze epava blocată pe un banc de nisip.</description>
     </item>
 </channel></rss>
