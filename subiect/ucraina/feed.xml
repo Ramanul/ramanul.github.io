@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/ucraina/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Ucraina pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 19 Dec 2026 22:27:55 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 02:00:14 +0000</lastBuildDate>
+    <item>
+      <title>Criza carburanților afectează rafinăriile din Rusia</title>
+      <link>https://izz.ro/extern/criza-carburantilor-afecteaza-rafinariile-rusia/</link>
+      <guid>https://izz.ro/extern/criza-carburantilor-afecteaza-rafinariile-rusia/</guid>
+      <pubDate>Sat, 19 Dec 2026 22:36:25 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://adevarul.ro/stiri-interne/evenimente/criza-carburantilor-se-adanceste-in-rusia-2580347.html">Adevărul</source>
+      <description>Rezumat generat automat de IZZ.ro. Atacurile cu drone au redus capacitatea de procesare a rafinăriilor rusești la jumătate, generând probleme de aprovizionare pe piața internă și presiuni economice externe.</description>
+    </item>
     <item>
       <title>Ucraina contestă decuplarea aderării sale la Uniunea Europeană de dosarul Republicii Moldova</title>
       <link>https://izz.ro/politic/ucraina-contesta-decuplarea-aderarii-sale-uniunea-europeana-dosarul-republicii/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://stirileprotv.ro/stiri/international/trump-a-numit-crimeea-inima-ucrainei-dar-il-ataca-pe-zelenski-nu-este-un-presedinte-bun.html">Știrile ProTV</source>
       <description>Rezumat generat automat de IZZ.ro. Fostul președinte Donald Trump a descris Crimeea drept inima Ucrainei, contrazicând argumentele Moscovei pentru invazie. Totodată, liderul american a reluat atacurile la adresa lui Volodimir Zelenski, apreciind că acesta nu este un președinte competent.</description>
-    </item>
-    <item>
-      <title>Declarația finală a summitului G20 a omis menționarea războiului din Ucraina</title>
-      <link>https://izz.ro/extern/declaratia-finala-summitului-g20-omis-mentionarea-razboiului-ucraina/</link>
-      <guid>https://izz.ro/extern/declaratia-finala-summitului-g20-omis-mentionarea-razboiului-ucraina/</guid>
-      <pubDate>Wed, 16 Dec 2026 06:15:22 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.g4media.ro/politico-declaratia-g20-nu-mentioneaza-ucraina-pentru-prima-data-de-la-inceputul-razboiului-cea-mai-apropiata-mentiune-un-scurt-pasaj-care-se-referea-la-socurile-economice.html">G4Media</source>
-      <description>Rezumat generat automat de IZZ.ro. Liderii grupului celor mai dezvoltate economii au adoptat o rezoluție comună în Florida fără a include numele Ucrainei, o premieră de la declanșarea conflictului. Evenimentul a consemnat și revenirea intervențiilor președintelui rus Vladimir Putin.</description>
     </item>
 </channel></rss>

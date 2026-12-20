@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Tech pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 19 Dec 2026 22:29:09 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 02:01:29 +0000</lastBuildDate>
+    <item>
+      <title>Cercetătorii studiază originile privirii rugătoare la câini</title>
+      <link>https://izz.ro/tech/cercetatorii-studiaza-originile-privirii-rugatoare-caini/</link>
+      <guid>https://izz.ro/tech/cercetatorii-studiaza-originile-privirii-rugatoare-caini/</guid>
+      <pubDate>Sat, 19 Dec 2026 22:12:58 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.digi24.ro/magazin/stil-de-viata/animale/privirea-de-catelus-instinct-sau-truc-invatat-pentru-a-obtine-recompense-cum-apare-expresia-care-ii-cucereste-pe-oameni-4086765">Digi24 Extern</source>
+      <description>Rezumat generat automat de IZZ.ro. O echipă de la Universitatea din Portsmouth analizează dacă expresia facială specifică pe care câinii o folosesc la adresa stăpânilor este un comportament dobândit în timp.</description>
+    </item>
+    <item>
+      <title>Creatorul platformei Have I Been Pwned vorbește despre riscurile digitale</title>
+      <link>https://izz.ro/tech/creatorul-platformei-have-i-been-pwned-vorbeste-despre-riscurile-digitale/</link>
+      <guid>https://izz.ro/tech/creatorul-platformei-have-i-been-pwned-vorbeste-despre-riscurile-digitale/</guid>
+      <pubDate>Sat, 19 Dec 2026 22:00:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://spotmedia.ro/stiri/eveniment/ce-a-aflat-despre-ai-creatorul-unei-platforme-care-arata-daca-datele-personale-ti-au-fost-furate">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Specialistul în securitate cibernetică Troy Hunt avertizează că breșele masive de date sunt inevitabile în era digitală, după ce propria sa familie a fost afectată de incidente similare.</description>
+    </item>
     <item>
       <title>Apple a lansat primul său telefon pliabil echipat cu două ecrane distincte</title>
       <link>https://izz.ro/tech/apple-lansat-primul-sau-telefon-pliabil-echipat-doua-ecrane-distincte/</link>
@@ -68,6 +86,15 @@
       <category>tech</category>
       <source url="https://economedia.ro/ce-stie-internetul-despre-noi-cat-de-bine-sunt-protejate-datele-cu-caracter-personal-in-lumea-digitala.html">Economedia</source>
       <description>Rezumat generat automat de IZZ.ro. Reprezentanții ONG-urilor avertizează că protecția datelor cu caracter personal este tratată superficial de companiile mici, în timp ce utilizatorii lasă frecvent informații sensibile pe internet fără să conștientizeze riscurile reale pentru securitatea digitală.</description>
+    </item>
+    <item>
+      <title>Inginerii din SUA construiesc o centrală geotermală prin fracturarea rocilor de mare adâncime</title>
+      <link>https://izz.ro/tech/inginerii-sua-construiesc-centrala-geotermala-fracturarea-rocilor-mare-adancime/</link>
+      <guid>https://izz.ro/tech/inginerii-sua-construiesc-centrala-geotermala-fracturarea-rocilor-mare-adancime/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://piataauto.md/Stiri/2026/12/O-echipa-ingineri-din-SUA-construieste-cea-mai-mare-centrala-geotermala-din-lume-fracturand-rocile-la-mare-adancime-randament-fascinant/">Piata Auto MD</source>
+      <description>Rezumat generat automat de IZZ.ro. O echipă de ingineri americani dezvoltă cea mai mare centrală geotermală globală, folosind tehnici de fracturare a rocilor adânci pentru a extrage energie regenerabilă în afara zonelor vulcanice tradiționale.</description>
     </item>
     <item>
       <title>Istoria primului hard disk lansat de IBM în 1956</title>
@@ -428,32 +455,5 @@
       <category>tech</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/google-limiteaza-cautarile-fara-autentificare-pe-desktop-la-primele-trei-pagini-de-rezultate.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Utilizatorii care folosesc browsere desktop fără a fi autentificați într-un cont Google nu mai pot accesa rezultatele de căutare situate dincolo de prima treizie de pagini, începând din 17 decembrie 2026.</description>
-    </item>
-    <item>
-      <title>Windscribe își mută sediul din Canada din cauza legii privind datele</title>
-      <link>https://izz.ro/tech/windscribe-isi-muta-sediul-canada-cauza-legii-privind-datele/</link>
-      <guid>https://izz.ro/tech/windscribe-isi-muta-sediul-canada-cauza-legii-privind-datele/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:54:05 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.monitoruldegalati.ro/mapamond/windscribe-isi-muta-sediul-central-din-canada-din-cauza-noii-legi-privind-accesul-la-date.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Furnizorul de servicii VPN Windscribe a decis relocarea sediului central în afara Canadei, ca răspuns la noua legislație care obligă companiile să stocheze metadate pentru autorități.</description>
-    </item>
-    <item>
-      <title>Cod de optimizare pentru testele RTINGS descoperit în firmware-ul mai multor televizoare</title>
-      <link>https://izz.ro/tech/cod-optimizare-testele-rtings-descoperit-firmware-ul-mai-multor-televizoare/</link>
-      <guid>https://izz.ro/tech/cod-optimizare-testele-rtings-descoperit-firmware-ul-mai-multor-televizoare/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:46:25 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/firmware-ul-televizoarelor-lg-continea-cod-optimizat-special-pentru-testele-site-ului-rtings.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. O investigație jurnalistică a relevat că producătorii de televizoare au inclus în sistemul de operare referințe directe la metodologiile unui site de recenzii, adaptând performanța ecranelor în timpul evaluărilor.</description>
-    </item>
-    <item>
-      <title>Incident de securitate cibernetică la Up Romania cu risc de expunere a datelor personale</title>
-      <link>https://izz.ro/tech/incident-securitate-cibernetica-up-romania-risc-expunere-datelor-personale/</link>
-      <guid>https://izz.ro/tech/incident-securitate-cibernetica-up-romania-risc-expunere-datelor-personale/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:43:04 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://zch.ro/bresa-de-securitate-la-up-romania-date-personale-si-cnp-uri-vizate-de-un-atac-cibernetic/?utm_medium=Feed&amp;utm_source=Syndication">ZCH News, Monitorul de Botoșani</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Up Romania a raportat un atac informatic extern care a dus la criptarea neautorizată a fișierelor de pe un server și de pe câteva stații de lucru. Ar fi existat riscul ca fișiere conținând nume, CNP-uri, date de contact și sume alocate transmise până la 31 decembrie 2025 să fie accesate neautorizat. Sistemele compromise au fost restaurate, iar compania a notificat autoritatea de protecție a datelor și a sesizat organele de urmărire penală. Aplicația Up Mobil+ și platforma UpOnline nu au fost afectate de incident și funcționează normal.</description>
     </item>
 </channel></rss>
