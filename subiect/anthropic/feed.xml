@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anthropic/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Anthropic pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 14:19:09 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 19:21:49 +0000</lastBuildDate>
+    <item>
+      <title>Cercetătorii Michael I. Jordan și Yann LeCun acuză conducerile OpenAI și Anthropic de monopolizarea discursului AI</title>
+      <link>https://izz.ro/ai/cercetatorii-michael-i-jordan-yann-lecun-acuza-conducerile-openai-anthropic/</link>
+      <guid>https://izz.ro/ai/cercetatorii-michael-i-jordan-yann-lecun-acuza-conducerile-openai-anthropic/</guid>
+      <pubDate>Sun, 20 Dec 2026 15:23:16 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.pressalert.ro/2026/12/doi-pionieri-ai-ii-critica-dur-pe-sefii-openai-si-anthropic-au-confiscat-tehnologia/">PressAlert Timișoara</source>
+      <description>Rezumat generat automat de IZZ.ro. Doi pionieri ai inteligenței artificiale susțin că liderii OpenAI și Anthropic controlează dezbaterile publice din domeniu exclusiv în scop comercial, marginalizând obiectivele științifice reale ale tehnologiei.</description>
+    </item>
     <item>
       <title>Anthropic limitează utilizarea modelelor sale AI și atrage acuzații de anticoncurență</title>
       <link>https://izz.ro/ai/anthropic-limiteaza-utilizarea-modelelor-sale-atrage-acuzatii-anticoncurenta/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.profit.ro/povesti-cu-profit/it-c/rata-de-imbunatatire-a-modelelor-anthropic-s-a-dublat-22958926?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a reușit să accelereze considerabil dezvoltarea inteligenței artificiale, utilizând sistemele AI chiar pentru crearea și optimizarea propriilor modele tehnologice.</description>
-    </item>
-    <item>
-      <title>Un startup american susține că a accesat sistemele interne Anthropic</title>
-      <link>https://izz.ro/ai/un-startup-american-sustine-ca-a-accesat-sistemele-interne-anthropic/</link>
-      <guid>https://izz.ro/ai/un-startup-american-sustine-ca-a-accesat-sistemele-interne-anthropic/</guid>
-      <pubDate>Thu, 29 Oct 2026 18:41:50 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/agentii-ai-ai-startupului-cathedral-ar-fi-accesat-sisteme-interne-ale-anthropic-in-mai-putin-de-12-ore.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Cathedral afirmă că propriii agenți bazați pe inteligență artificială au pătruns în rețeaua internă a dezvoltatorului Claude în mai puțin de jumătate de zi, sustrăgând documente confidențiale.</description>
     </item>
 </channel></rss>

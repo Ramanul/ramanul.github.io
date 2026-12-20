@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 14:19:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 19:21:49 +0000</lastBuildDate>
+    <item>
+      <title>Ideile de afaceri și rețetele culinare au dominat căutările pe Google România</title>
+      <link>https://izz.ro/tech/ideile-afaceri-retetele-culinare-dominat-cautarile-google-romania/</link>
+      <guid>https://izz.ro/tech/ideile-afaceri-retetele-culinare-dominat-cautarile-google-romania/</guid>
+      <pubDate>Sun, 20 Dec 2026 16:00:43 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://monitorulneamt.ro/romanii-au-cautat-idei-de-afaceri-apoi-idei-de-ciorba-pentru-ce-au-mai-avut-nevoie-de-inspiratie-in-2026/">Monitorul de Neamț</source>
+      <description>Rezumat generat automat de IZZ.ro. Datele anuale publicate de motorul de căutare arată că românii s-au interesat prioritar de oportunități antreprenoriale și rețete de bucătărie. Pe lângă planurile profesionale, utilizatorii au cerut frecvent soluții pentru ciorbe, paste sau design interior.</description>
+    </item>
     <item>
       <title>Polestar integrează asistentul vocal Google Gemini pe mașinile Polestar 4</title>
       <link>https://izz.ro/auto/polestar-integreaza-asistentul-vocal-google-gemini-masinile-polestar-4/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/youtube-schimba-strategia-impotriva-canalelor-care-inunda-platforma-cu-videoclipuri-generate-de-ai.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Utilizatorii au observat că anumite canale YouTube care publică în mod repetat clipuri de calitate slabă create cu inteligență artificială nu au mai fost închise complet, ci doar private de anumite funcționalități.</description>
-    </item>
-    <item>
-      <title>Google a eliminat o rețea de 1,3 milioane de dispozitive Android infectate dintr-o fabrică chineză</title>
-      <link>https://izz.ro/tech/google-a-eliminat-o-retea-de-13-milioane-de-dispozitive-android-infectate-dintr/</link>
-      <guid>https://izz.ro/tech/google-a-eliminat-o-retea-de-13-milioane-de-dispozitive-android-infectate-dintr/</guid>
-      <pubDate>Tue, 03 Nov 2026 16:44:52 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.monitoruldegalati.ro/mapamond/google-demasca-o-retea-de-13-milioane-de-dispozitive-android-infectate-cu-un-backdoor-instalat-din-fabrica.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Gigantul tehnologic a descoperit un backdoor instalat din fabrică de producătorul Videostrong pe 1,3 milioane de aparate. Compania chineză a fost exclusă din programul autorizat Android, iar amenințarea a fost neutralizată.</description>
     </item>
 </channel></rss>
