@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/anm/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANM pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 07:19:50 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 14:19:10 +0000</lastBuildDate>
     <item>
       <title>ANM prognozează temperaturi peste mediile sezoniere până la mijlocul lunii ianuarie</title>
       <link>https://izz.ro/general/anm-prognozeaza-temperaturi-peste-mediile-sezoniere-pana-mijlocul-lunii-ianuarie/</link>
@@ -41,15 +41,6 @@
       <category>general</category>
       <source url="https://www.antena3.ro/videos-antena3-cnn/vreme-neobisnuit-de-calda-pentru-luna-decembrie-anm-explica-cat-mai-dureaza-inversiunea-termica-si-cand-va-ninge-815576.html">Antena 3 CNN</source>
       <description>Rezumat generat automat de IZZ.ro. România traversează o perioadă cu valori termice cu mult peste mediile sezoniere, cauzată de un val de aer cald pătruns peste teritoriu înainte de Crăciun, specialiștii ANM indicând că ninsorile vor întârzia în majoritatea regiunilor.</description>
-    </item>
-    <item>
-      <title>Prognoza meteo publicată de Administrația Națională de Meteorologie</title>
-      <link>https://izz.ro/general/prognoza-meteo-publicata-administratia-nationala-meteorologie/</link>
-      <guid>https://izz.ro/general/prognoza-meteo-publicata-administratia-nationala-meteorologie/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:01:00 +0000</pubDate>
-      <category>general</category>
-      <source url="https://www.zf.ro/eveniment/ce-vesti-ne-aduc-meteorologii-cum-va-fi-vremea-pana-la-jumatatea-lunii-ianuarie-2027-23309393">Ziarul Financiar</source>
-      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a anunțat că, până la mijlocul lunii ianuarie 2027, temperaturile vor depăși media obișnuită a perioadei, în timp ce precipitațiile se vor menține în limite normale.</description>
     </item>
     <item>
       <title>ANM anunță posibile ninsori de Crăciun în sudul României</title>
@@ -455,5 +446,14 @@
       <category>general</category>
       <source url="https://www.csid.ro/stiri/val-de-frig-in-romania-anm-anunta-ninsori-viscolite-si-depuneri-de-zapada-in-mai-multe-zone-21365342/">CSÎD</source>
       <description>Rezumat generat automat de IZZ.ro. Meteorologii au transmis atenționări Cod galben și portocaliu de vreme rea, aducând ninsori abundente și viscol în peste jumătate din regiunile României.</description>
+    </item>
+    <item>
+      <title>Vremea se răcește brusc în toată țara și aduce ninsori, viscol și cod portocaliu la munte</title>
+      <link>https://izz.ro/general/vremea-raceste-brusc-toata-tara-aduce-ninsori-viscol-cod-portocaliu-munte/</link>
+      <guid>https://izz.ro/general/vremea-raceste-brusc-toata-tara-aduce-ninsori-viscol-cod-portocaliu-munte/</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:00 +0000</pubDate>
+      <category>general</category>
+      <source url="https://spotmedia.ro/stiri/meteo/vremea-se-raceste-accentuat-ploi-in-aproape-toata-tara-cod-portocaliu-de-viscol-la-munte">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Meteorologii avertizează că precipitațiile sub formă de ploaie se vor transforma în lapoviță și ninsoare în nordul și centrul țării. La munte va ninge abundent, fiind emis un cod portocaliu de viscol cu rafale de vânt de până la 120...</description>
     </item>
 </channel></rss>

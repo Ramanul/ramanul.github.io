@@ -5,15 +5,24 @@
   <atom:link href="https://izz.ro/subiect/administratia-nationala-de-meteorologie/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Administrația Națională de Meteorologie pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 07:19:50 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 14:19:09 +0000</lastBuildDate>
     <item>
-      <title>Prognoza meteo publicată de Administrația Națională de Meteorologie</title>
-      <link>https://izz.ro/general/prognoza-meteo-publicata-administratia-nationala-meteorologie/</link>
-      <guid>https://izz.ro/general/prognoza-meteo-publicata-administratia-nationala-meteorologie/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:01:00 +0000</pubDate>
+      <title>Prognoza meteo pentru județul Argeș de Crăciun</title>
+      <link>https://izz.ro/judetean/prognoza-meteo-judetul-arges-craciun/</link>
+      <guid>https://izz.ro/judetean/prognoza-meteo-judetul-arges-craciun/</guid>
+      <pubDate>Sun, 20 Dec 2026 12:03:58 +0000</pubDate>
+      <category>judetean</category>
+      <source url="https://argesulonline.ro/cum-va-fi-vremea-de-craciun-in-arges-prognoza-anm-pentru-saptamana-sarbatorilor-vom-avea-parte-de-zapada-la-pitesti/">Argeș Online</source>
+      <description>Rezumat generat automat de IZZ.ro. Meteorologii anunță temperaturi normale pentru finalul lunii decembrie în zonele joase din Argeș, ninsorile urmând să apară exclusiv în regiunile montane înalte pe parcursul săptămânii festive.</description>
+    </item>
+    <item>
+      <title>Administrația Națională de Meteorologie a actualizat prognoza pentru sărbători</title>
+      <link>https://izz.ro/general/administratia-nationala-meteorologie-actualizat-prognoza-sarbatori/</link>
+      <guid>https://izz.ro/general/administratia-nationala-meteorologie-actualizat-prognoza-sarbatori/</guid>
+      <pubDate>Sun, 20 Dec 2026 08:32:24 +0000</pubDate>
       <category>general</category>
-      <source url="https://www.zf.ro/eveniment/ce-vesti-ne-aduc-meteorologii-cum-va-fi-vremea-pana-la-jumatatea-lunii-ianuarie-2027-23309393">Ziarul Financiar</source>
-      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a anunțat că, până la mijlocul lunii ianuarie 2027, temperaturile vor depăși media obișnuită a perioadei, în timp ce precipitațiile se vor menține în limite normale.</description>
+      <source url="https://expressdebanat.ro/vremea-de-craciun-si-revelion-ce-temperaturi-anunta-meteorologii/">Express de Banat</source>
+      <description>Rezumat generat automat de IZZ.ro. Meteorologii anunță o răcire a vremii în perioada premergătoare Crăciunului, cu temperaturi totuși mai ridicate decât mediile climatice obișnuite. La altitudini mari în zonele montane sunt prognozate ninsori și precipitații mixte în intervalul 21 decembrie - 18 ianuarie.</description>
     </item>
     <item>
       <title>Cod galben de ceață densă și ghețuș pe drumurile din județul Galați</title>

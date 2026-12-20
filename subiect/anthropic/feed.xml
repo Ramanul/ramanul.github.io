@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anthropic/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Anthropic pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 07:19:50 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 14:19:09 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic limitează utilizarea modelelor sale AI și atrage acuzații de anticoncurență</title>
+      <link>https://izz.ro/ai/anthropic-limiteaza-utilizarea-modelelor-sale-atrage-acuzatii-anticoncurenta/</link>
+      <guid>https://izz.ro/ai/anthropic-limiteaza-utilizarea-modelelor-sale-atrage-acuzatii-anticoncurenta/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:30:34 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://economedia.ro/anthropic-limiteaza-cercetarea-ai-pe-urmatoarea-versiune-opus-industria-il-acuza-de-practici-anticoncurentiale.html">Economedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a impus noi restricții privind cercetarea modelului Opus, decizie contestată în mediul online de specialiști din industrie care au criticat măsura ca fiind un comportament anticoncurențial.</description>
+    </item>
     <item>
       <title>Anthropic a identificat meseriile fizice cele mai expuse riscului de înlocuire prin roboți</title>
       <link>https://izz.ro/ai/anthropic-identificat-meseriile-fizice-cele-mai-expuse-riscului-inlocuire-roboti/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/agentii-ai-ai-startupului-cathedral-ar-fi-accesat-sisteme-interne-ale-anthropic-in-mai-putin-de-12-ore.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Compania Cathedral afirmă că propriii agenți bazați pe inteligență artificială au pătruns în rețeaua internă a dezvoltatorului Claude în mai puțin de jumătate de zi, sustrăgând documente confidențiale.</description>
-    </item>
-    <item>
-      <title>Rishi Sunak obține milioane din colaborări cu firme majore</title>
-      <link>https://izz.ro/economic/rishi-sunak-obtine-milioane-din-colaborari-cu-firme-majore/</link>
-      <guid>https://izz.ro/economic/rishi-sunak-obtine-milioane-din-colaborari-cu-firme-majore/</guid>
-      <pubDate>Thu, 29 Oct 2026 16:03:00 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://www.antena3.ro/externe/mapamond/cat-castiga-rishi-sunak-din-colaborarile-cu-anthropic-microsoft-si-goldman-sachs-sume-de-necrezut-pentru-cateva-ore-de-munca-809211.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. Fostul premier britanic Rishi Sunak încasează sume uriașe pentru colaborări punctuale cu giganți tehnologici și financiari precum Microsoft și Goldman Sachs, în timp ce își menține mandatul de parlamentar.</description>
     </item>
 </channel></rss>
