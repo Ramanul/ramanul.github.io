@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Ploiesti — IZZ.ro</title>
+  <title>Ploiești — IZZ.ro</title>
   <link>https://izz.ro/subiect/ploiesti/</link>
   <atom:link href="https://izz.ro/subiect/ploiesti/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Ploiesti pe IZZ.ro</description>
+  <description>Știri despre Ploiești pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 02:00:14 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 07:19:49 +0000</lastBuildDate>
+    <item>
+      <title>Ploieștiul găzduiește duminică spectacole de teatru pentru copii, concerte festive și un târg tematic</title>
+      <link>https://izz.ro/local/ploiestiul-gazduieste-duminica-spectacole-teatru-copii-concerte-festive-targ/</link>
+      <guid>https://izz.ro/local/ploiestiul-gazduieste-duminica-spectacole-teatru-copii-concerte-festive-targ/</guid>
+      <pubDate>Sun, 20 Dec 2026 05:58:19 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.observatorulph.ro/lifestyle/2807669-ce-facem-duminica-in-ploiesti-si-imprejurimi-spectacole-pentru-copii-concerte-de-craciun-si-targuri-de-sarbatori">Observatorul Prahovean</source>
+      <description>Rezumat generat automat de IZZ.ro. Locuitorii din Ploiești pot asista înaintea Crăciunului la reprezentații de magie, teatru infantil și gale de valsuri vieneze. Evenimentele culturale din centrul municipiului includ și căsuțele tradiționale ale târgului de iarnă, amenajate pentru plimbările de weekend ale familiilor.</description>
+    </item>
     <item>
       <title>ANM prognozează temperaturi ridicate de Crăciun la Ploiești</title>
       <link>https://izz.ro/local/anm-prognozeaza-temperaturi-ridicate-craciun-ploiesti/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.observatorulph.ro/emisiuni/2806890-incendiile-care-otravesc-aerul-din-ploiesti-cine-raspunde">Observatorul Prahovean</source>
       <description>Rezumat generat automat de IZZ.ro. Izbucnirea unui nou incendiu în zona de sud a Ploieștiului a reaprins dezbaterea privind calitatea aerului și responsabilitatea autorităților. Subiectul a fost analizat joi, 10 decembrie, în emisiunea Observatorul Prahovean Live, alături de invitații Claudiu Vasilescu și Mihai Nicolae.</description>
-    </item>
-    <item>
-      <title>Spitalul de Pediatrie din Ploiești ar putea fi mutat în clădirea Maternității</title>
-      <link>https://izz.ro/local/spitalul-pediatrie-ploiesti-putea-mutat-cladirea-maternitatii/</link>
-      <guid>https://izz.ro/local/spitalul-pediatrie-ploiesti-putea-mutat-cladirea-maternitatii/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:29:46 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.observatorulph.ro/administratie/2806908-unde-ar-putea-fi-mutat-spitalul-de-pediatrie-ploiesti-varianta-anuntata-de-cj-prahova">Observatorul Prahovean</source>
-      <description>Rezumat generat automat de IZZ.ro. Consiliul Județean Prahova ia în calcul relocarea Spitalului de Pediatrie din Ploiești în spațiile actualei Maternități. Primele etape ale schimbării sunt estimate pentru anul 2027, însă bugetul și calendarul complet nu sunt definitivate.</description>
     </item>
 </channel></rss>

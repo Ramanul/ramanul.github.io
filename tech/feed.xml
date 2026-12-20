@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Tech pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 02:01:29 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 07:21:30 +0000</lastBuildDate>
+    <item>
+      <title>Peste 220.000 de telefoane Android livrate cu malware preinstalat</title>
+      <link>https://izz.ro/tech/peste-220-000-telefoane-android-livrate-malware-preinstalat/</link>
+      <guid>https://izz.ro/tech/peste-220-000-telefoane-android-livrate-malware-preinstalat/</guid>
+      <pubDate>Sun, 20 Dec 2026 05:09:25 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://adevarul.ro/stil-de-viata/tehnologie/telefoane-infectate-direct-din-fabrica-peste-2580403.html">Adevărul</source>
+      <description>Rezumat generat automat de IZZ.ro. Mai multe dispozitive mobile ajung la cumpărători direct din fabrică având programe malițioase ascunse în sistem, ceea ce oferă atacatorilor acces neautorizat la datele personale ale utilizatorilor.</description>
+    </item>
     <item>
       <title>Cercetătorii studiază originile privirii rugătoare la câini</title>
       <link>https://izz.ro/tech/cercetatorii-studiaza-originile-privirii-rugatoare-caini/</link>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/vulnerabilitatea-critica-iis2bleed-din-windows-http-sys-este-exploatata-activ-de-atacatori.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Microsoft a emis un avertisment privind o breșă critică de securitate din driverul Windows HTTP.sys, folosită activ de atacatori pentru a extrage neautorizat date sensibile din memoria proceselor sistemului.</description>
-    </item>
-    <item>
-      <title>Google limitează căutările desktop fără cont la primele trei pagini</title>
-      <link>https://izz.ro/tech/google-limiteaza-cautarile-desktop-cont-primele-trei-pagini/</link>
-      <guid>https://izz.ro/tech/google-limiteaza-cautarile-desktop-cont-primele-trei-pagini/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:55:24 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/google-limiteaza-cautarile-fara-autentificare-pe-desktop-la-primele-trei-pagini-de-rezultate.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Utilizatorii care folosesc browsere desktop fără a fi autentificați într-un cont Google nu mai pot accesa rezultatele de căutare situate dincolo de prima treizie de pagini, începând din 17 decembrie 2026.</description>
     </item>
 </channel></rss>

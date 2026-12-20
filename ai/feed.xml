@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 02:01:28 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 07:21:28 +0000</lastBuildDate>
+    <item>
+      <title>Inteligența artificială a analizat dialogul dintre Zidane și Materazzi de la finala mondială din 2006</title>
+      <link>https://izz.ro/ai/inteligenta-artificiala-analizat-dialogul-dintre-zidane-materazzi-finala/</link>
+      <guid>https://izz.ro/ai/inteligenta-artificiala-analizat-dialogul-dintre-zidane-materazzi-finala/</guid>
+      <pubDate>Sun, 20 Dec 2026 05:46:35 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.prosport.ro/diverse/inteligenta-artificiala-20-ani-mister-istoria-fotbalului-zidane-materazzi-20592420">ProSport</source>
+      <description>Rezumat generat automat de IZZ.ro. Tehnologia de procesare video și citire a buzelor a fost utilizată pentru a descifra replicile dintre cei doi fotbaliști din partida decisivă a turneului final desfășurat în urmă cu două decenii.</description>
+    </item>
     <item>
       <title>Clubul de fotbal Catanzaro folosește inteligența artificială pentru prevenirea accidentărilor</title>
       <link>https://izz.ro/ai/clubul-fotbal-catanzaro-foloseste-inteligenta-artificiala-prevenirea/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.bzi.ro/chatgpt-a-devenit-profesorul-la-care-elevii-nu-se-tem-sa-puna-intrebari-tinerii-folosesc-inteligenta-artificiala-pentru-a-intelege-lectiile-pe-care-nu-reusesc-sa-le-priceapa-la-clasa-5659825">BZI Iași</source>
       <description>Rezumat generat automat de IZZ.ro. Tinerii apelează frecvent la aplicațiile de inteligență artificială nu doar pentru teme, ci și ca sprijin educațional suplimentar, solicitând exemple concrete și lămuriri repetate pentru a înțelege noțiunile predate la ore.</description>
-    </item>
-    <item>
-      <title>Inteligența artificială Claude a identificat o posibilă planetă pitică în Sistemul Solar</title>
-      <link>https://izz.ro/ai/inteligenta-artificiala-claude-identificat-posibila-planeta-pitica-sistemul/</link>
-      <guid>https://izz.ro/ai/inteligenta-artificiala-claude-identificat-posibila-planeta-pitica-sistemul/</guid>
-      <pubDate>Sun, 13 Dec 2026 22:38:16 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.digi24.ro/stiri/sci-tech/descoperiri/o-potentiala-planeta-pitica-ascunsa-in-datele-publice-ale-telescoapelor-a-fost-descoperita-in-sistemul-nostru-solar-cu-ajutorul-ai-4071667">Digi24</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a anunțat marți că sistemul său de inteligență artificială Claude a analizat arhive publice ale telescoapelor și a reperat o potențială planetă pitică, marcând o nouă descoperire științifică obținută cu ajutorul acestei tehnologii.</description>
     </item>
 </channel></rss>
