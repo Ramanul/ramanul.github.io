@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Guvernul Romaniei — IZZ.ro</title>
+  <title>Guvernul României — IZZ.ro</title>
   <link>https://izz.ro/subiect/guvernul-romaniei/</link>
   <atom:link href="https://izz.ro/subiect/guvernul-romaniei/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Guvernul Romaniei pe IZZ.ro</description>
+  <description>Știri despre Guvernul României pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 20 Dec 2026 23:30:06 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 03:03:05 +0000</lastBuildDate>
+    <item>
+      <title>Guvernul mizează pe o creștere economică de 2% pentru redactarea bugetului de stat</title>
+      <link>https://izz.ro/economic/guvernul-mizeaza-pe-crestere-economica-2-redactarea-bugetului-stat/</link>
+      <guid>https://izz.ro/economic/guvernul-mizeaza-pe-crestere-economica-2-redactarea-bugetului-stat/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:10:00 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://www.zf.ro/opinii/masurile-relansare-economica-2027-fiti-multumiti-crestem-taxele-impozitele-companii-doua-lumi-diferite-timp-psd-creste-cheltuielile-incasari-le-companiile-private-inchid-activitatea-economica-dau-23312073">Ziarul Financiar</source>
+      <description>Rezumat generat automat de IZZ.ro. Executivele pregătesc bugetul consolidat mizând pe o creștere economică reală de până la 2%, în timp ce sectorul privat avertizează asupra riscului reducerii activității și a disponibilizărilor de personal din cauza cheltuielilor publice ridicate.</description>
+    </item>
     <item>
       <title>Varujan Vosganian avertizează asupra crizei din piața cărții tipărite</title>
       <link>https://izz.ro/cultura/varujan-vosganian-avertizeaza-asupra-crizei-piata-cartii-tiparite/</link>
@@ -446,14 +455,5 @@
       <category>economic</category>
       <source url="https://cursdeguvernare.ro/concordia-cere-guvernului-sa-renunte-la-prelungirea-taxelor-temporare-si-sa-limiteze-cresterea-salariului-minim-in-2027.html">Curs de Guvernare, Economica</source>
       <description>Rezumat generat automat de IZZ.ro. Valoarea brută a salariului minim în plată la momentul discuțiilor este de 4.325 de lei.</description>
-    </item>
-    <item>
-      <title>CSM respinge planul Guvernului de eșalonare pe 15 ani a restanțelor salariale din Justiție</title>
-      <link>https://izz.ro/politic/csm-respinge-planul-guvernului-esalonare-15-ani-restantelor-salariale-justitie/</link>
-      <guid>https://izz.ro/politic/csm-respinge-planul-guvernului-esalonare-15-ani-restantelor-salariale-justitie/</guid>
-      <pubDate>Wed, 16 Dec 2026 15:54:33 +0000</pubDate>
-      <category>politic</category>
-      <source url="https://www.ziuadevest.ro/csm-critica-proiectul-guvernului-privind-plata-restantelor-salariale-din-justitie-statul-nu-se-poate-sustrage-de-la-executarea-propriilor-obligatii/">Ziua de Vest</source>
-      <description>Rezumat generat automat de IZZ.ro. Consiliul Superior al Magistraturii critică un proiect de ordonanță de urgență prin care plățile dispuse de instanțe ar fi eșalonate pe 15 ani. Magistrații susțin că statul trebuie să își onoreze necondiționat datoriile stabilite judecătoresc.</description>
     </item>
 </channel></rss>
