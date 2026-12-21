@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anm/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANM pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 21 Dec 2026 09:49:31 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 19:59:51 +0000</lastBuildDate>
+    <item>
+      <title>Atenționări cod galben de vânt puternic și intensificări emise de meteorologi pentru mai multe regiuni</title>
+      <link>https://izz.ro/general/meteorologii-emis-atentionare-vant-puternic-mai-multe-regiuni/</link>
+      <guid>https://izz.ro/general/meteorologii-emis-atentionare-vant-puternic-mai-multe-regiuni/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:38:19 +0000</pubDate>
+      <category>general</category>
+      <source url="https://stirileprotv.ro/stiri/vremea/cod-galben-de-vant-puternic-in-mai-multe-zone-din-romania-rafale-de-pana-la-120-km-h-la-munte-cum-va-fi-vremea-in-bucuresti.html">Știrile ProTV, Observator, Express de Banat</source>
+      <description>Rezumat generat automat de IZZ.ro. ANM a emis două atenționări Cod galben de vânt puternic valabile de luni dimineață până marți seara în mai multe regiuni ale țării. În sudul Banatului și zona deluroasă a Crișanei vântul va sufla cu viteze de 50-75 km/h, iar la munte la altitudini mari rafalele vor atinge 90-120 km/h. Prima atenționare de vânt este valabilă din 21 decembrie de la ora 10:00 până pe 22 decembrie la ora 10:00. Marți, intensificări de 40-50 km/h se vor înregistra și în Moldova, estul Munteniei, precum și local în Banat și Crișana.</description>
+    </item>
     <item>
       <title>Avertizare de cod galben de vânt puternic emisă pentru județul Brașov</title>
       <link>https://izz.ro/judetean/avertizare-cod-galben-vant-puternic-emisa-judetul-brasov/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.monitoruldegalati.ro/stirea-zilei/galati-viscolul-a-daramat-gardul-santierului-de-pe-faleza.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Vântul puternic a distrus parțial sau total împrejmuirea din pânză cauciucată a șantierului oprit de pe faleza Galațiului, în timp ce meteorologii au prelungit avertizarea de ninsori, iar drumarii au deszăpezit nordul județului.</description>
-    </item>
-    <item>
-      <title>ANM a emis cod galben de vânt în Prahova, cu ninsori montane și ger la Ploiești</title>
-      <link>https://izz.ro/local/anm-emis-cod-galben-vant-prahova-ninsori-montane-ger-ploiesti/</link>
-      <guid>https://izz.ro/local/anm-emis-cod-galben-vant-prahova-ninsori-montane-ger-ploiesti/</guid>
-      <pubDate>Sat, 28 Nov 2026 13:58:19 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.observatorulph.ro/social/2805393-cod-galben-de-vreme-rea-in-prahova-ninsori-la-munte-si-temperaturi-minime-de-9-grade-celsius-la-ploiesti">Observatorul Prahovean</source>
-      <description>Rezumat generat automat de IZZ.ro. Meteorologii avertizează că județul Prahova se află sub cod galben de vânt puternic până duminică seară, pe 29 noiembrie. La munte a început să ningă, iar pentru Ploiești sunt estimate temperaturi minime de minus nouă grade la începutul săptămânii.</description>
     </item>
 </channel></rss>
