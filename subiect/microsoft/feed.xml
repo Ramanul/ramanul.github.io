@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 22 Dec 2026 18:31:12 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:07:47 +0000</lastBuildDate>
+    <item>
+      <title>Rețeaua Microsoft Xbox Live este afectată de o pană majoră la nivel mondial</title>
+      <link>https://izz.ro/tech/reteaua-microsoft-xbox-live-afectata-de-pana-majora-nivel-mondial/</link>
+      <guid>https://izz.ro/tech/reteaua-microsoft-xbox-live-afectata-de-pana-majora-nivel-mondial/</guid>
+      <pubDate>Tue, 22 Dec 2026 18:42:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.profit.ro/povesti-cu-profit/it-c/harta-xbox-live-se-confrunta-inclusiv-in-romania-cu-o-pana-majora-23078939?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Utilizatorii platformei de gaming dezvoltate de Microsoft raportează disfuncționalități severe la conectare pe plan global, problemele de funcționare a serverelor fiind semnalate inclusiv de către jucătorii din România.</description>
+    </item>
     <item>
       <title>Marile companii tehnologice angajează traderi de energie pentru a asigura funcționarea centrelor de date AI</title>
       <link>https://izz.ro/ai/marile-companii-tehnologice-angajeaza-traderi-energie-pentru-asigura/</link>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://www.connect.ro/2026/11/09/windows-11-27h2-actualizare-majora/">Connect.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Gigantul american planifică lansarea unei versiuni extinse a sistemului de operare axată pe performanță și stabilitate, care va înlocui sau modifica elemente centrale ale platformei Windows, urmând un model similar ediției 24H2.</description>
-    </item>
-    <item>
-      <title>Poliția olandeză a dispersat activiști de pe șantierul unui centru de date Microsoft</title>
-      <link>https://izz.ro/extern/politia-olandeza-a-dispersat-activisti-de-pe-santierul-unui-centru-de-date/</link>
-      <guid>https://izz.ro/extern/politia-olandeza-a-dispersat-activisti-de-pe-santierul-unui-centru-de-date/</guid>
-      <pubDate>Fri, 06 Nov 2026 19:34:00 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.antena3.ro/externe/activistii-au-invadat-santierul-unui-centru-de-date-microsoft-in-olanda-politia-a-intervenit-cu-gaze-lacrimogene-noi-proteste-sambata-810278.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. Forțele de ordine din Olanda au folosit gaze lacrimogene pentru a evacua protestatarii care au pătruns pe șantierul centrului de date Microsoft. Noi manifestații sunt programate pentru ziua de sâmbătă.</description>
     </item>
 </channel></rss>
