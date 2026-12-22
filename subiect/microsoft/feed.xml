@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 22 Dec 2026 10:13:36 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 18:31:12 +0000</lastBuildDate>
+    <item>
+      <title>Marile companii tehnologice angajează traderi de energie pentru a asigura funcționarea centrelor de date AI</title>
+      <link>https://izz.ro/ai/marile-companii-tehnologice-angajeaza-traderi-energie-pentru-asigura/</link>
+      <guid>https://izz.ro/ai/marile-companii-tehnologice-angajeaza-traderi-energie-pentru-asigura/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:15:13 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/gigantii-tehnologici-recruteaza-traderi-de-energie-pentru-a-sustine-centrele-de-date-ai.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Giganți tech precum Nvidia, Microsoft sau Amazon își extind echipele cu specialiști în tranzacționarea energiei electrice. Măsura vine pe fondul întârzierilor majore la conectarea centrelor de date pentru inteligență artificială la rețelele americane.</description>
+    </item>
     <item>
       <title>Microsoft va introduce criptarea post-cuantică în sistemul de operare Windows 11 din 2027</title>
       <link>https://izz.ro/tech/microsoft-va-introduce-criptarea-post-cuantica-sistemul-operare-windows-11-2027/</link>
@@ -446,14 +455,5 @@
       <category>extern</category>
       <source url="https://www.antena3.ro/externe/activistii-au-invadat-santierul-unui-centru-de-date-microsoft-in-olanda-politia-a-intervenit-cu-gaze-lacrimogene-noi-proteste-sambata-810278.html">Antena 3 CNN</source>
       <description>Rezumat generat automat de IZZ.ro. Forțele de ordine din Olanda au folosit gaze lacrimogene pentru a evacua protestatarii care au pătruns pe șantierul centrului de date Microsoft. Noi manifestații sunt programate pentru ziua de sâmbătă.</description>
-    </item>
-    <item>
-      <title>Microsoft a lansat o versiune complet redesenată a aplicației Xbox pentru PC</title>
-      <link>https://izz.ro/tech/microsoft-a-lansat-o-versiune-complet-redesenata-a-aplicatiei-xbox-pentru-pc/</link>
-      <guid>https://izz.ro/tech/microsoft-a-lansat-o-versiune-complet-redesenata-a-aplicatiei-xbox-pentru-pc/</guid>
-      <pubDate>Fri, 06 Nov 2026 15:54:55 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/microsoft-lanseaza-o-aplicatie-xbox-pentru-pc-complet-redesenata.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Noua aplicație Xbox destinată sistemului de operare Windows aduce timpi de încărcare îmbunătățiți, o interfață simplificată similară consolei și este disponibilă inițial pentru membrii programului de testare.</description>
     </item>
 </channel></rss>

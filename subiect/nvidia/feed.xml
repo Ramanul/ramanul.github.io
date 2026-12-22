@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 22 Dec 2026 10:13:36 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 18:31:12 +0000</lastBuildDate>
+    <item>
+      <title>Directorul Nvidia Jensen Huang își cere scuze angajaților după o perioadă plină de controverse</title>
+      <link>https://izz.ro/tech/directorul-nvidia-jensen-huang-isi-cere-scuze-angajatilor-dupa-perioada-plina/</link>
+      <guid>https://izz.ro/tech/directorul-nvidia-jensen-huang-isi-cere-scuze-angajatilor-dupa-perioada-plina/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:17:24 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.monitoruldegalati.ro/mapamond/jensen-huang-cere-scuze-angajatilor-nvidia-si-promite-o-guvernanta-mai-stricta.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Jensen Huang le-a transmis angajaților Nvidia un mesaj de sfârșit de an în care a recunoscut că a provocat dezamăgiri. Liderul companiei a promis o guvernanță mai strictă după recentele tensiuni interne și atenția din partea Congresului SUA.</description>
+    </item>
+    <item>
+      <title>Marile companii tehnologice angajează traderi de energie pentru a asigura funcționarea centrelor de date AI</title>
+      <link>https://izz.ro/ai/marile-companii-tehnologice-angajeaza-traderi-energie-pentru-asigura/</link>
+      <guid>https://izz.ro/ai/marile-companii-tehnologice-angajeaza-traderi-energie-pentru-asigura/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:15:13 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/gigantii-tehnologici-recruteaza-traderi-de-energie-pentru-a-sustine-centrele-de-date-ai.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Giganți tech precum Nvidia, Microsoft sau Amazon își extind echipele cu specialiști în tranzacționarea energiei electrice. Măsura vine pe fondul întârzierilor majore la conectarea centrelor de date pentru inteligență artificială la rețelele americane.</description>
+    </item>
     <item>
       <title>SUA adaugă 47 de firme pe lista neagră după transferul de cipuri Nvidia spre China</title>
       <link>https://izz.ro/extern/sua-adauga-47-firme-lista-neagra-dupa-transferul-cipuri-nvidia-spre-china/</link>
@@ -133,15 +151,6 @@
       <description>Rezumat generat automat de IZZ.ro. Restricțiile impuse de Statele Unite pentru accesul Chinei la tehnologia Nvidia au dus la mutarea centrelor de calcul în țări precum Malaezia, Singapore, Indonezia și Thailanda, care sprijină indirect infrastructura chineză de inteligență artificială.</description>
     </item>
     <item>
-      <title>Directorul Nvidia, J. H., audiat în S. S. despre contrabanda cu cipuri spre China</title>
-      <link>https://izz.ro/tech/directorul-nvidia-j-h-audiat-s-s-despre-contrabanda-cipuri/</link>
-      <guid>https://izz.ro/tech/directorul-nvidia-j-h-audiat-s-s-despre-contrabanda-cipuri/</guid>
-      <pubDate>Sun, 06 Dec 2026 09:36:00 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.zf.ro/business-hi-tech/video-scandalul-nvidia-jensen-huang-ceo-ul-gigantului-nvidia-audiere-dura-senatul-sua-unde-alesi-ambele-partide-l-au-acuzat-aroganta-minciuna-vreti-credem-atat-naiv-suparare-credeti-elvis-traieste-23296365">Ziarul Financiar</source>
-      <description>Rezumat generat automat de IZZ.ro. Pe 3 decembrie, CEO-ul Nvidia, J. H., a recunoscut în S. S. contrabanda cu sisteme dotate cu cipuri spre China și o relație cu reprezentanta unui client suspectată de spionaj, fiind contestat de senatori.</description>
-    </item>
-    <item>
       <title>China depinde în continuare de procesoarele americane pentru dezvoltarea inteligenței artificiale</title>
       <link>https://izz.ro/tech/china-depinde-continuare-procesoarele-americane-dezvoltarea-inteligentei/</link>
       <guid>https://izz.ro/tech/china-depinde-continuare-procesoarele-americane-dezvoltarea-inteligentei/</guid>
@@ -196,6 +205,15 @@
       <description>Rezumat generat automat de IZZ.ro. Indicii bursieri americani au încheiat ședința în declin accentuat, pe fondul vânzărilor masive din sectorul inteligenței artificiale. Titlurile Nvidia au pierdut 8% în urma îngrijorărilor investitorilor privind perspectivele financiare ale marilor companii de profil.</description>
     </item>
     <item>
+      <title>Șeful companiei Nvidia a fost audiat în S. S. privind exportul ilegal de cipuri în China</title>
+      <link>https://izz.ro/extern/seful-companiei-nvidia-fost-audiat-s-s-privind-exportul-ilegal-cipuri/</link>
+      <guid>https://izz.ro/extern/seful-companiei-nvidia-fost-audiat-s-s-privind-exportul-ilegal-cipuri/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:18:00 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://observatornews.ro/extern/seful-nvidia-umilit-in-senat-dupa-aventura-cu-spioana-chineza-credeti-ca-elvis-inca-traieste-674466.html">Observator</source>
+      <description>Rezumat generat automat de IZZ.ro. Directorul executiv al companiei Nvidia, J. H., a răspuns timp de trei ore întrebărilor din Senatul american. Audierea a vizat suspiciunile privind traficul ilegal de cipuri performante către China și relațiile acestuia cu o suspectă de spionaj.</description>
+    </item>
+    <item>
       <title>Donald Trump afirmă că și-ar putea schimba părerea despre directorul executiv al Nvidia</title>
       <link>https://izz.ro/extern/donald-trump-afirma-putea-schimba-parerea-despre-directorul-executiv-al-nvidia/</link>
       <guid>https://izz.ro/extern/donald-trump-afirma-putea-schimba-parerea-despre-directorul-executiv-al-nvidia/</guid>
@@ -203,6 +221,15 @@
       <category>extern</category>
       <source url="https://adevarul.ro/stiri-externe/sua/seful-nvidia-luat-la-intrebari-in-senatul-sua-2576479.html">Adevărul</source>
       <description>Rezumat generat automat de IZZ.ro. Președintele Statelor Unite, Donald Trump, a declarat că își poate reevalua susținerea pentru Jensen Huang, șeful companiei Nvidia. Afirmația a fost făcută după ce executivul din domeniul tehnologiei a fost audiat în Senatul american.</description>
+    </item>
+    <item>
+      <title>Jensen Huang recunoaște că cipurile Nvidia ajung ilegal în China</title>
+      <link>https://izz.ro/tech/jensen-huang-recunoaste-cipurile-nvidia-ajung-ilegal-china/</link>
+      <guid>https://izz.ro/tech/jensen-huang-recunoaste-cipurile-nvidia-ajung-ilegal-china/</guid>
+      <pubDate>Thu, 03 Dec 2026 18:15:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://observatornews.ro/extern/jensen-huang-admite-ca-tehnologia-nvidia-ar-ajunge-ilegal-in-china-ce-stia-despre-contrabanda-cu-cipuri-674338.html">Observator</source>
+      <description>Rezumat generat automat de IZZ.ro. CEO-ul Nvidia a declarat în Senatul SUA că produsele companiei ajung prin contrabandă în China, încălcând embargoul american. Audierea a abordat și o presupusă legătură amoroasă cu o angajată implicată în transferuri.</description>
     </item>
     <item>
       <title>Compania Nvidia introduce măsuri stricte de monitorizare a cipurilor AI pentru a opri contrabanda</title>
@@ -385,6 +412,15 @@
       <description>Rezumat generat automat de IZZ.ro. Președintele american Donald Trump a cerut companiei Nvidia să îi acorde o a doua șansă fostului director executiv Jensen Huang. Donald Trump a declarat că își dorește revenirea lui Huang, pe care îl consideră o minte strălucită. Declarațiile președintelui au fost făcute în cadrul unei conferințe de presă susținute la Casa Albă.</description>
     </item>
     <item>
+      <title>J. H. de la Nvidia va fi audiat în S. S. în cadrul unei anchete de spionaj</title>
+      <link>https://izz.ro/tech/j-h-nvidia-va-audiat-s-s-cadrul-anchete-spionaj/</link>
+      <guid>https://izz.ro/tech/j-h-nvidia-va-audiat-s-s-cadrul-anchete-spionaj/</guid>
+      <pubDate>Wed, 18 Nov 2026 19:46:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://observatornews.ro/extern/jensen-huang-accepta-sa-fie-audiat-in-senatul-sua-in-scandalul-privind-posibile-legaturi-cu-spionajul-chinez-672765.html">Observator</source>
+      <description>Rezumat generat automat de IZZ.ro. Fostul director general Nvidia a acceptat să dea explicații în fața Comisiei bancare a Senatului american referitor la legăturile sale cu o persoană suspectată de spionaj chinez.</description>
+    </item>
+    <item>
       <title>Un driver NVIDIA cauzează scrieri excesive de date pe SSD-uri</title>
       <link>https://izz.ro/tech/driver-nvidia-cauzeaza-scrieri-excesive-date-ssd-uri/</link>
       <guid>https://izz.ro/tech/driver-nvidia-cauzeaza-scrieri-excesive-date-ssd-uri/</guid>
@@ -419,41 +455,5 @@
       <category>tech</category>
       <source url="https://hotnews.ro/de-neinlocuit-invulnerabil-mai-presus-de-toate-testul-huang-2407070">HotNews</source>
       <description>Rezumat generat automat de IZZ.ro. Încercarea lui Jensen Huang de a prelua din nou conducerea Nvidia provoacă dezbateri aprinse în Silicon Valley despre influența excesivă a liderilor fondatori și respectarea regulilor corporative.</description>
-    </item>
-    <item>
-      <title>Donald Trump a deținut acțiuni Nvidia în valoare de 62 de milioane de dolari</title>
-      <link>https://izz.ro/economic/donald-trump-detinut-actiuni-nvidia-valoare-62-milioane-dolari/</link>
-      <guid>https://izz.ro/economic/donald-trump-detinut-actiuni-nvidia-valoare-62-milioane-dolari/</guid>
-      <pubDate>Mon, 16 Nov 2026 22:18:00 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://www.antena3.ro/externe/trump-ar-fi-detinut-actiuni-nvidia-in-valoare-de-62-de-milioane-de-dolari-inainte-ca-scandalul-jensen-huang-sa-iasa-la-iveala-811412.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. O analiză realizată de The Washington Post indică faptul că fostul președinte american Donald Trump avea plasamente de până la 62 de milioane de dolari în acțiuni Nvidia la sfârșitul lunii august, înaintea izbucnirii scandalului care îl viza pe Jensen...</description>
-    </item>
-    <item>
-      <title>Noi restricții privind exportul de tehnologie către China și evoluții în industria IT</title>
-      <link>https://izz.ro/tech/noi-restrictii-privind-exportul-tehnologie-catre-china-evolutii-industria-it/</link>
-      <guid>https://izz.ro/tech/noi-restrictii-privind-exportul-tehnologie-catre-china-evolutii-industria-it/</guid>
-      <pubDate>Mon, 16 Nov 2026 04:44:45 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.nwradu.ro/2026/11/stirile-zilei-despre-tehnologie-16-noiembrie-2026/">NwRadu</source>
-      <description>Rezumat generat automat de IZZ.ro. Mai multe state au semnat un acord pentru limitarea vânzărilor de echipamente tehnologice către China, în timp ce pe piața componentelor electronice sunt preconizate schimbări majore de conducere.</description>
-    </item>
-    <item>
-      <title>Spioanele chineze folosesc tehnici de seducție pentru a obține secrete de la oficiali importanți</title>
-      <link>https://izz.ro/extern/spioanele-chineze-folosesc-tehnici-seductie-pentru-obtine-secrete-oficiali/</link>
-      <guid>https://izz.ro/extern/spioanele-chineze-folosesc-tehnici-seductie-pentru-obtine-secrete-oficiali/</guid>
-      <pubDate>Sun, 15 Nov 2026 09:10:00 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://stirileprotv.ro/stiri/international/cum-opereaza-spioanele-chinei-cele-sase-metode-de-manipulare-folosite-pentru-a-obtine-secrete-de-la-oameni-influenti.html">Știrile ProTV</source>
-      <description>Rezumat generat automat de IZZ.ro. Metodele de spionaj ale Chinei vizează personalități influente prin capcane ale seducției. Cazul fondatorului Nvidia, Jensen Huang, ilustrează modul în care agenții chinezi încearcă să compromită lideri globali pentru a extrage informații confidențiale.</description>
-    </item>
-    <item>
-      <title>China a folosit stratagema frumuseții pentru a-l elimina pe Jensen Huang</title>
-      <link>https://izz.ro/extern/china-folosit-stratagema-frumusetii-pentru-a-l-elimina-jensen-huang/</link>
-      <guid>https://izz.ro/extern/china-folosit-stratagema-frumusetii-pentru-a-l-elimina-jensen-huang/</guid>
-      <pubDate>Sat, 14 Nov 2026 21:59:38 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://spotmedia.ro/stiri/opinii-si-analize/ce-este-meiren-ji-stratagema-straveche-cu-care-china-l-a-doborat-pe-fostul-sef-al-nvidia">Spotmedia</source>
-      <description>Rezumat generat automat de IZZ.ro. Fostul director executiv al companiei Nvidia a căzut victimă unei tactici tradiționale chinezești de influență politică și compromitere a adversarilor prin intermediul relațiilor personale.</description>
     </item>
 </channel></rss>
