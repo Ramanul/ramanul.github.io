@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/aur/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre AUR pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 22 Dec 2026 02:37:23 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 10:13:35 +0000</lastBuildDate>
+    <item>
+      <title>Analiză INSCOP: AUR conduce în mediul rural, iar USR și PNL domină în București</title>
+      <link>https://izz.ro/local/analiza-inscop-aur-conduce-mediul-rural-iar-usr-pnl-domina-bucuresti/</link>
+      <guid>https://izz.ro/local/analiza-inscop-aur-conduce-mediul-rural-iar-usr-pnl-domina-bucuresti/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:55:20 +0000</pubDate>
+      <category>local</category>
+      <source url="https://spotmedia.ro/stiri/politica/cum-voteaza-romanii-in-functie-de-mediul-de-rezidenta-si-de-educatie-aur-pe-primul-loc-in-mediul-rural-usr-in-capitala">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Potrivit unei analize INSCOP Research pe baza a trei sondaje, opțiunile electorale variază după studii și reședință: AUR atrage votanții din sate, orașe mici și cu studii primare sau medii, în timp ce USR conduce în Capitală.</description>
+    </item>
     <item>
       <title>Sorin Grindeanu exclude un parteneriat politic de lungă durată între PSD și AUR</title>
       <link>https://izz.ro/politic/sorin-grindeanu-exclude-parteneriat-politic-lunga-durata-intre-psd-aur/</link>
@@ -446,14 +455,5 @@
       <category>politic</category>
       <source url="https://www.presasm.ro/usr-si-pnl-depun-motiune-simpla-impotriva-ministrului-psd-al-agriculturii/54634">PresaSM, Express de Banat, ARADON</source>
       <description>Rezumat generat automat de IZZ.ro. AUR a depus o moțiune simplă la Camera Deputaților împotriva ministrului Apărării Naționale, Ștefan Radu Oprea. PNL și USR au depus o moțiune simplă împotriva ministrului Agriculturii, Florin Barbu.</description>
-    </item>
-    <item>
-      <title>Senatorul Cristian Sipoș declară că percepe activitatea parlamentară drept o responsabilitate tehnică de reformare instituțională</title>
-      <link>https://izz.ro/judetean/senatorul-cristian-sipos-declara-percepe-activitatea-parlamentara-drept/</link>
-      <guid>https://izz.ro/judetean/senatorul-cristian-sipos-declara-percepe-activitatea-parlamentara-drept/</guid>
-      <pubDate>Mon, 07 Dec 2026 10:42:05 +0000</pubDate>
-      <category>judetean</category>
-      <source url="https://gazetadecluj.ro/cristian-sipos-in-calitate-de-senator-nu-vad-politica-ca-pe-o-profesie-ci-ca-pe-o-responsabilitate-tehnica/">Gazeta de Cluj</source>
-      <description>Rezumat generat automat de IZZ.ro. Politicianul ales în circumscripția Cluj din partea partidului AUR își definește mandatul prin dorința de a eficientiza instituțiile publice. Acesta este vicepreședinte al comisiei pentru tineret și membru în comisiile de energie și infrastructură.</description>
     </item>
 </channel></rss>
