@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Nvidia — IZZ.ro</title>
+  <title>NVIDIA — IZZ.ro</title>
   <link>https://izz.ro/subiect/nvidia/</link>
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Nvidia pe IZZ.ro</description>
+  <description>Știri despre NVIDIA pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 23 Dec 2026 03:27:21 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 10:55:17 +0000</lastBuildDate>
+    <item>
+      <title>Valve lansează actualizarea SteamOS 3.10.2 cu suport pentru driverele NVIDIA</title>
+      <link>https://izz.ro/tech/valve-lanseaza-actualizarea-steamos-3-10-2-suport-driverele-nvidia/</link>
+      <guid>https://izz.ro/tech/valve-lanseaza-actualizarea-steamos-3-10-2-suport-driverele-nvidia/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:21 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.connect.ro/2026/12/23/actualizarea-steamos-3-10-2-introduce-suport-pentru-nvidia/">Connect.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Actualizarea minoră SteamOS 3.10.2 este disponibilă pe canalul de previzualizare și introduce suport pentru plăcile grafice NVIDIA. Noua versiune a sistemului dezvoltat de Valve actualizează baza Arch Linux și face trecerea la kernelul 7.3 și interfața Plasma 6.8.2.</description>
+    </item>
     <item>
       <title>Directorul Nvidia Jensen Huang își cere scuze angajaților după o perioadă plină de controverse</title>
       <link>https://izz.ro/tech/directorul-nvidia-jensen-huang-isi-cere-scuze-angajatilor-dupa-perioada-plina/</link>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://zonait.ro/driver-nvidia/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Cea mai recentă versiune de driver lansată de NVIDIA generează un volum uriaș de scrieri de date pe secundă, putând afecta durata de viață a unităților de stocare SSD.</description>
-    </item>
-    <item>
-      <title>NVIDIA a lansat un mini-supercomputer dedicat rulării modelelor AI complexe</title>
-      <link>https://izz.ro/tech/nvidia-lansat-mini-supercomputer-dedicat-rularii-modelelor-complexe/</link>
-      <guid>https://izz.ro/tech/nvidia-lansat-mini-supercomputer-dedicat-rularii-modelelor-complexe/</guid>
-      <pubDate>Wed, 18 Nov 2026 15:03:30 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/nvidia-aduce-puterea-unui-mini-supercomputer-pe-biroul-cercetatorilor-poate-rula-modele-ai-cu-700-de-miliarde-de-parametri.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Noua soluție hardware destinată cercetătorilor permite procesarea modelelor de inteligență artificială cu până la 700 de miliarde de parametri direct pe birou. Dispozitivul reduce dependența comunității academice de centrele de date externe.</description>
     </item>
 </channel></rss>

@@ -55,7 +55,62 @@
   var timer = null;
   var cerere = 0;
 
-  if (form) form.addEventListener("submit", function (e) { e.preventDefault(); ruleaza(0); });
+  if (form) form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    cerutPasaje = true;
+    ruleaza(0);
+  });
+
+  /* ---- întrebări (static/pasaje.js) --------------------------------------------- */
+  // Întrebarea vine din pagina unei știri prin fragment (#intreb=…&din=…) sau e scrisă aici.
+  // Pasajele se cer numai la trimitere, nu la fiecare tastă: fiecare cerere citește știri.
+  var P = window.IzzPasaje || null;
+  var locPasaje = document.getElementById("pasaje");
+  var cerutPasaje = false;
+  var dinStirea = "";
+  var dinIntrebare = false;   // întrebare sosită prin fragment, chiar fără „?"
+
+  function eIntrebare(text) {
+    return Boolean(P && locPasaje && text && (dinIntrebare || P.eIntrebare(text)));
+  }
+
+  function arataPasaje(text, hits) {
+    if (!P || !locPasaje) return;
+    if (!cerutPasaje || !eIntrebare(text)) { P.goleste(locPasaje); return; }
+    cerutPasaje = false;
+    P.arata(locPasaje, text, hits.slice(0, 4).map(function (e) { return e[0]; }), dinStirea);
+    // Pe telefon formularul și filtrele umplu ecranul: fără asta, cititorul care tocmai a
+    // întrebat nu vede că a primit ceva. Marginea de sub antetul lipit e în CSS.
+    if (!locPasaje.hidden && locPasaje.getBoundingClientRect().top > window.innerHeight / 2) {
+      locPasaje.scrollIntoView({ block: "start", behavior: "instant" });
+    }
+  }
+
+  // Indexul cere TOATE cuvintele deodată, deci o întrebare lungă iese des goală. Nu relaxăm
+  // pe ascuns: spunem ce am căutat și lăsăm cititorul să aleagă la ce cuvânt renunță.
+  function oferaRenuntare(lista) {
+    if (lista.length < 2) return;
+    var p = document.createElement("p");
+    p.id = "search-renunta";
+    p.className = "search-quick-filters";
+    p.append("Caută fără: ");
+    lista.forEach(function (w) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "search-quick-filter";
+      b.textContent = w;
+      b.addEventListener("click", function () {
+        q.value = lista.filter(function (x) { return x !== w; }).join(" ");
+        cerutPasaje = true;
+        dinIntrebare = true;
+        scrieInAdresa();
+        ruleaza(0);
+        q.focus();
+      });
+      p.append(b);
+    });
+    status.insertAdjacentElement("afterend", p);
+  }
 
   /* ---- diacritice ------------------------------------------------------------- */
   // Pliere caracter cu caracter, ca indicii din sirul pliat sa ramana valabili si pe sirul
@@ -176,16 +231,21 @@
   /* ---- rezultate -------------------------------------------------------------- */
   function deseneaza(hits, total, termeni, cat) {
     out.textContent = "";
-    var vechi = document.getElementById("search-more");
-    if (vechi) vechi.remove();
+    ["search-more", "search-renunta"].forEach(function (id) {
+      var vechi = document.getElementById(id);
+      if (vechi) vechi.remove();
+    });
     var vizibile = hits.slice(0, limitaAfisata);
     var sufix = descrieFiltre(cat);
     var mod = pagefind ? "" :
       " Căutare simplificată: indexul complet nu e disponibil, am căutat doar în titluri.";
     if (!total) {
-      status.textContent = "Niciun rezultat" +
-        (termeni.length ? " pentru „" + q.value.trim() + "”" : "") + sufix +
+      var intreaba = eIntrebare(q.value.trim());
+      // Deasupra poate fi un pasaj din știrea de plecare: „Niciun rezultat" l-ar contrazice.
+      status.textContent = intreaba ? "Nicio știre din arhivă nu are toate cuvintele întrebării" + sufix + "." + mod
+        : "Niciun rezultat" + (termeni.length ? " pentru „" + q.value.trim() + "”" : "") + sufix +
         ". Încearcă un termen mai general sau o altă categorie." + mod;
+      if (intreaba) oferaRenuntare(P.cuvinte(q.value));
       return;
     }
     if (vizibile.length < hits.length || hits.length < total) {
@@ -270,7 +330,9 @@
     }
     limitaAfisata = resultLimit;
     pregateste(function () {
-      var termen = q.value.trim();
+      var scris = q.value.trim();
+      // La o întrebare căutăm cuvintele cu înțeles, nu „cine", „când", „este".
+      var termen = eIntrebare(scris) ? P.cuvinte(scris).join(" ") : scris;
       // Cuvintele sub doua litere nu au ce sa potriveasca: indexul e pe cuvinte intregi
       // (cu potrivire pe prefix), nu pe litere izolate.
       var termeni = pliaza(termen).split(/\s+/).filter(function (w) { return w.length > 1; });
@@ -284,6 +346,7 @@
         // aici, raspunsul acela si-ar gasi contorul neschimbat si ar redesena lista pe care
         // tocmai am golit-o — rezultate care reapar dupa ce ai sters textul, adica zgomot.
         cerere++;
+        arataPasaje(scris, []);
         // Si `aria-busy`, din acelasi motiv: raspunsul invalidat de mai sus iese prin
         // `idCerere !== cerere` FARA sa curete atributul (il curata abia dupa garda), deci
         // fara linia asta lista ramane anuntata ca „in lucru" pana la urmatoarea cautare.
@@ -297,6 +360,7 @@
       }
       if (!pagefind) {
         var doarTitluri = cautaInTitluri(termeni);
+        arataPasaje(scris, doarTitluri.hits);
         deseneaza(doarTitluri.hits, doarTitluri.total, termeni, cat);
         return;
       }
@@ -335,14 +399,20 @@
           // Indexul si mapa s-au despartit (build partial, cache vechi): am gasit pagini,
           // dar nu le putem numi. Nu afisam „Primele 0 din N" — cadem pe titluri si spunem.
           var rezerva = cautaInTitluri(termeni);
+          arataPasaje(scris, rezerva.hits);
           deseneaza(rezerva.hits, rezerva.total, termeni, cat);
           return;
         }
+        arataPasaje(scris, hits);
         deseneaza(hits, rez.results.length, termeni, cat);
       }).catch(function () {
         if (idCerere !== cerere) return;
         out.setAttribute("aria-busy", "false");
+        // Motorul s-a incarcat, dar nu poate cauta (ex. WASM blocat). Il scoatem din uz, ca
+        // pagina sa SPUNA ca e in modul simplificat: altfel „Niciun rezultat" ar fi neadevarat.
+        pagefind = null;
         var rezultat = cautaInTitluri(termeni);
+        arataPasaje(scris, rezultat.hits);
         deseneaza(rezultat.hits, rezultat.total, termeni, cat);
       });
     });
@@ -352,7 +422,11 @@
   function scrieInAdresa() {
     if (!window.history || !history.replaceState) return;
     var termen = q.value.trim();
-    history.replaceState(null, "", location.pathname + (termen ? "?q=" + encodeURIComponent(termen) : ""));
+    // O întrebare rămâne în fragment și în adresă: la reîncărcare tot nu ajunge la server.
+    var coada = !termen ? "" : eIntrebare(termen)
+      ? "#intreb=" + encodeURIComponent(termen) + (dinStirea ? "&din=" + encodeURIComponent(dinStirea) : "")
+      : "?q=" + encodeURIComponent(termen);
+    history.replaceState(null, "", location.pathname + coada);
   }
 
   function marcheazaApasat(butoane, atribut, valoare) {
@@ -362,7 +436,12 @@
     }
   }
 
-  q.addEventListener("input", function () { scrieInAdresa(); ruleaza(DEBOUNCE_MS); });
+  q.addEventListener("input", function () {
+    if (!q.value.trim()) { dinIntrebare = false; dinStirea = ""; }
+    cerutPasaje = false;
+    scrieInAdresa();
+    ruleaza(DEBOUNCE_MS);
+  });
   q.addEventListener("search", function () { ruleaza(0); });
   if (category) category.addEventListener("change", function () { ruleaza(0); });
   for (var b = 0; b < quickButtons.length; b++) {
@@ -382,8 +461,20 @@
 
   // ?q= — un rezultat de cautare se poate trimite mai departe ca legatura.
   var dinAdresa = new URLSearchParams(location.search).get("q");
-  if (dinAdresa) {
+  function dinFragment() {
+    var h = new URLSearchParams(location.hash.slice(1));
+    var intrebare = (h.get("intreb") || "").slice(0, 200).trim();
+    if (!intrebare || !P) return false;
+    q.value = intrebare;
+    dinStirea = P.caleCurata(h.get("din"));
+    dinIntrebare = cerutPasaje = true;
+    ruleaza(0);
+    return true;
+  }
+  window.addEventListener("hashchange", dinFragment);
+  if (!dinFragment() && dinAdresa) {
     q.value = dinAdresa;
+    cerutPasaje = true;
     ruleaza(0);
   }
 })();

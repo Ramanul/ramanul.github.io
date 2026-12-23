@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 23 Dec 2026 03:27:21 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 10:55:17 +0000</lastBuildDate>
+    <item>
+      <title>Microsoft intervine după ce o eroare din GTA VI a dus la suspendarea conturilor Xbox</title>
+      <link>https://izz.ro/tech/microsoft-intervine-dupa-ce-eroare-gta-vi-dus-suspendarea-conturilor-xbox/</link>
+      <guid>https://izz.ro/tech/microsoft-intervine-dupa-ce-eroare-gta-vi-dus-suspendarea-conturilor-xbox/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/grand-theft-auto-vi-gta/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Mai mulți jucători de GTA VI și jurnaliști care testau jocul au avut conturile de Xbox blocate după obținerea unui achievement ce permitea raportarea pentru limbaj licențios, determinând Microsoft să anunțe măsuri pentru remedierea problemei.</description>
+    </item>
     <item>
       <title>Rețeaua Microsoft Xbox Live este afectată de o pană majoră la nivel mondial</title>
       <link>https://izz.ro/tech/reteaua-microsoft-xbox-live-afectata-de-pana-majora-nivel-mondial/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://zonait.ro/microsoft-antrenare-ai-gaming-pc/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Compania Microsoft analizează posibilitatea de a utiliza calculatoarele de jocuri inactive pentru procesarea datelor de inteligență artificială. În schimbul resurselor hardware oferite, utilizatorii ar urmat să primească bani, credite de joc și diverse beneficii virtuale.</description>
-    </item>
-    <item>
-      <title>Microsoft pregătește actualizarea majoră Windows 11 27H2 pentru anul 2027</title>
-      <link>https://izz.ro/tech/microsoft-pregateste-actualizarea-majora-windows-11-27h2-pentru-anul-2027/</link>
-      <guid>https://izz.ro/tech/microsoft-pregateste-actualizarea-majora-windows-11-27h2-pentru-anul-2027/</guid>
-      <pubDate>Mon, 09 Nov 2026 07:33:23 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.connect.ro/2026/11/09/windows-11-27h2-actualizare-majora/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Gigantul american planifică lansarea unei versiuni extinse a sistemului de operare axată pe performanță și stabilitate, care va înlocui sau modifica elemente centrale ale platformei Windows, urmând un model similar ediției 24H2.</description>
     </item>
 </channel></rss>
