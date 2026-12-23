@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>NVIDIA — IZZ.ro</title>
+  <title>Nvidia — IZZ.ro</title>
   <link>https://izz.ro/subiect/nvidia/</link>
   <atom:link href="https://izz.ro/subiect/nvidia/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre NVIDIA pe IZZ.ro</description>
+  <description>Știri despre Nvidia pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 23 Dec 2026 10:55:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 17:35:46 +0000</lastBuildDate>
+    <item>
+      <title>Cipuri create de compania Nvidia au fost descoperite în componentele dronelor iraniene</title>
+      <link>https://izz.ro/tech/cipuri-create-compania-nvidia-descoperite-componentele-dronelor-iraniene/</link>
+      <guid>https://izz.ro/tech/cipuri-create-compania-nvidia-descoperite-componentele-dronelor-iraniene/</guid>
+      <pubDate>Wed, 23 Dec 2026 14:09:33 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://cursdeguvernare.ro/cipuri-nvidia-in-drone-iraniene-lansate-impotriva-fortelor-americane.html">Curs de Guvernare</source>
+      <description>Rezumat generat automat de IZZ.ro. Anchetele serviciilor americane de informații au identificat semiconductoare Nvidia în dronele iraniene folosite împotriva trupelor SUA din Orientul Mijlociu, deși tehnologia este supusă embargoului internațional.</description>
+    </item>
     <item>
       <title>Valve lansează actualizarea SteamOS 3.10.2 cu suport pentru driverele NVIDIA</title>
       <link>https://izz.ro/tech/valve-lanseaza-actualizarea-steamos-3-10-2-suport-driverele-nvidia/</link>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://observatornews.ro/extern/jensen-huang-accepta-sa-fie-audiat-in-senatul-sua-in-scandalul-privind-posibile-legaturi-cu-spionajul-chinez-672765.html">Observator</source>
       <description>Rezumat generat automat de IZZ.ro. Fostul director general Nvidia a acceptat să dea explicații în fața Comisiei bancare a Senatului american referitor la legăturile sale cu o persoană suspectată de spionaj chinez.</description>
-    </item>
-    <item>
-      <title>Un driver NVIDIA cauzează scrieri excesive de date pe SSD-uri</title>
-      <link>https://izz.ro/tech/driver-nvidia-cauzeaza-scrieri-excesive-date-ssd-uri/</link>
-      <guid>https://izz.ro/tech/driver-nvidia-cauzeaza-scrieri-excesive-date-ssd-uri/</guid>
-      <pubDate>Wed, 18 Nov 2026 15:21:51 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://zonait.ro/driver-nvidia/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. Cea mai recentă versiune de driver lansată de NVIDIA generează un volum uriaș de scrieri de date pe secundă, putând afecta durata de viață a unităților de stocare SSD.</description>
     </item>
 </channel></rss>

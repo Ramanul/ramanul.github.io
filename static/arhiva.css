@@ -1,0 +1,1758 @@
+/* Fonturi AUTO-GAZDUITE, subsetate la română (tools/fetch_fonts.py).
+   Două familii, cinci fișiere — vezi analiza/rebranding/PROPUNERE.md §Tipografie.
+   Newsreader înlocuiește Playfair Display (titluri), Inter rămâne textul de UI,
+   iar JetBrains Mono a ieșit din interfață (cifrele tabulare se fac cu Inter). */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/static/fonts/Newsreader-400.ro.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/static/fonts/Newsreader-600.ro.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/static/fonts/Inter-400.ro.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/static/fonts/Inter-600.ro.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/static/fonts/Inter-700.ro.woff2) format('woff2');
+}
+
+/* =============================================================================
+   IZZ.ro — „Hârtie curată": broadsheet editorial, pe o scară de 1,22
+   Identitate: fără chenare grele -> tipografie + linii fine + un singur accent tare.
+   Titluri serif (Newsreader), text de interfață sans (Inter), mult aer.
+   Planul complet: analiza/rebranding/PROPUNERE.md (directia A).
+
+   SISTEM (de respectat la ORICE componenta noua):
+   - Tipografie --fs-*: 0.75 0.8125 1 1.1875 1.4375 1.75 rem + 2 trepte fluide (pas 1,22)
+   - Spatiere --sp-*: 4 8 12 20 32 56 88 px (ritm de 4px); numele = valoarea in px
+   - Latime de lectura --measure = 712px (≈ 68 caractere la 19px)
+   - Culori: --navy pentru actiuni/linkuri, --brass doar decor, --brass-deep = text kicker
+   - Aliasurile de dinainte (numele vechi de aur, cel de font „mono" și scara de spațiere
+     5/8/13/21) au fost retrase pe 2026-11-07 (faza 7): țineau dif-ul reversibil cat timp
+     rebrandingul era in review, dar un nume care minte se plătește la fiecare componenta
+     noua. Valorile nu s-au schimbat, doar numele. Garda: tests/test_css_tokeni.py.
+============================================================================= */
+
+:root {
+  --paper:       #fbfaf7;   /* fundal pagina, alb cald de hartie */
+  --paper-2:     #ffffff;   /* zone proeminente (lead) */
+  --ink:         #14161a;   /* text principal (~17:1) */
+  --ink-2:       #4a515c;   /* text secundar (7.4:1) */
+  --ink-3:       #6a6a73;   /* meta discret: 5.1:1 pe --paper, 4.7:1 pe --sunk (AA) */
+  --line:        #e7e4dd;   /* hairline cald */
+  --line-strong: #d3cec3;   /* linie de regula mai vizibila */
+  --brass:        #a8823a;   /* ALAMA: doar decor (bare, sublinieri, harta), nu text */
+  --brass-deep: #7c5f22;   /* alama inchisa: text kicker/etichete (6.2:1 pe --paper) */
+  --sunk:   #f3f1ec;   /* suprafata afundata (ex --sunk) */
+  --navy:        #173a5e;   /* ACTIUNI: linkuri, focus, butoane (10.9:1 pe --paper) */
+  --live:        #b23a2e;   /* „live"/alerta editoriala */
+  --ok:          #2f6b46;   /* starea de confirmare: verde stins (6,07:1 pe --paper) */
+  --warn:        #8a6414;   /* o singura origine: ocru (5,14:1 pe --paper) */
+  --ink-fixed:   #14161a;   /* NU se inverseaza in dark mode */
+  --danger:      #b23a2e;   /* stare distructiva (reset stats hover) */
+
+  /* scara 1,22: 12 13 16 19 23 28 (+2 trepte fluide) */
+  --fs-eyebrow: 0.75rem;
+  --fs-xs:      0.8125rem;
+  --fs-base:    1rem;
+  --fs-md:      1.1875rem;
+  --fs-lg:      1.4375rem;
+  --fs-xl:      1.75rem;
+  /* Titlurile mari coboara lin pe tablete; plafonul de desktop rămâne cel dinainte
+     (2.625rem / 3rem), doar pasul de crestere e mai domol decât la φ. */
+  --fs-2xl:     clamp(1.9rem, 1.35rem + 2.4vw, 2.625rem);
+  --fs-3xl:     clamp(2.125rem, 1.45rem + 3vw, 3rem);
+
+  /* ritm de 4px (echivalentul apropiat al vechilor pasi Fibonacci, ca layoutul sa nu se miste) */
+  --sp-4: 4px; --sp-8: 8px; --sp-12: 12px; --sp-20: 20px; --sp-32: 32px; --sp-56: 56px; --sp-88: 88px;
+  --radius: 6px;            /* colturi rotunjite pt. media (miniaturi carduri, banner) */
+
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-text:    "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --maxw: 1180px;
+  --measure: 712px;
+  --lh-body: 1.62;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px;
+  padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+body {
+  margin: 0; font-family: var(--font-text);
+  background: var(--paper); color: var(--ink);
+  font-size: var(--fs-base); line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+a { color: var(--navy); text-decoration: none; }
+
+/* Cifrele din meta/dateline se aliniaza in coloana si fara un font monospatiat
+   (Inter): tabular-nums e suportat nativ, deci nu trebuie un al doilea token de font.
+   Regulile de asezare ale benzii de stare sunt in sectiunea Masthead. */
+.dateline, .day-numbers, .meta, .article-meta, .sources-inline, .stats-table,
+time, .card-meta, .arhiva-nume { font-variant-numeric: tabular-nums; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+
+/* ---------------------------------------------------------------- Masthead --- */
+/* Ordine de lectura: wordmark + secțiuni, apoi banda de categorii, apoi cifrele zilei.
+   Masthead-ul nu mai poarta bara aurie de 4px: un singur accent (punctul de arama din
+   wordmark) si o linie fina dedesubt. Vezi analiza/rebranding/PROPUNERE.md §4.4. */
+
+/* header + subnav sticky impreuna: inaltimea header-ului variaza (wrap pe mobil,
+   padding diferit sub 640px), deci stickyul sta pe container, nu pe .subnav cu un
+   `top` calculat din inaltimea lui .site-header (fragil, s-ar desincroniza). */
+.site-header-group { position: sticky; top: 0; z-index: 10; background: var(--paper); }
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: var(--sp-20); flex-wrap: wrap;
+  padding: var(--sp-20) var(--sp-32) var(--sp-8);
+}
+.brand { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; line-height: 1; }
+.brand .logo {
+  font-family: var(--font-display); font-size: 2.125rem; font-weight: 600;
+  color: var(--ink); letter-spacing: -.015em;
+}
+.brand .logo b { color: var(--brass); font-weight: 600; }   /* punctul de arama: singurul accent */
+.brand-descriptor {
+  font-family: var(--font-text); font-size: 0.6875rem; font-weight: 600;
+  color: var(--ink-3); text-transform: uppercase; letter-spacing: .13em;
+  padding-bottom: 2px;
+}
+.nav { display: flex; flex-wrap: wrap; gap: var(--sp-20); align-items: center; }
+.nav a {
+  color: var(--ink-2); font-family: var(--font-text); font-weight: 600;
+  font-size: 0.875rem; padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+}
+.nav a:hover { color: var(--ink); }
+.nav a.active { color: var(--ink); border-bottom-color: var(--navy); }
+
+/* randul secundar: categoriile de tema, strip orizontal (scroll pe mobil).
+   Sentinta normala, nu majuscule: 11 categorii in CAPS pe un rand obosesc ochiul si
+   concureaza cu titlurile. Accentul pe rubrica activa rămâne, dar in arama (decor). */
+.subnav {
+  display: flex; gap: var(--sp-20); align-items: center;
+  padding: 0 var(--sp-32);
+  background: var(--paper); border-bottom: 1px solid var(--line);
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+.subnav a {
+  color: var(--ink-2); font-family: var(--font-text); font-weight: 400;
+  font-size: 0.8125rem;
+  /* WCAG 2.5.8 (AA): tinta de atingere minima 24x24 CSS px. Inainte: 12,6px font + 3px
+     padding jos = ~20,6px — regresie prinsa de auditul din 2 oct. +5px sus adauga tactil,
+     nu modifica linia vizuala (padding-top nu muta borderul decolativ). */
+  padding: var(--sp-8) 0 7px; border-bottom: 2px solid transparent; white-space: nowrap;
+}
+.subnav a:hover { color: var(--ink); }
+.subnav a.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--brass); }
+.subnav-more { position: relative; flex: 0 0 auto; }
+/* Varianta mobil a «Mai multe secțiuni»: link direct, ascuns pe ecrane late unde
+   există dropdown-ul (vezi media query-ul de la 640px). */
+.subnav-more-mobile { display: none; }
+.subnav-more summary {
+  cursor: pointer; list-style: none; color: var(--ink-2); font-family: var(--font-text);
+  font-weight: 400; font-size: 0.8125rem;
+  white-space: nowrap; padding: var(--sp-8) 0 7px;  /* idem: tinta de atingere >= 24px */
+}
+.subnav-more summary::-webkit-details-marker { display: none; }
+.subnav-more summary::after { content: " ▾"; color: var(--ink-3); }
+.subnav-more[open] summary::after { content: " ▴"; }
+.subnav-more-list {
+  position: absolute; right: 0; top: calc(100% + var(--sp-8)); min-width: 220px;
+  display: grid; gap: var(--sp-8); padding: var(--sp-12); background: var(--paper-2);
+  border: 1px solid var(--line-strong); box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+.subnav-more-list a { padding: var(--sp-4) 0; }
+/* Tinte de atingere pe mobil (audit 6 oct: Lighthouse target-size pica pe subnav).
+   Capcanele rezolvate: (1) tintele aveau ~30px — cercurile WCAG de 24px se atingeau;
+   (2) <a>-ul din summary crea tinte imbricate (esec garantat, orice padding);
+   (3) dropdown-ul e tăiat de overflow-x al benzii sub 1200px, deci pe mobil îl
+   înlocuim cu linkul .subnav-more-mobile (comportamentul de până acum, la 44px). */
+@media (max-width: 640px) {
+  .subnav a, .subnav-more-mobile {
+    min-height: 44px; display: flex; align-items: center; box-sizing: border-box;
+  }
+  .subnav-more { display: none; }
+}
+/* Sub ~1200px banda depaseste ecranul (masurat: 805px ascunsi la 390px, 427px la 768px) si
+   nimic nu arata ca mai urmeaza ceva. Ultimele intrari sunt Regional / Județean / Local, deci
+   exact categoriile geografice ramaneau nedescoperite pe telefon. Degradeul din dreapta e
+   indiciul; padding-ul de la capat il compenseaza, ca ultimul link sa nu ramana sub el cand
+   s-a derulat pana la final. Masca lucreaza pe alfa, nu pe culori — nu atinge paleta. */
+@media (max-width: 1200px) {
+  .subnav {
+    padding-right: var(--sp-56);
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - var(--sp-32)), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--sp-32)), transparent);
+  }
+}
+
+/* Banda de stare: data + numerele zilei, SUB masthead (ca o linie de sumar de ziar),
+   nu deasupra lui. Text mic, fara majuscule, cifrele in tus secundar — cititorul le
+   gaseste cand le cauta, nu i se urla in primul ecran. */
+.dateline {
+  margin: 0; padding: var(--sp-8) var(--sp-32);
+  display: flex; flex-wrap: wrap; gap: 3px var(--sp-12); align-items: baseline;
+  justify-content: space-between;
+  background: var(--paper); border-bottom: 1px solid var(--line);
+  font-family: var(--font-text); font-size: 0.71875rem; font-weight: 400;
+  color: var(--ink-3);
+}
+.dateline b { color: var(--ink-2); font-weight: 600; }
+.day-numbers { color: var(--ink-3); }
+.day-numbers b { color: var(--ink-2); font-weight: 600; }
+
+/* ---------------------------------------------------------------- Layout --- */
+main { max-width: var(--maxw); margin: 0 auto; padding: var(--sp-32) var(--sp-32); }
+.section-title {
+  font-family: var(--font-display); font-size: var(--fs-xl); font-weight: 600; color: var(--ink);
+  margin: var(--sp-56) 0 var(--sp-20); padding-bottom: var(--sp-8);
+  border-bottom: 2px solid var(--ink); letter-spacing: -.2px;
+}
+.section-title::first-letter { color: var(--brass-deep); }
+.section-title:first-of-type { margin-top: var(--sp-20); }
+
+/* ---- LEAD: povestea principala, spart in proportia de aur ---- */
+.lead-feature {
+  display: grid; grid-template-columns: 1.618fr 1fr; gap: var(--sp-32);
+  background: var(--paper-2); border: 1px solid var(--line);
+  padding: var(--sp-32); margin-bottom: var(--sp-20);
+  position: relative;
+}
+.lead-feature::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: linear-gradient(90deg, var(--brass), transparent 61.8%);
+}
+.lead-feature .lead-main { min-width: 0; }
+.lead-feature .lead-main .badge { margin-bottom: var(--sp-8); }
+.lead-feature h2.lead-title {
+  font-family: var(--font-display); font-size: var(--fs-2xl); line-height: 1.08;
+  margin: var(--sp-4) 0 var(--sp-20); font-weight: 600; letter-spacing: -.5px;
+}
+.lead-feature h2.lead-title a { color: var(--ink); }
+.lead-feature h2.lead-title a:hover { color: var(--navy); }
+.lead-feature .lead-summary { font-size: var(--fs-md); color: var(--ink-2); margin: 0; line-height: 1.5; }
+.lead-feature .lead-aside {
+  border-left: 1px solid var(--line); padding-left: var(--sp-32);
+  display: flex; flex-direction: column; gap: var(--sp-20);
+  font-family: var(--font-text); font-size: var(--fs-xs); color: var(--ink-2);
+}
+.lead-feature .lead-aside h3 {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow); text-transform: uppercase;
+  letter-spacing: 1.5px; color: var(--ink-3); margin: 0 0 var(--sp-4); font-weight: 700;
+}
+.lead-feature .lead-aside ul { margin: 0; padding-left: var(--sp-12); }
+.lead-feature .lead-aside .source { color: var(--navy); }
+.reader-briefing {
+  display: flex; align-items: end; justify-content: space-between; gap: var(--sp-20);
+  margin: var(--sp-20) 0; padding: var(--sp-20); border-left: 3px solid var(--brass);
+  background: var(--sunk);
+}
+.reader-briefing h2 { margin: var(--sp-4) 0; font-family: var(--font-display); font-size: var(--fs-lg); }
+.reader-briefing p { margin: 0; color: var(--ink-2); font-size: var(--fs-xs); }
+.reader-briefing-actions { display: flex; flex-wrap: wrap; gap: var(--sp-12); flex: 0 0 auto; }
+.reader-briefing-actions a, .article-report-link {
+  display: inline-block; padding: var(--sp-8) var(--sp-12); border: 1px solid var(--navy);
+  font-family: var(--font-text); font-weight: 700; font-size: var(--fs-eyebrow);
+  text-transform: uppercase; letter-spacing: .8px;
+}
+.reader-briefing-actions a:hover, .article-report-link:hover { background: var(--navy); color: var(--paper); }
+
+/* ---- INDEX editorial: fara chenare, separator-linie, inaltime naturala ---- */
+/* Coloane de ziar: gap mare pe orizontala, fiecare stire = bloc tipografic. */
+.grid {
+  /* min(310px, 100%): la 320 px, după padding, coloana nu mai e mai lată decât ecranul. */
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(310px, 100%), 1fr));
+  column-gap: var(--sp-56); row-gap: 0; align-items: start;
+}
+/* Card = 4 elemente (kicker, titlu, dek, meta). Fara chenar, fara umbra: o linie de
+   regula sus si ierarhia tipografica fac toata treaba. */
+.card {
+  background: none; border: 0; border-top: 1px solid var(--line);
+  padding: var(--sp-20) 0 var(--sp-32);
+  display: flex; flex-direction: column; gap: var(--sp-8);
+}
+.card:hover .card-title a { color: var(--navy); }
+
+/* banda de top (stirile principale de sub lead): o regula mai groasa, nu culoare */
+.top-band .card { border-top: 2px solid var(--ink); }
+
+/* <picture> (WebP + fallback JPEG) nu participa la layout: img ramane elementul
+   dimensionat de container (height:100% in .card-media) */
+picture { display: contents; }
+
+/* miniatura = arta generativa a articolului (aceeasi art.jpg ca bannerul de pe pagina) */
+.card-media {
+  display: block; order: -1; overflow: hidden; border-radius: var(--radius);
+  /* placeholder in tonul paginii pana se decodeaza coperta */
+  aspect-ratio: 960 / 504; background: var(--line);
+}
+.card-media img { width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform .3s ease, opacity .2s ease;
+  /* impiedica flash transparent in timpul decodarii JPEG */
+  background: var(--line);
+}
+.card:hover .card-media img { transform: scale(1.03); }
+
+/* Kicker: categoria, in arama-inchis, o singura data pe card (nu si in meta). */
+.card-kicker {
+  margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-8);
+  font-family: var(--font-text); font-size: 0.6875rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .13em;
+}
+.badge { color: var(--brass-deep); }
+.badge.c::before { content: "\25CF\00A0"; color: var(--brass); }   /* bulina de sinteza multi-sursa */
+.badge-extra { color: var(--ink-3); }
+
+/* Chip de portret licentiat (Wikimedia): un singur chip pe pagina, cu creditul sub el.
+   Fara compozitia generata pe card — vezi nota din _card.html. */
+.card-face {
+  order: -1; width: 64px; height: 64px; border-radius: 50%; overflow: hidden;
+  background: var(--line); align-self: flex-start;
+}
+.card-face-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Randul de meta: sursa, timpul, starea de confirmare. Un singur rand care se rupe
+   natural; sursele nu mai fac un paragraf separat. */
+.card-meta {
+  margin: var(--sp-4) 0 0; display: flex; flex-wrap: wrap; align-items: baseline;
+  gap: 4px var(--sp-8);
+  font-family: var(--font-text); font-size: 0.75rem; color: var(--ink-3); line-height: 1.5;
+}
+.card-meta .sep { color: var(--ink-3); } /* separatorul e text, nu linie decorativă: AA */
+.card-meta time { color: var(--ink-3); }
+
+/* Starea de confirmare: un punct colorat + text scurt. Punctul e singurul loc din card
+   unde apare culoare semantica (verde = confirmat, ocru = o singura origine, rosu =
+   relatari divergente, gri = anunt oficial). */
+.trust { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); }
+.trust i { width: 7px; height: 7px; border-radius: 50%; background: var(--ok); flex: 0 0 auto; }
+.trust--single i { background: var(--warn); border-radius: 1px; transform: rotate(45deg); }
+.trust--div i { background: var(--live); }
+.trust--official i { background: var(--ink-3); border-radius: 0; }
+.trust--plain i { background: var(--line-strong); }
+
+/* Dezvaluire AI Act art. 50(4). Sta in `.meta` (cum e facut articolul), nu in `.badge` (despre
+   ce e): eticheta aurie e eyebrow de CATEGORIE, iar o dezvaluire pusa acolo s-ar citi ca tema.
+   Cercul GOL o separa de bulina plina a sintezei multi-sursa si de restul liniei meta; culoarea
+   e cu o treapta mai tare decat `--ink-3` al meta-ului, ca sa fie „clara si distincta" fara sa
+   tipe. Locul pictogramei oficiale UE („Fully AI-Generated") e inaintea textului, daca se adauga
+   fisierul in static/ — pictograma e OPTIONALA, dezvaluirea in sine nu. Vezi REGULI-SINTEZA.md §4. */
+.skip-link { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: .7rem 1rem; z-index: 200; border-radius: 0 0 8px 0; }
+.skip-link:focus { left: 0; }
+.articol-sesizari { margin: .4rem 0 0; font-size: .92rem; }
+.articol-sesizari a { display: inline-flex; align-items: center; min-height: 44px; padding: .2rem .35rem; }
+.sources-inline a { display: inline-flex; align-items: center; min-height: 44px; }
+.izz-citire button { min-height: 44px; }
+.distribuie a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+.ai-mark { color: var(--ink-2); }
+/* pictograma oficiala UE (Basic icon, static/icons/ai-generated.svg, IZZ-0420): fisier
+   unic, inline prin <img>; dimensiunea calib pe randul de meta, aliniata la text */
+.ai-mark img { width: 1.3em; height: 1.3em; vertical-align: -.12em; margin-right: .3em; }
+
+.card-title { font-family: var(--font-display); font-size: var(--fs-lg); line-height: 1.2; margin: 0; font-weight: 400; letter-spacing: -.1px; }
+.card-title a { color: var(--ink); transition: color .15s ease; }
+.card.lead .card-title { font-size: var(--fs-xl); }
+.meta {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3);
+  display: flex; gap: var(--sp-8); flex-wrap: wrap;
+}
+.meta .source { color: var(--ink-2); font-weight: 600; }
+/* Niciun continut nu are voie sa strice aranjamentul paginii — 2026-08-09.
+   Un feed compromis a livrat un teaser cu un singur jeton de 866 de caractere (JavaScript
+   comprimat, fara spatii). Browserul n-avea unde sa-l rupa in randuri, deci a umflat cardul
+   pe latime si l-a suprapus peste vecinul din grid. `anywhere`, nu `break-word`: doar
+   `anywhere` intra si in calculul de min-content, deci opreste si intinderea coloanei de
+   grid, nu doar revarsarea textului. Plafonul de caractere din `util.truncate_words` e
+   perechea de pe partea de date; asta e plasa de sub ea, si tine si pentru URL-uri lungi
+   sau nume compuse, care nu sunt un atac. */
+.summary, .lead-summary, .body, .card h2, .card h3, .card a { overflow-wrap: anywhere; }
+
+/* Dek-ul se opreste la 3 randuri: cardurile dintr-o grila trebuie sa aiba aceeasi
+   inaltime de citire, iar textul integral e pe pagina articolului. */
+.summary {
+  color: var(--ink-2); font-size: var(--fs-xs); margin: 0; line-height: 1.55;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.read-more { font-size: var(--fs-eyebrow); font-family: var(--font-text); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-top: var(--sp-4); }
+.read-more::after { content: " \2192"; }
+.sources-inline { color: var(--ink-3); }
+.sources-inline b { color: var(--ink-3); font-weight: 600; }
+.sources-inline a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 2px; }
+.sources-inline a:hover { color: var(--navy); text-decoration-color: var(--navy); }
+/* pe pagina de articol, lista de surse din aside rămâne cu tinta tactila de 24px */
+.lead-aside ul a { display: inline-block; padding: 6px 4px; margin: -4px -2px; }
+
+.see-all {
+  display: inline-block; margin: var(--sp-20) 0 0;
+  font-family: var(--font-text); font-size: var(--fs-xs); font-weight: 700;
+  text-transform: uppercase; letter-spacing: 1px; color: var(--brass-deep);
+}
+
+/* ----------------------------------------------------- Pagina de articol --- */
+/* Banda de context: unde se intampla si despre ce e vorba — intre doua linii fine,
+   imediat sub randul de meta, inainte de corp. */
+.context {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-8);
+  margin: var(--sp-20) 0 var(--sp-32); padding: var(--sp-12) 0;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.ctx-label {
+  font-size: 0.6875rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase;
+  color: var(--ink-3); margin-right: var(--sp-4);
+}
+.chip {
+  display: inline-flex; align-items: center; height: 28px; padding: 0 var(--sp-12);
+  border: 1px solid var(--line-strong); border-radius: 999px;
+  font-size: 0.75rem; color: var(--ink-2); background: none;
+}
+a.chip:hover { border-color: var(--ink-3); color: var(--ink); }
+.chip--atentie { border-color: var(--brass); color: var(--brass-deep); }
+
+
+.article { max-width: var(--measure); margin: 0 auto; }
+/* Titlul articolului: cea mai mare litera din site, tight, fara chenar. */
+.article h1 {
+  font-family: var(--font-display); font-size: clamp(1.9rem, 1.3rem + 2.8vw, 2.75rem);
+  line-height: 1.07; margin: var(--sp-8) 0 var(--sp-20); font-weight: 600; letter-spacing: -.02em;
+  overflow-wrap: anywhere;
+}
+/* Kicker: categoria si starea, pe un rand, inaintea titlului. */
+.article-kicker {
+  margin: 0 0 var(--sp-4); display: flex; flex-wrap: wrap; align-items: baseline;
+  gap: 2px var(--sp-12); font-size: 0.6875rem; text-transform: uppercase; letter-spacing: .13em;
+}
+.article-kicker .badge { font-weight: 600; }
+.article-kicker .trust-label {
+  font-family: var(--font-text); font-weight: 400; letter-spacing: .04em;
+  text-transform: none; font-size: 0.75rem; color: var(--ink-3);
+}
+/* Corpul: serif la 19px. Textul de ziar se citeste in serif; faraul rămâne pentru
+   interfață (etichete, meta, butoane). */
+.article .body {
+  font-family: var(--font-display); font-size: var(--fs-md); color: var(--ink);
+  margin: var(--sp-20) 0; line-height: var(--lh-body); letter-spacing: 0;
+}
+/* anunt oficial fara corp: nota tine locul corpului, dar citeste ca metadata, nu ca text de
+   articol — altfel arata ca un rezumat, exact ce nu publicam pentru itemele astea */
+.official-note {
+  font-size: var(--fs-xs); color: var(--ink-2); margin: var(--sp-20) 0; line-height: 1.55;
+}
+.source-title {
+  margin: var(--sp-12) 0 var(--sp-20); color: var(--ink-2); font-size: var(--fs-xs); line-height: 1.55;
+  border-left: 2px solid var(--line-strong); padding-left: var(--sp-12);
+}
+.source-title summary { cursor: pointer; color: var(--ink-2); font-family: var(--font-text); font-size: var(--fs-eyebrow); font-weight: 700; text-transform: uppercase; letter-spacing: .7px; }
+.source-title p { margin: var(--sp-8) 0 0; }
+/* pereche cu `.official-note`: si asta e metadata despre CUM e facut textul, nu text de articol.
+   Bara din stanga o scoate din fluxul de lectura, ca sa nu fie confundata cu rezumatul. */
+.ai-note {
+  font-size: var(--fs-xs); color: var(--ink-2); margin: var(--sp-20) 0; line-height: 1.55;
+  padding-left: var(--sp-8); border-left: 2px solid var(--line-strong);
+}
+.notice {
+  background: var(--sunk); border-left: 3px solid var(--brass);
+  padding: var(--sp-12) var(--sp-20); font-size: var(--fs-xs); color: var(--ink-2); margin: var(--sp-20) 0;
+}
+.version-toggle {
+  margin-top: var(--sp-8);
+  padding-top: var(--sp-8);
+  border-top: 1px dotted var(--line);
+}
+.version-toggle summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+}
+.initial-version-content {
+  margin-top: var(--sp-8);
+  padding-left: var(--sp-12);
+  border-left: 2px solid var(--brass);
+  font-style: italic;
+}
+.subiect-greu { font-weight: 600; }
+.subiect-greu-nota a { text-decoration: underline; text-underline-offset: 2px; }
+.subiect-greu-nota {
+  font-family: var(--font-text);
+  font-size: var(--fs-eyebrow);
+  color: var(--ink-2);
+  margin: var(--sp-12) 0;
+}
+.ajutor-lista { font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-2); margin: var(--sp-12) 0; }
+.ajutor-lista ul { margin: var(--sp-4) 0; padding-left: 1.2em; }
+.ajutor-lista a { text-decoration: underline; text-underline-offset: 2px; }
+.share button { font: inherit; cursor: pointer; background: none; border: 0; padding: 6px 4px; margin: -4px -2px; text-decoration: underline; text-underline-offset: 2px; min-height: 44px; }
+.moderation-note {
+  font-family: var(--font-text);
+  font-size: var(--fs-eyebrow);
+  color: var(--brass);
+  margin: var(--sp-4) 0;
+}
+.sources-box { border-top: 2px solid var(--ink); padding-top: var(--sp-12); margin: var(--sp-56) 0; }
+.sources-box h2 { margin: 0 0 var(--sp-12); font-family: var(--font-text); font-size: 0.6875rem; text-transform: uppercase; letter-spacing: .13em; color: var(--ink-3); font-weight: 600; }
+.sources-box ul { margin: 0; padding-left: var(--sp-20); }
+.first-badge {
+  color: var(--ink-2); font-family: var(--font-text); font-size: var(--fs-eyebrow);
+  border-bottom: 1px dotted var(--line-strong); white-space: nowrap;
+}
+/* Sinteza dialectică (E2): faptele sunt corpul articolului, deci au mărimea corpului; sursa
+   fiecărui fapt e metadată, deci mono + ton secundar, pe același rând (atribuire, nu link). */
+.dialectic { margin: var(--sp-20) 0; }
+.dialectic-h {
+  margin: var(--sp-32) 0 var(--sp-12); font-family: var(--font-text); font-size: 0.6875rem;
+  text-transform: uppercase; letter-spacing: .13em; color: var(--ink-3); font-weight: 600;
+}
+.dialectic-list { margin: 0; padding-left: var(--sp-20); }
+.dialectic-list li { font-family: var(--font-display); font-size: var(--fs-md); line-height: var(--lh-body); color: var(--ink); margin: 0 0 var(--sp-12); }
+.dialectic-single li { font-size: var(--fs-base); color: var(--ink-2); }
+.dialectic .body { font-family: var(--font-display); }
+.dialectic-src {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3);
+  overflow-wrap: anywhere;
+}
+.dialectic-diverg { border-left: 2px solid var(--line-strong); padding-left: var(--sp-12); margin: 0 0 var(--sp-12); }
+.dialectic-axis { margin: 0 0 var(--sp-4); font-weight: 700; color: var(--ink-2); font-size: var(--fs-xs); }
+.dialectic-diverg .dialectic-list li { font-size: var(--fs-base); }
+.dialectic-note { font-size: var(--fs-xs); color: var(--ink-3); margin: var(--sp-4) 0 var(--sp-12); line-height: 1.55; }
+.dialectic-silence { color: var(--ink-2); }
+.source-role {
+  color: var(--ink-3); font-family: var(--font-text); font-size: var(--fs-eyebrow);
+  border-bottom: 1px dotted var(--line-strong);
+}
+.source-roles-note { margin: var(--sp-12) 0 0; font-size: var(--fs-xs); color: var(--ink-3); line-height: 1.55; }
+.article-accountability {
+  margin: var(--sp-56) 0 0; padding-top: var(--sp-20); border-top: 1px solid var(--line);
+  color: var(--ink-3); font-size: 0.78125rem; line-height: 1.6;
+}
+.article-accountability h2 {
+  margin: 0 0 var(--sp-8); color: var(--ink-2); font-family: var(--font-text);
+  font-size: 0.6875rem; text-transform: uppercase; letter-spacing: .13em; font-weight: 600;
+}
+.article-accountability p { margin: var(--sp-8) 0; }
+.article-accountability a { text-decoration: underline; }
+.article-updated { color: var(--ink-2); }
+.btn-source {
+  display: inline-block; margin-top: var(--sp-20); padding: var(--sp-12) var(--sp-20);
+  background: var(--ink); color: var(--paper); font-family: var(--font-text); font-weight: 700;
+  font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 1px;
+}
+.btn-source:hover { background: var(--navy); color: var(--paper); }
+
+/* ------------------------------------------------------- Pagini statice --- */
+.static-page { max-width: var(--measure); margin: 0 auto; }
+.static-page h1, .static-page h2, .static-page h3 { font-family: var(--font-display); color: var(--ink); }
+.static-page a { text-decoration: underline; }
+
+/* ---------------------------------------------------------- Newsletter --- */
+.newsletter { border-top: 4px solid var(--brass); background: var(--paper-2); border-bottom: 1px solid var(--line); padding: var(--sp-32); margin-top: var(--sp-56); }
+.newsletter .section-title { margin-top: 0; border-bottom: 0; }
+.newsletter code { font-family: var(--font-text); color: var(--brass-deep); font-size: var(--fs-xs); }
+
+/* -------------------------------------------------------------- Footer --- */
+/* Footer pe caramizi, nu pe un rand de 13 linkuri in majuscule: numele sta in stanga,
+   linkurile se grupeaza pe intrebari (despre / legal / transparenta). Fara chenare —
+   o suprafata afundata si o linie de regula sus sunt destul. */
+.site-footer {
+  margin-top: var(--sp-88);
+  border-top: 1px solid var(--line-strong);
+  background: var(--sunk);
+  color: var(--ink-3); font-size: var(--fs-xs);
+}
+.site-footer-in {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: var(--sp-56) var(--sp-32) var(--sp-32);
+  display: grid; grid-template-columns: 1.7fr repeat(3, 1fr); gap: var(--sp-32);
+}
+.foot-logo {
+  display: block; font-family: var(--font-display); font-size: 1.5rem; font-weight: 600;
+  color: var(--ink); line-height: 1; margin-bottom: var(--sp-8); letter-spacing: -.015em;
+}
+.foot-logo b { color: var(--brass); font-weight: 600; }
+.foot-tagline {
+  margin: 0 0 var(--sp-8); font-size: var(--fs-eyebrow); font-weight: 600;
+  text-transform: uppercase; letter-spacing: .13em; color: var(--ink-3);
+}
+.foot-note { margin: 0; max-width: 34ch; font-size: 0.78125rem; color: var(--ink-3); line-height: 1.55; }
+.foot-note a { text-decoration: underline; text-underline-offset: 2px; }
+.foot-h {
+  margin: 0 0 var(--sp-12); font-size: 0.6875rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .13em; color: var(--ink-3);
+}
+.foot-col a { display: block; padding: 3px 0; font-size: 0.8125rem; color: var(--ink-2); }
+.foot-col a:hover { color: var(--navy); }
+.foot-base {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: var(--sp-20) var(--sp-32) var(--sp-32);
+  display: flex; flex-wrap: wrap; gap: var(--sp-12) var(--sp-20);
+  align-items: center; justify-content: space-between;
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-eyebrow); color: var(--ink-3);
+}
+.empty { text-align: center; color: var(--ink-3); padding: var(--sp-88) var(--sp-20); }
+
+/* ---------------------------------------------------------- Responsive --- */
+@media (max-width: 900px) {
+  .site-footer-in { grid-template-columns: 1fr 1fr; gap: var(--sp-20) var(--sp-32); }
+  .foot-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .site-footer-in { grid-template-columns: 1fr; }
+}
+@media (max-width: 1000px) {
+  .lead-feature { grid-template-columns: 1fr; gap: var(--sp-20); }
+  .lead-feature .lead-aside { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-top: var(--sp-20); flex-direction: row; flex-wrap: wrap; gap: var(--sp-32); }
+  .grid { column-gap: var(--sp-32); }
+}
+@media (max-width: 640px) {
+  .lead-feature { padding: var(--sp-20); }
+  .lead-feature h2.lead-title { font-size: var(--fs-lg); margin-bottom: var(--sp-12); }
+  main { padding: var(--sp-20) var(--sp-20); }
+  .dateline { padding: var(--sp-8) var(--sp-20); }
+  .day-numbers { display: none; }   /* mobil: primul ecran ramane al stirilor */
+  .reader-briefing { align-items: flex-start; flex-direction: column; }
+  .subnav-more-list { right: 0; left: auto; min-width: min(220px, calc(100vw - 2 * var(--sp-20))); }
+  /* Antet compact (faza 4, adaptat la header-ul actual din base.html): logo mai mic si
+     descriptor ascuns — pe telefon el ocupa un rand intreg doar ca sa repete tagline-ul;
+     nav-ul cedeaza si el spatiu prin gap redus. */
+  .site-header { padding: var(--sp-8) var(--sp-20); gap: var(--sp-12); }
+  .brand .logo { font-size: 1.625rem; }
+  .brand-descriptor { display: none; }
+  .lead-feature { padding: var(--sp-20); }
+  .lead-feature h2.lead-title { font-size: var(--fs-xl); }
+  .section-title { font-size: var(--fs-lg); }
+  .article h1 { font-size: var(--fs-xl); }
+}
+/* View Transitions: cross-page navigation fara flash alb (Chrome 111+, Safari 18.2+).
+   root = tot documentul; old page fades out, new page fades in inloc de flicker brut. */
+@view-transition { navigation: auto; }
+/* ---- Prima pagina: mini-harta pulsului + bara de progres la citire ---- */
+.puls { margin-top: var(--sp-56); }
+.puls-layout {
+  display: grid; grid-template-columns: minmax(0, 1.618fr) minmax(260px, 1fr);
+  gap: var(--sp-32); align-items: end; max-width: var(--measure);
+}
+.puls-map { display: block; }
+.puls-map svg { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 704; }
+/* Aceeasi rampa ca harta mare (`static/harta-stiri/harta-stiri.css`, --map-h0..h4):
+   sistemul vizual al stirilor trebuie sa fie UNUL, nu patru (diagnostic 4 oct 2026).
+   Valorile sunt copiate deliberat (pagina hărții e standalone si nu incarca foaia
+   site-ului), iar `tests/test_mini_harta.py` pica la prima divergență.
+   Din faza 6 a rebrandingului (2026-11-07) blocul sta AICI, nu mai intr-un faza2.css
+   incarcat separat: cele doua fisiere „delta" erau o impachetare de cache din 2 octombrie. */
+.puls-map path { stroke: var(--paper); stroke-width: 1.2; transition: fill .2s ease, stroke .2s ease; }
+/* Aceeași rampă ca harta mare (static/harta-stiri/harta-stiri.css, --map-h0..h4), acum
+   construită pe alama brandului: h4 = --brass (#a8823a), h3/h2/h1 spălări succesive,
+   h0 gri neutru. Treptele de lumină sunt cele vechi (ΔL* 8,4 / 8,3 / 11,6), deci
+   contrastul textului rămâne 12,1 / 9,6 / 7,4 / 5,0:1. */
+.puls-map path.h0 { fill: #eaecf0; }
+.puls-map path.h1 { fill: #e0d3ba; }
+.puls-map path.h2 { fill: #cfbb93; }
+.puls-map path.h3 { fill: #bfa36d; }
+.puls-map path.h4 { fill: #a8823a; }
+/* Semnalul de link NU mai schimba umplerea: la hover, județele fara stiri deveneau aurii,
+   adica harta spunea pentru o clipa „aici sunt stiri" (o scara care minte la hover). */
+.puls-map:hover path { stroke: var(--brass-deep); stroke-width: 1.6; }
+.puls-caption {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow);
+  color: var(--ink-2); line-height: 1.6; margin: 0;
+}
+.puls-caption a { text-decoration: underline; }
+@media (max-width: 1000px) { .puls-layout { grid-template-columns: 1fr; align-items: start; } }
+
+.progress { display: none; }
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .progress {
+      display: block; position: fixed; top: 0; left: 0; z-index: 30;
+      width: 100%; height: 3px; background: var(--brass);
+      transform-origin: 0 50%; transform: scaleX(0);
+      animation: citire linear both; animation-timeline: scroll(root);
+    }
+    @keyframes citire { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  }
+}
+
+/* ------------------------------------------------- Dark mode --- */
+[data-theme="dark"] {
+  --paper:       #0f1115;
+  --paper-2:     #161a20;
+  --ink:         #e9e6df;
+  --ink-2:       #a8afba;
+  --ink-3:       #8b93a0;   /* 4.7:1 pe --paper dark */
+  --line:        #23282f;
+  --line-strong: #333a43;
+  --brass:       #c8a458;
+  --brass-deep:  #d3b26a;   /* alama se aprinde pe intunecat (kicker, logo) */
+  --sunk:        #1b1a17;
+  --navy:        #a9c7e9;   /* linkurile: navy-ul de lumina nu se citeste pe intunecat */
+  --live:        #e2796b;
+  --ok:          #6fbf8e;   /* 8,57:1 pe --paper dark */
+  --warn:        #d9ad5a;   /* 9,07:1 pe --paper dark */
+  --ink-fixed:   #14161a;
+  --danger:      #e0574a;   /* 5.08:1 pe --paper dark */
+}
+[data-theme="dark"] .lead-feature { background: var(--paper-2); }
+[data-theme="dark"] .card-media { background: var(--line); }
+[data-theme="dark"] .site-header,
+[data-theme="dark"] .newsletter { background: var(--paper-2); }
+[data-theme="dark"] .notice { background: var(--sunk); }
+/* Arta desenata in pagina se stinge la fel ca o fotografie: pe tema intunecata un card cu
+   fond deschis la 100% ar stralui langa unul cu poza deja atenuata. */
+[data-theme="dark"] img, [data-theme="dark"] .art { opacity: .92; }
+
+/* ---- instalarea aplicatiei (PWA) ------------------------------------------------
+   Buton obisnuit printre uneltele de citire din footer (8.11.2026), nu banda fixa peste
+   text: serviciu la chemare, nu prin impingere. In antet producea CLS 0.272 (masurat
+   2026-08-02); la coada documentului nu muta nimic din ce e deja pictat.
+   Obligatoriu: regula de mai jos tine atributul `hidden`, ca butonul sa apara doar celor
+   carora browserul le poate oferi instalarea. */
+.izz-install { display: contents; }
+.izz-install[hidden] { display: none; }
+
+/* ---- alerte de ultima ora (Web Push) --------------------------------------------
+   Blocul sta ULTIMUL in footer din acelasi motiv pentru care butonul de instalare e fix:
+   isi schimba dimensiunea la coada documentului, deci nu poate misca nimic din ce s-a
+   pictat deja. */
+.izz-alerte {
+  max-width: var(--maxw); margin: 0 auto; padding: var(--sp-12) var(--sp-32) 0;
+  font-family: var(--font-text); font-size: var(--fs-xs);
+}
+.izz-alerte[hidden] { display: none; }
+.izz-alerte-btn {
+  font-family: inherit; font-size: inherit; cursor: pointer;
+  background: none; color: var(--ink-2);
+  border: 1px solid var(--line-strong); border-radius: 2px; padding: var(--sp-4) var(--sp-8);
+}
+.izz-alerte-btn:hover { border-color: var(--brass); color: var(--ink); }
+.izz-alerte-panou {
+  margin-top: var(--sp-8); padding: var(--sp-12); max-width: var(--measure);
+  background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.izz-alerte-panou[hidden] { display: none; }
+.izz-alerte-text { margin: 0 0 var(--sp-8); font-family: var(--font-text); color: var(--ink-2); }
+.izz-alerte-actiune {
+  font-family: var(--font-text); font-size: var(--fs-xs); font-weight: 700; cursor: pointer;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--line-strong); border-radius: 2px;
+  padding: var(--sp-4) var(--sp-12); margin: 0 var(--sp-8) 0 0;
+}
+.izz-alerte-actiune:hover { border-color: var(--brass); }
+.izz-alerte-actiune[hidden] { display: none; }
+.izz-alerte-stare { margin: var(--sp-8) 0 0; color: var(--ink-3); }
+.izz-alerte-stare:empty { display: none; }
+
+.theme-toggle {
+  background: none; border: 1px solid var(--line-strong); border-radius: 50%;
+  width: 32px; height: 32px; cursor: pointer; font-size: 1rem; line-height: 1;
+  color: var(--ink-2); display: flex; align-items: center; justify-content: center;
+  transition: background .15s, color .15s;
+}
+.theme-toggle:hover { background: var(--navy); color: var(--paper); border-color: var(--navy); }
+/* Glifa arata ACTIUNEA, nu starea curenta: pe tema luminoasa oferi intunericul, pe cea
+   intunecata oferi lumina. Din CSS, nu din JS: theme.js ruleaza in <head>, dar isi poate
+   atinge butonul abia la DOMContentLoaded -- un vizitator pe dark ar vedea intai ☾ si apoi ☀.
+   \FE0E = variation selector "text", altfel Chrome pe Windows deseneaza ☀ ca emoji color. */
+.theme-toggle::before { content: "\263E"; }
+[data-theme="dark"] .theme-toggle::before { content: "\2600\FE0E"; }
+
+/* ------------------------------------------------- Skeleton loader --- */
+@keyframes skeleton-pulse {
+  0%, 100% { opacity: .4; }
+  50% { opacity: .7; }
+}
+/* `.art` = arta desenata in pagina: e deja pictata, deci NU e un placeholder de asteptat.
+   Fara exceptia asta, pulsul de skeleton ar rula la infinit peste fiecare card. */
+.card-media:not(:has(img[src], .art))::before,
+.card-media:has(img:not([src]), img[src=""])::before {
+  content: "";
+  display: block; width: 100%; height: 100%;
+  background: var(--line);
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+  border-radius: var(--radius);
+}
+
+/* ------------------------------------------------- Back to top --- */
+.back-to-top {
+  position: fixed; bottom: var(--sp-20); left: var(--sp-20); z-index: 99;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--paper-2); border: 1px solid var(--line-strong);
+  color: var(--ink-2); font-size: 1.2rem; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  display: none; align-items: center; justify-content: center;
+  transition: background .15s, color .15s, opacity .2s;
+}
+.back-to-top.visible { display: flex; }
+.back-to-top:hover { background: var(--navy); color: var(--paper); border-color: var(--navy); }
+
+/* ------------------------------------------------- Timp citire --- */
+.reading-time {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow);
+  color: var(--ink-3); margin-left: var(--sp-8);
+}
+
+/* ------------------------------------------------- Breadcrumbs --- */
+.breadcrumbs {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow);
+  color: var(--ink-3); margin-bottom: var(--sp-12);
+  display: flex; flex-wrap: wrap; gap: var(--sp-4); align-items: center;
+}
+.breadcrumbs a { color: var(--ink-3); text-decoration: underline; }
+.breadcrumbs a:hover { color: var(--navy); }
+/* --line-strong e un token de HAIRLINE; folosit ca text dadea 1.5:1 (WCAG cere 4.5:1).
+   --ink-3 e tokenul de meta discret, deja calibrat pentru text. Gasit ruland pa11y pe
+   /ghiduri/ — auditul standard atinge doar home si un articol, deci breadcrumbs de aici
+   n-au fost masurate niciodata. */
+.breadcrumbs .sep { color: var(--ink-3); user-select: none; }
+
+/* ------------------------------------------------- Paginare --- */
+.pagination {
+  display: flex; flex-wrap: wrap; gap: var(--sp-8); justify-content: center; margin-top: var(--sp-32);
+  font-family: var(--font-text); font-size: var(--fs-xs);
+}
+.pagination a, .pagination span {
+  padding: var(--sp-8) var(--sp-12); border: 1px solid var(--line-strong);
+  border-radius: var(--radius); color: var(--ink-2); text-decoration: none;
+  min-width: 36px; text-align: center;
+}
+.pagination a:hover { background: var(--navy); color: var(--paper); border-color: var(--navy); }
+.pagination .current { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.pagination .disabled { opacity: .4; pointer-events: none; }
+/* saltul din numerotare („…") nu e o tinta, deci nici chenar de tinta */
+.pagination .gap { border-color: transparent; min-width: 0; padding-left: 0; padding-right: 0; }
+
+/* --------------------------------- Miscare la scroll (faza 6, PR #297 ca sursa) --- */
+/* Scroll-driven, totul in @supports: browserul fara animation-timeline nu vede nicio
+   animatie si prinde pagina exact ca inainte; peste asta, garda prefers-reduced-motion.
+   Doar transform, FARA opacity si FARA JS: zero layout shift, zero bucla de rAF, iar
+   cerneala nu dispare niciodata in cursul animatiei (Lighthouse color-contrast pe
+   carduri, masurat 2026-09-06). Cardurile intra in pagina la derulare, in stil de ziar
+   care se aseaza, nu de instrument. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .card, .lead-feature {
+      animation: intra-in-pagina ease-out both; animation-timeline: view();
+      animation-range: entry 0% entry 50%;
+    }
+    /* Bara .progress din PR nu are element in sabloanele actuale (Faza 5, necuperata)
+       si a fost sarita; keyframes-ul e al doilea pas al aceleiasi reguli, nu regula noua. */
+    @keyframes intra-in-pagina {
+      from { transform: translateY(14px); }
+      to { transform: none; }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } .card-media:not(:has(img[src], .art))::before, .card-media:has(img:not([src]), img[src=""])::before { animation: none !important; } }
+
+.topics a, .share a, .follow a, .page-intro a, .summary a { text-decoration: underline; }
+
+/* ---- subiecte (graful cunoasterii v1) ---- */
+.topics { font-size: var(--fs-eyebrow); color: var(--ink-3); font-family: var(--font-text); margin: var(--sp-12) 0 0; }
+.share { font-size: var(--fs-eyebrow); color: var(--ink-3); font-family: var(--font-text); margin: var(--sp-12) 0 0; }
+.topics a, .share a, .follow a { display: inline-block; padding: 6px 4px; margin: -4px -2px; }
+.follow { font-size: var(--fs-xs); font-family: var(--font-text); margin: 0 0 var(--sp-20); }
+
+/* ---- /surse/ : originalitate + marcaj "primul" ---- */
+.first-badge {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow); font-weight: 700;
+  color: var(--brass-deep); text-transform: uppercase; letter-spacing: 1px;
+}
+.page-intro { color: var(--ink-2); max-width: var(--measure); }
+.table-wrap { overflow-x: auto; }
+.stats-table { border-collapse: collapse; width: 100%; max-width: var(--measure); font-size: var(--fs-xs); }
+.stats-table th, .stats-table td { text-align: left; padding: var(--sp-8) var(--sp-12); border-bottom: 1px solid var(--line); }
+.stats-table th { font-family: var(--font-text); font-size: var(--fs-eyebrow); text-transform: uppercase; letter-spacing: 1px; color: var(--ink-3); border-bottom: 2px solid var(--ink); }
+
+/* Catalog de surse (/surse/): un grup pliabil per categorie din config.CATEGORIES, ca 189
+   randuri sa nu fie o lista plata neutilizabila (mai ales pe mobil, unde "local" are >100). */
+.source-groups { display: flex; flex-direction: column; gap: var(--sp-12); margin-top: var(--sp-32); max-width: var(--measure); }
+.source-group { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.source-group summary {
+  padding: var(--sp-12) var(--sp-20); cursor: pointer; font-weight: 700;
+  font-family: var(--font-display); font-size: var(--fs-md); color: var(--ink);
+  background: var(--paper-2); user-select: none;
+}
+.source-group summary:hover { color: var(--navy); }
+.source-group[open] summary { border-bottom: 1px solid var(--line); color: var(--navy); }
+.source-group-count { font-family: var(--font-text); font-size: var(--fs-eyebrow); font-weight: 400; color: var(--ink-3); margin-left: var(--sp-8); }
+.source-group-body { padding: var(--sp-12) var(--sp-20) var(--sp-20); }
+.source-group-body .table-wrap { margin-bottom: var(--sp-8); }
+.source-list-label { font-family: var(--font-text); font-size: var(--fs-eyebrow); text-transform: uppercase; letter-spacing: 1.5px; color: var(--ink-3); margin: var(--sp-20) 0 var(--sp-8); font-weight: 700; }
+.source-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--sp-4) var(--sp-20); }
+.source-list li { font-size: var(--fs-xs); }
+.source-list a { display: inline-block; padding: var(--sp-4) 2px; text-decoration: underline; }
+.source-publisher { display: block; color: var(--ink-3); font-family: var(--font-text); font-size: var(--fs-eyebrow); line-height: 1.45; margin-top: 2px; }
+.source-publisher-inline { color: var(--ink-3); font-family: var(--font-text); font-size: var(--fs-eyebrow); }
+
+/* /surse/ — arbore regiune istorica > judet pentru sursele institutionale (owner 2026-08-02).
+   Nivel imbricat: fara chenar propriu, doar o linie-ghid la stanga, ca ierarhia sa se
+   citeasca fara sa concureze vizual cu grupa de categorie care il contine. */
+.source-region { margin-top: var(--sp-12); }
+.source-region summary {
+  cursor: pointer; font-family: var(--font-text); font-size: var(--fs-eyebrow);
+  text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700;
+  color: var(--ink-2); padding: var(--sp-8) 0;
+}
+.source-region summary:hover { color: var(--navy); }
+.source-region[open] summary { color: var(--navy); }
+.source-county { border-left: 2px solid var(--line); padding-left: var(--sp-12); margin: var(--sp-12) 0 var(--sp-20); }
+.source-county-name { font-size: var(--fs-xs); font-weight: 700; color: var(--ink-2); margin: 0 0 var(--sp-8); }
+
+/* Harta judetelor pe /surse/ — bara pusa de owner cand a fost amanata: SVG STATIC, linkuri
+   text inauntru, ZERO JS, fara layout shift. `aspect-ratio` rezerva inaltimea inainte ca
+   SVG-ul sa fie parsat, deci nu misca nimic sub el (home Perf e tinut de CLS, §13). */
+.harta-judete { margin: var(--sp-32) 0 0; max-width: var(--measure); }
+.harta-judete svg { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 704; }
+.harta-judete figcaption {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3);
+  margin-top: var(--sp-8); line-height: 1.5;
+}
+/* Judet cu surse: umplut, cu contur de pagina ca sa se citeasca granita. */
+.harta-jud path { fill: var(--sunk); stroke: var(--paper); stroke-width: 1.5; }
+.harta-jud:hover path, .harta-jud:focus path { fill: var(--brass-deep); }
+/* Focus vizibil pe tastatura: conturul standard nu se vede pe forme SVG neregulate. */
+.harta-jud:focus { outline: none; }
+.harta-jud:focus-visible path { stroke: var(--ink); stroke-width: 3; }
+/* Judet fara surse: desenat, ca tara sa fie intreaga, dar inert — fara link mort. */
+.harta-jud-gol { fill: var(--line); stroke: var(--paper); stroke-width: 1.5; }
+
+/* =====================================================================
+   ARTA GENERATIVA, DESENATA IN PAGINA (2026-09-09, Workers Free)
+
+   Pana acum aceleasi patru compozitii erau capturate cu Chromium in Actions si servite ca
+   `art.jpg` / `art.webp` / `art-card.webp` — pana la trei fisiere si trei cereri per articol,
+   pentru tipografie si geometrie. Pe planul gratuit Cloudflare (20.000 de fisiere pe versiune
+   de Worker) imaginile consumau singure 65% din plafon si limitau arhiva la ~9 zile.
+
+   Sistemul de coordonate e cel al rasterului: 960x504. Containerul e `container-type:
+   inline-size`, deci 100cqw = latimea artei, iar 1px din desenul original = 1/9.6 cqw.
+   Asa compozitia scaleaza identic pe card (360px), pe hero (430px) si pe articol (729px),
+   fara sa se rescrie nicio pozitie.
+
+   Paleta e FIXA in ambele teme, ca la o imagine: arta e un artefact tiparit, nu o suprafata
+   de interfata. De-aia culorile stau aici, in variabile, si nu in template (§8).
+   ===================================================================== */
+:root {
+  /* perechile (accent, fond) din generator/htmlart.py `_PALETE`, in aceeasi ordine */
+  --art-a0: #173a5e; --art-b0: #f7f1e6;   /* navy pe hartie calda */
+  --art-a1: #14161a; --art-b1: #fbfaf7;   /* cerneala pe hartie */
+  --art-a2: #39443a; --art-b2: #f2f4ee;   /* masliniu */
+  --art-a3: #453a31; --art-b3: #faf5ef;   /* pamant ars */
+  --art-a4: #2f3d4a; --art-b4: #f1f3f6;   /* ardezie */
+  --art-a5: #463043; --art-b5: #f8f2f5;   /* prun */
+  --art-gold: #a8823a;   /* NU se inverseaza pe dark: e alama tiparita, ca --ink-fixed */
+  /* stirile locale/judetene (`.art--geo`); aceleasi valori ca GEO_* din generator/htmlart.py */
+  --art-geo-ink: #14161a; --art-geo-bg: #fbfaf7;
+  --art-geo-aur: #c8a458;   /* alama pentru forma locului (era aur luminos #dcb84e) */
+  --art-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+}
+.art--p0 { --art-acc: var(--art-a0); --art-bg: var(--art-b0); }
+.art--p1 { --art-acc: var(--art-a1); --art-bg: var(--art-b1); }
+.art--p2 { --art-acc: var(--art-a2); --art-bg: var(--art-b2); }
+.art--p3 { --art-acc: var(--art-a3); --art-bg: var(--art-b3); }
+.art--p4 { --art-acc: var(--art-a4); --art-bg: var(--art-b4); }
+.art--p5 { --art-acc: var(--art-a5); --art-bg: var(--art-b5); }
+
+.art {
+  container-type: inline-size;
+  position: relative; width: 100%; aspect-ratio: 960 / 504; overflow: hidden;
+  background: var(--art-bg); color: var(--art-acc);
+  font-family: var(--font-display); font-weight: 600; line-height: 1;
+  text-transform: uppercase; user-select: none;
+}
+.art p, .art div, .art span { margin: 0; }
+.art-grain {
+  position: absolute; inset: 0; background-image: var(--art-grain);
+  opacity: .05; mix-blend-mode: multiply; pointer-events: none;
+}
+/* Eticheta: o singura marime tipografica pe tot fisierul, pe patru trepte de lungime.
+   Pragurile de mai jos au fost calibrate 2026-10-01 pe metricile REALE ale Playfair 800
+   (notes/sonda_latime_etichete_2026-10-01.py): cel mai lat cuvant REAL al fiecarei trepte
+   trebuie sa incapa pe un singur rand in coloana fiecarei compozitii. Inainte treptele
+   veneau din tabelele raster `_et_px` (1/.8/.65/.5 peste 8/13/18 litere), calibrate pe
+   o geometrie in care fontul nu fusese masurat: cuvintele intregi de 9+ litere nu
+   incapeau si `overflow-wrap: anywhere` le taia prin mijloc (ex. „DÂMBOVIȚ / A” pe
+   /judetean/). `overflow-wrap` ramane ca plasa de siguranta pentru un cuvant mai lung
+   decat orice exista azi in gazetteer.
+
+   DIN 2026-11-07 (rebranding, directia A) eticheta se deseneaza cu Newsreader, care e cu
+   13-30% mai INGUSTA decat Playfair la acelasi corp. Pragurile vechi rămân valide ca
+   limita de SUS (nimic nu se mai taie), dar textele arata mai mici in acelasi chenar;
+   recablarea fina se face in faza 5 (arta v2), cand se remasoara pe Newsreader.
+    */
+.art--t0 { --art-et-k: 1; }
+.art--t1 { --art-et-k: .77; }
+.art--t2 { --art-et-k: .6; }
+.art--t3 { --art-et-k: .5; }
+/* arc si banda au coloana mai ingusta (sigiliul, respectiv banda inchisa), deci coboara
+   toata scara; editorial si inversat folosesc valorile de deasupra. */
+.art--arc.art--t0 { --art-et-k: .87; }
+.art--arc.art--t1 { --art-et-k: .67; }
+.art--arc.art--t2 { --art-et-k: .54; }
+.art--arc.art--t3 { --art-et-k: .44; }
+.art--banda.art--t0 { --art-et-k: .87; }
+.art--banda.art--t1 { --art-et-k: .66; }
+.art--banda.art--t2 { --art-et-k: .52; }
+.art--banda.art--t3 { --art-et-k: .40; }
+.art-label {
+  font-size: var(--fs-lg);                                  /* cadere fara `cqw` */
+  font-size: calc(var(--art-et-base) * var(--art-et-k));
+  letter-spacing: .21cqw; line-height: 1.05;
+  overflow-wrap: normal; word-break: keep-all; hyphens: none;
+}
+.art-brand, .art-when, .art-foot, .art-sub, .art-num-wk, .art-num-luna {
+  font-size: 1.35cqw; letter-spacing: .31cqw; opacity: .5;
+}
+.art-tick { display: block; background: var(--art-gold); height: .31cqw; width: 6.7cqw; }
+.art-body {
+  position: absolute; display: flex; flex-direction: column; justify-content: center;
+  z-index: 2;
+}
+.art-subrow { display: flex; align-items: center; gap: 1.46cqw; margin-top: 1.9cqw; }
+.art-subrow .art-sub { font-size: 1.87cqw; letter-spacing: .42cqw; opacity: .55; }
+
+/* -- editorial: bara de sus cu data, tipografie mare pe centru, filet dublu -- */
+.art--editorial { --art-et-base: 13.33cqw; }
+.art--editorial .art-head, .art--editorial .art-foot {
+  position: absolute; left: 5.83cqw; right: 5.83cqw;
+  display: flex; justify-content: space-between; align-items: baseline;
+}
+.art--editorial .art-head { top: 3.13cqw; }
+.art--editorial .art-head .art-brand { opacity: .65; font-size: 1.56cqw; }
+.art--editorial .art-foot { bottom: 3.54cqw; font-size: 1.15cqw; }
+.art--editorial .art-rule {
+  position: absolute; left: 5.83cqw; right: 5.83cqw; top: 7.08cqw;
+  height: .31cqw; background: var(--art-gold);
+}
+/* Coloanele .art-body, latite 2026-10-01 la calibrarea treptelor (vezi nota de la
+   .art-label): fiecare da cuvintelor intregi locul masurat, fara sa invada elementele
+   de alaturi (inelul opacity .1 la editorial, sigiliul de la 62.1cqw la arc,
+   chenarul auriu al benzii de 31.25cqw, cifra zilei de la ~67cqw la inversat). */
+.art--editorial .art-body { left: 5.83cqw; top: 9.58cqw; bottom: 10cqw; max-width: 84cqw; }
+.art--editorial .art-ring, .art--editorial .art-blob {
+  position: absolute; border-radius: 50%;
+}
+.art--editorial .art-ring {
+  right: -15.6cqw; bottom: -19.8cqw; width: 44.8cqw; height: 44.8cqw;
+  border: .21cqw solid var(--art-acc); opacity: .1;
+}
+.art--editorial .art-blob {
+  right: -6.25cqw; bottom: -27.1cqw; width: 31.25cqw; height: 31.25cqw;
+  background: var(--art-acc); opacity: .05;
+}
+
+/* -- inversat: fond inchis, cifra zilei uriasa in aur (contrastul maxim din set) -- */
+.art--inversat {
+  --art-et-base: 8.75cqw;
+  background: var(--art-acc); color: var(--art-bg);
+}
+.art--inversat .art-frame {
+  position: absolute; inset: 1.87cqw; border: .21cqw solid var(--art-gold); opacity: .5;
+}
+.art--inversat .art-body { left: 6.67cqw; top: 0; bottom: 0; max-width: 56cqw; }
+.art--inversat .art-body .art-tick { width: 19.8cqw; margin-top: 2.29cqw; }
+.art--inversat .art-body .art-sub { font-size: 1.87cqw; margin-top: 1.67cqw; opacity: .55; }
+.art--inversat .art-diamond {
+  position: absolute; left: -9.4cqw; top: 50%; width: 39.6cqw; height: 39.6cqw;
+  transform: translateY(-50%) rotate(45deg);
+  border: .1cqw solid var(--art-bg); opacity: .14;
+}
+.art--inversat .art-num {
+  position: absolute; right: 5.83cqw; bottom: 3.54cqw;
+  display: flex; flex-direction: column; align-items: flex-end; line-height: 1;
+}
+.art--inversat .art-num-wk { font-size: 1.67cqw; opacity: .6; }
+.art--inversat .art-num-zi { font-size: 24.2cqw; color: var(--art-gold); line-height: .92; }
+.art--inversat .art-num-luna { font-size: 2.08cqw; letter-spacing: .73cqw; opacity: .85; }
+.art--inversat .art-brand--jos { left: 6.67cqw; bottom: 4.17cqw; }
+
+/* -- banda: banda inchisa la stanga, categoria-fantoma si data in dreapta -- */
+.art--banda { --art-et-base: 4.375cqw; }
+.art--banda .art-band {
+  position: absolute; left: 0; top: 0; bottom: 0; width: 31.25cqw;
+  background: var(--art-acc); border-right: .31cqw solid var(--art-gold);
+}
+.art--banda .art-body {
+  left: 4.17cqw; top: 5.83cqw; bottom: 11.5cqw; max-width: 25.4cqw; color: var(--art-bg);
+}
+.art--banda > .art-tick { position: absolute; left: 4.17cqw; top: 50%; width: 19.8cqw; height: .21cqw; }
+.art--banda .art-when {
+  position: absolute; left: 4.17cqw; bottom: 3.96cqw;
+  font-size: 1.46cqw; line-height: 1.6; opacity: .7; color: var(--art-bg);
+}
+.art--banda .art-num {
+  position: absolute; right: 6.67cqw; top: 5.83cqw;
+  display: flex; flex-direction: column; align-items: flex-end;
+}
+.art--banda .art-num-zi { font-size: 7.5cqw; letter-spacing: .21cqw; }
+.art--banda .art-num-luna { font-size: 1.77cqw; margin-top: .83cqw; }
+.art--banda .art-num .art-tick { margin-top: 1.46cqw; }
+.art--banda .art-brand--jos { right: 2.5cqw; bottom: 3.54cqw; opacity: .6; }
+
+/* -- arc: sigiliul, cerc dublu auriu cu cifra zilei -- */
+.art--arc { --art-et-base: 9.58cqw; }
+.art--arc .art-rule {
+  position: absolute; left: 5.83cqw; top: 5.83cqw;
+  width: 12.5cqw; height: .31cqw; background: var(--art-gold);
+}
+.art--arc .art-body { left: 5.83cqw; top: 10cqw; bottom: 6.67cqw; max-width: 54cqw; }
+.art--arc .art-hairline {
+  position: absolute; left: 56.25cqw; top: 50%; width: 5.83cqw; height: .1cqw;
+  background: var(--art-acc); opacity: .2;
+}
+.art--arc .art-dot {
+  position: absolute; left: 95.6cqw; top: 50%; transform: translateY(-50%);
+  width: 1.46cqw; height: 1.46cqw; border-radius: 50%; background: var(--art-gold);
+}
+.art--arc .art-seal {
+  position: absolute; left: 62.1cqw; top: 8.75cqw; width: 35cqw; height: 35cqw;
+  border-radius: 50%; border: .21cqw solid var(--art-gold);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  line-height: 1; text-align: center;
+}
+.art--arc .art-seal::before {
+  content: ""; position: absolute; inset: 1.46cqw; border-radius: 50%;
+  border: .1cqw solid var(--art-gold); opacity: .35;
+}
+.art--arc .art-seal .art-num-zi { font-size: 10cqw; color: var(--art-acc); }
+.art--arc .art-seal .art-num-wk { font-size: 1.56cqw; letter-spacing: .52cqw; margin-top: .63cqw; }
+.art--arc .art-seal .art-num-luna { font-size: 1.35cqw; letter-spacing: .42cqw; }
+.art--arc .art-brand--jos { left: 5.83cqw; bottom: 3.54cqw; }
+
+.art-brand--jos { position: absolute; }
+
+/* -- indicator cantitativ financiar (stat callout 2.5D pe stiri economice) -- */
+.art--callout-mode {}
+.art-callout {
+  position: absolute; display: flex; align-items: center; justify-content: flex-end;
+  font-family: var(--font-display); font-weight: 700; line-height: .95; text-align: right;
+  pointer-events: none;
+}
+.art-callout-val {
+  display: inline-block; white-space: nowrap;
+  color: var(--art-gold);
+  text-shadow: 0 .4cqw 1.2cqw rgba(29, 31, 36, 0.45), 0 .1cqw .3cqw rgba(250, 232, 162, 0.55);
+}
+.art-callout--inversat {
+  right: 5.83cqw; bottom: 4.5cqw; max-width: 42cqw;
+}
+.art-callout--banda {
+  right: 6.67cqw; top: 50%; transform: translateY(-50%); max-width: 60cqw;
+}
+.art--banda .art-callout-val {
+  color: var(--art-acc);
+  text-shadow: 0 .3cqw .8cqw rgba(29, 31, 36, 0.16), 0 .1cqw .2cqw rgba(184, 134, 11, 0.35);
+}
+.art-callout--editorial {
+  right: 7.5cqw; top: 50%; transform: translateY(-50%); max-width: 38cqw;
+}
+.art-seal--callout {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+}
+.art-seal--callout .art-callout-val {
+  color: var(--art-acc);
+  text-shadow: 0 .2cqw .6cqw rgba(29, 31, 36, 0.18), 0 .1cqw .2cqw rgba(184, 134, 11, 0.4);
+}
+
+/* Trepte dimensionale cqw pentru callout — scalare proportionala fara trunchiere arbitrara */
+.art-callout--c0 .art-callout-val { font-size: 14.5cqw; }
+.art-callout--c1 .art-callout-val { font-size: 8.4cqw; }
+.art-callout--c2 .art-callout-val { font-size: 5.4cqw; letter-spacing: -.05cqw; }
+
+/* In cadrul sigiliului rotund (art-seal), spatiul e calibrat usor mai compact */
+.art-seal.art-callout--c0 .art-callout-val { font-size: 11cqw; }
+.art-seal.art-callout--c1 .art-callout-val { font-size: 6.5cqw; }
+.art-seal.art-callout--c2 .art-callout-val { font-size: 4.6cqw; }
+
+/* Cand nu avem callout pe cardurile tematice (fara data), corpul textului se extinde armonios */
+.art--inversat:not(.art--callout-mode) .art-body { max-width: 86cqw; }
+.art--arc:not(.art--callout-mode):not(.art--geo) .art-body { max-width: 86cqw; }
+/* Cu medalion portret (incepe la 65,75cqw: 100 - 6,25 - 28) corpul NU se extinde: la 86cqw
+   eticheta trecea peste fata. Latimile sunt cele calibrate inainte de extindere (inversat 56,
+   arc 54) si raman sub marginea medalionului. Dupa regula de sus: aceeasi specificitate+ordine. */
+.art--portret.art--inversat:not(.art--callout-mode) .art-body { max-width: 56cqw; }
+.art--portret.art--arc:not(.art--callout-mode):not(.art--geo) .art-body { max-width: 54cqw; }
+
+
+/* -- silueta cartografica a judetului (Natural Earth, domeniu public) si medalionul portret (PD/CC0) -- */
+.art--harta.art--editorial, .art--portret.art--editorial { --art-et-base: 9.58cqw; }
+.art--harta.art--editorial .art-body, .art--portret.art--editorial .art-body { max-width: 54cqw; }
+.art--harta.art--arc .art-seal,
+.art--harta.art--arc .art-hairline,
+.art--harta.art--arc .art-dot,
+.art--harta.art--inversat .art-num,
+.art--portret.art--arc .art-seal,
+.art--portret.art--arc .art-hairline,
+.art--portret.art--arc .art-dot,
+.art--portret.art--inversat .art-num { display: none; }
+.art-harta {
+  position: absolute; right: 4.17cqw; top: 10.8cqw; bottom: 7.5cqw; width: 34.4cqw;
+  display: flex; align-items: center; justify-content: center; pointer-events: none;
+}
+.art--banda .art-harta { right: 18cqw; width: 30cqw; }
+.art-harta svg { width: 100%; height: 100%; display: block; }
+.art-harta path {
+  fill: currentColor; fill-opacity: .16;
+  stroke: var(--art-gold); stroke-opacity: .65;
+}
+/* -- stiri locale/judetene: o singura compozitie calma (cerere proprietar 2026-10-17; auditul
+   din aceeasi zi, sect. 5.2 si 3.1). Paleta e FIXA, nu rotatia p0-p5: o lista de stiri locale nu
+   mai arata ca un colaj de afise. Fara data, fara sigiliu, fara text sub 10px. Forma locului e in
+   aur luminos: in `currentColor` iesea gri/negru, iar `#8b6918` pe suprafete mari, maroniu. -- */
+.art--geo { --art-acc: var(--art-geo-ink); --art-bg: var(--art-geo-bg); }
+.art--geo:not(.art--harta) .art-body { max-width: 84cqw; }
+.art--geo .art-subrow { margin-top: 3.2cqw; }  /* sub-linia mai mare nu mai atinge diacriticele (Ș, Ț) */
+.art--geo .art-subrow .art-sub { font-size: 3.1cqw; letter-spacing: .3cqw; opacity: .72; }
+.art--geo .art-harta {
+  filter: drop-shadow(0 6px 14px rgba(29, 31, 36, 0.16)) drop-shadow(0 1.5px 3px rgba(184, 134, 11, 0.28));
+  transition: filter .25s ease, transform .25s ease;
+}
+.card:hover .art--geo .art-harta {
+  filter: drop-shadow(0 8px 18px rgba(29, 31, 36, 0.22)) drop-shadow(0 2px 5px rgba(201, 162, 39, 0.38));
+  transform: translateY(-1px);
+}
+.art--geo .art-harta svg { overflow: visible; }
+.art:not(.art--geo) .art-harta-soclu { display: none; }
+.art--geo .art-harta path {
+  fill: var(--art-geo-aur); fill-opacity: 1;
+  stroke: var(--art-gold); stroke-opacity: 1;
+}
+.art--geo .art-harta .art-harta-soclu {
+  fill: #9b7825; fill-opacity: .92;
+  stroke: #7a5e18; stroke-opacity: .8;
+}
+.art--geo .art-harta .art-harta-fata {
+  fill: url(#art-gold-grad, var(--art-geo-aur));
+  stroke: #f7df8b; stroke-opacity: .95;
+}
+.art-portret-wrap {
+  position: absolute; right: 6.25cqw; top: 50%; transform: translateY(-50%);
+  width: 28cqw; height: 28cqw; border-radius: 50%;
+  border: .26cqw solid var(--art-gold);
+  box-shadow: 0 0 0 .6cqw color-mix(in srgb, var(--art-gold) 18%, transparent);
+  overflow: hidden; background: var(--art-bg); z-index: 1;
+}
+.art--banda .art-portret-wrap { right: 22cqw; width: 25cqw; height: 25cqw; }
+.art-portret {
+  width: 100%; height: 100%; object-fit: cover; object-position: center 20%;
+  display: block; filter: contrast(1.04) saturate(.92);
+}
+/* Decupaj pe FATA (tools/incadrare_portrete.py): imaginea e asezata in medalion exact cat sa
+   cuprinda capul si umerii, oricum ar fi fotografia sursa (oficiala, de meci, in picioare).
+   Selectorul are doua clase ca sa bata `.card-media img` (width/height 100%), altfel
+   decupajul ar fi intins inapoi pe tot medalionul. `center 20%` de mai sus ramane doar
+   pentru portretele fara fata detectata (harti, cladiri). */
+.art-portret-wrap .art-portret--fata {
+  position: absolute; left: var(--px); top: var(--py);
+  width: var(--pw); height: auto; max-width: none; object-fit: fill;
+}
+
+/* -- arta generativa 3D procedurala (inspirata din The Verge / The New Stack / Unsplash 3D) -- */
+.art-scena-3d {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 1; overflow: hidden;
+  opacity: .46;
+  transition: opacity .3s ease, transform .35s ease;
+}
+.card:hover .art-scena-3d {
+  opacity: .78;
+  transform: scale(1.02);
+}
+.art-scena-3d svg {
+  width: 100%; height: 100%; display: block;
+}
+.art--inversat .art-scena-3d {
+  opacity: .62;
+}
+.card:hover .art--inversat .art-scena-3d {
+  opacity: .92;
+}
+.art-scena--wireframe_mesh {
+  filter: drop-shadow(0 2px 8px rgba(6, 182, 212, .22));
+}
+.art-scena--circuit_matrix {
+  filter: drop-shadow(0 2px 10px rgba(16, 185, 129, .24));
+}
+.art-scena--parametric_waves {
+  filter: drop-shadow(0 4px 12px rgba(220, 184, 78, .2));
+}
+.art-scena--light_vortex {
+  filter: drop-shadow(0 0 12px rgba(250, 232, 162, .25));
+}
+.art-scena--isometric_prism {
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, .2));
+}
+.art-scena--financial_bars {
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, .2));
+}
+.art-scena--warm_geometry {
+  filter: drop-shadow(0 3px 10px rgba(220, 184, 78, .18));
+}
+.art-scena--organic_flow,
+.art-scena--cellular_harmony {
+  filter: drop-shadow(0 3px 10px rgba(220, 184, 78, .18));
+}
+.art-scena--road_perspective,
+.art-scena--perspective_lines {
+  filter: drop-shadow(0 3px 10px rgba(31, 42, 68, .2));
+}
+.art-scena--progress_steps,
+.art-scena--document_lines {
+  filter: drop-shadow(0 3px 10px rgba(47, 61, 74, .2));
+}
+.art-scena--architectural_arch,
+.art-scena--heritage_shapes {
+  filter: drop-shadow(0 3px 10px rgba(74, 50, 68, .2));
+}
+.art-scena--civic_columns,
+.art-scena--editorial_block {
+  filter: drop-shadow(0 3px 10px rgba(31, 42, 68, .2));
+}
+.art-scena--field_curves,
+.art-scena--sport_geometry {
+  filter: drop-shadow(0 3px 10px rgba(61, 74, 58, .2));
+}
+
+/* -- randare full-bleed pentru fotografii reale valide ('image_url' sau 'art_path') -- */
+.art--fullbleed {
+  position: relative; width: 100%; height: 100%; aspect-ratio: 960 / 504; overflow: hidden;
+  background: var(--line);
+}
+.art-fullbleed-img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.card-media--fullbleed img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+
+/* Locurile in care intra arta. `--radius`/marginile raman ale locului, nu ale artei. */
+.card-media > .art { height: 100%; border-radius: inherit; }
+/* Creditul COMPLET al portretului cu atribuire obligatorie (CC BY / CC BY-SA), lipit de imagine:
+   fara el portretul n-are voie pe card (content/legal/images.md). Previzualizarea sociala nu-l
+   primeste niciodata — acolo nu exista legenda. */
+.card-credit {
+  margin: calc(-1 * var(--sp-4)) 0 0; color: var(--ink-3);
+  font-family: var(--font-text); font-size: 0.6875rem; line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.card-credit a { color: inherit; text-decoration: underline; }
+.art--hero { border: 1px solid var(--line); margin-bottom: var(--sp-4); }
+.art--articol {
+  border: 1px solid var(--line); max-width: var(--measure); margin: var(--sp-8) 0 var(--sp-20);
+}
+
+/* ---- fotografii REALE (lead Wikimedia/Commons) — raman fisiere ---- */
+.article-art {
+  display: block; width: 100%; max-width: var(--measure); height: auto;
+  aspect-ratio: 960 / 504;
+  border: 1px solid var(--line); margin: var(--sp-8) 0 var(--sp-20);
+}
+/* lead foto real cu credit: figura tine marginile, imaginea si creditul stau lipite */
+.article-art-fig { margin: 0; max-width: var(--measure); }
+.article-art-fig .article-art { margin: var(--sp-8) 0 var(--sp-4); }
+.art-credit {
+  margin: 0 0 var(--sp-20); color: var(--ink-3);
+  font-size: var(--fs-eyebrow); font-family: var(--font-text);
+}
+.art-credit a { text-decoration: underline; }
+.lead-art {
+  display: block; width: 100%; height: auto;
+  border: 1px solid var(--line); margin-bottom: var(--sp-4);
+}
+
+/* ------------------------------------------------------------- Cautare --- */
+.search-page input[type="search"] {
+  width: 100%; max-width: var(--measure); font: inherit; color: var(--ink);
+  padding: var(--sp-12) var(--sp-20); border: 1px solid var(--line-strong);
+  border-radius: var(--radius); background: var(--paper-2);
+}
+.search-page input[type="search"]:focus { outline: 2px solid var(--navy); outline-offset: 2px; }
+.search-submit {
+  min-height: 44px; margin-top: var(--sp-8); padding: 0 var(--sp-20); border: 0; border-radius: var(--radius);
+  background: var(--navy); color: var(--paper); font: inherit; font-weight: 600; cursor: pointer;
+}
+.search-submit:hover { background: var(--ink); }
+.search-submit:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.search-filter-label { display: inline-block; margin: var(--sp-12) var(--sp-8) 0 0; color: var(--ink-2); font-family: var(--font-text); font-size: var(--fs-eyebrow); font-weight: 700; }
+.search-filter { margin-top: var(--sp-12); min-height: 38px; max-width: 100%; padding: var(--sp-4) var(--sp-12); color: var(--ink); background: var(--paper-2); border: 1px solid var(--line-strong); border-radius: var(--radius); font: inherit; }
+.search-filter:focus { outline: 2px solid var(--navy); outline-offset: 2px; }
+.search-hint, .search-scope { color: var(--ink-3); font-size: var(--fs-xs); }
+.search-scope { margin: var(--sp-12) 0 0; }
+.search-quick-filters {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-8);
+  max-width: var(--measure); margin-top: var(--sp-12);
+}
+.search-quick-label {
+  color: var(--ink-3); font-family: var(--font-text); font-size: var(--fs-eyebrow);
+  font-weight: 700; letter-spacing: .4px;
+}
+.search-quick-filter {
+  min-height: 36px; padding: var(--sp-4) var(--sp-8); cursor: pointer;
+  border: 1px solid var(--line-strong); border-radius: var(--radius);
+  background: var(--paper-2); color: var(--ink-2); font: inherit; font-size: var(--fs-xs);
+}
+.search-quick-filter[aria-pressed="true"] {
+  background: var(--ink); color: var(--paper); border-color: var(--ink); font-weight: 700;
+}
+.search-quick-filter:hover { border-color: var(--navy); color: var(--navy); }
+.search-quick-filter[aria-pressed="true"]:hover { color: var(--paper); }
+.search-quick-filter:focus { outline: 2px solid var(--navy); outline-offset: 2px; }
+#search-status { font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3); min-height: 1.2em; }
+.search-results { list-style: none; margin: var(--sp-20) 0 0; padding: 0; max-width: var(--measure); }
+.search-results li { border-top: 1px solid var(--line); padding: var(--sp-12) 0; }
+.search-results a { font-family: var(--font-display); font-weight: 700; font-size: var(--fs-md); color: var(--ink); }
+.search-results a:hover { color: var(--navy); }
+.search-more {
+  font-family: var(--font-text); font-size: var(--fs-xs); font-weight: 700;
+  margin: var(--sp-12) 0 var(--sp-20); padding: var(--sp-8) var(--sp-12); cursor: pointer;
+  background: transparent; color: var(--ink-2); border: 1px solid var(--line-strong);
+}
+.search-meta { color: var(--ink-3); font-size: var(--fs-eyebrow); font-family: var(--font-text); }
+/* Controalele de sub casuta de cautare (categorie + ordonare) stau pe un rand cat incape. */
+.search-controls {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-8);
+  max-width: var(--measure);
+}
+.search-sort { display: inline-flex; flex-wrap: wrap; gap: var(--sp-4); }
+/* Termenii gasiti, marcati in titlu. `mark` vine din browser cu fond galben si text negru,
+   care in tema intunecata ar fi o pata: folosim spalarea aurie a temei, definita in ambele
+   variante, deci marcarea se inverseaza odata cu restul paginii. */
+.search-results mark {
+  background: var(--sunk); color: var(--ink);
+  padding: 0 .12em; border-radius: 2px;
+}
+/* Cat timp vine raspunsul, lista e deja goalita; o stingem ca sa nu para rezultat final. */
+#search-results[aria-busy="true"] { opacity: .45; }
+@media (max-width: 520px) {
+  .search-quick-filters { gap: var(--sp-4); }
+  .search-quick-label { width: 100%; }
+  .search-quick-filter { min-height: 40px; padding-left: var(--sp-12); padding-right: var(--sp-12); }
+}
+
+/* ------------------------------------------- Persoane publice (portrete) --- */
+.people-title {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow); font-weight: 700;
+  color: var(--brass-deep); text-transform: uppercase; letter-spacing: 2px;
+  margin: var(--sp-32) 0 0;
+}
+.people { display: flex; flex-wrap: wrap; gap: var(--sp-20); margin: var(--sp-12) 0 0; }
+.person { display: flex; align-items: center; gap: var(--sp-12); margin: 0; }
+.person img {
+  width: 96px; height: 96px; object-fit: cover; border-radius: var(--radius);
+  border: 1px solid var(--brass); background: var(--paper-2);
+}
+.person figcaption { display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-xs); }
+.person figcaption > a { font-weight: 600; }
+.person .credit { color: var(--ink-3); font-size: var(--fs-eyebrow); font-family: var(--font-text); }
+.person .credit a { text-decoration: underline; }
+
+/* Fotografia de ARHIVA a omului din titlu, pe pagina de articol (`render._foto_arhiva`), in locul
+   decorului generat (auditul vizual 2026-10-17, sect. 6.2). Compacta si etichetata: nu e de la
+   eveniment si nu are voie sa para; titlul ramane elementul dominant. 168x210 = 4:5, cat acopera
+   rendita de 330px a portretului la 2x fara interpolare vizibila. */
+.arhiva-foto {
+  display: flex; align-items: flex-end; gap: var(--sp-20);
+  max-width: var(--measure); margin: var(--sp-20) 0 var(--sp-32);
+}
+.arhiva-foto img {
+  flex: none; width: 168px; height: 210px; object-fit: cover; object-position: center 20%;
+  border-radius: var(--radius); border: 1px solid var(--line); background: var(--paper-2);
+}
+.arhiva-foto figcaption {
+  display: flex; flex-direction: column; gap: var(--sp-4); min-width: 0; font-size: var(--fs-xs);
+}
+.arhiva-eticheta {
+  font-family: var(--font-text); font-size: var(--fs-eyebrow); font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase; color: var(--ink-2);
+}
+.arhiva-nume { font-family: var(--font-display); font-size: var(--fs-md); font-weight: 700; }
+.arhiva-foto .credit {
+  color: var(--ink-3); font-size: var(--fs-eyebrow); font-family: var(--font-text);
+  overflow-wrap: anywhere;
+}
+.arhiva-foto .credit a { text-decoration: underline; }
+@media (max-width: 480px) {
+  .arhiva-foto { gap: var(--sp-12); }
+  .arhiva-foto img { width: 120px; height: 150px; }
+}
+
+/* fotografia reala a entitatii pe pagina de subiect (hero, auto-gazduita, cu credit) */
+.subject-photo { margin: var(--sp-20) 0 var(--sp-32); max-width: 160px; }
+.subject-photo img {
+  display: block; width: 160px; height: 160px; object-fit: cover;
+  border-radius: var(--radius); border: 1px solid var(--brass); background: var(--paper-2);
+}
+.subject-photo .credit {
+  margin-top: var(--sp-4); color: var(--ink-3);
+  font-size: var(--fs-eyebrow); font-family: var(--font-text);
+}
+.subject-photo .credit a { text-decoration: underline; }
+
+/* --------------------------------------------- Graf-lite: subiecte conectate --- */
+.connections { font-size: var(--fs-xs); color: var(--ink-2); font-family: var(--font-text); margin: 0 0 var(--sp-20); }
+.connections a { display: inline-block; padding: 6px 4px; margin: -4px -2px; text-decoration: underline; }
+.timeline { list-style: none; margin: var(--sp-20) 0 0; padding: 0 0 0 var(--sp-20); border-left: 2px solid var(--brass); max-width: var(--measure); }
+.timeline li { position: relative; padding: 0 0 var(--sp-20) var(--sp-12); }
+.timeline li::before { content: ""; position: absolute; left: calc(-1 * var(--sp-20) - 5px); top: .5em;
+  width: 8px; height: 8px; border-radius: 50%; background: var(--brass); }
+.timeline time { display: block; font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3); }
+.timeline a { font-family: var(--font-display); font-weight: 700; font-size: var(--fs-md); color: var(--ink); }
+.timeline a:hover { color: var(--navy); }
+.related { margin: var(--sp-32) 0 0; border-top: 1px solid var(--line-strong); padding-top: var(--sp-12); }
+.related h2 { font-family: var(--font-text); font-size: var(--fs-eyebrow); text-transform: uppercase;
+  letter-spacing: 1.5px; color: var(--ink-3); margin: 0 0 var(--sp-8); font-weight: 700; }
+.related ul { list-style: none; margin: 0; padding: 0; }
+.related li { padding: var(--sp-8) 0; }
+.related li a { font-family: var(--font-display); font-weight: 700; color: var(--ink); }
+.related li a:hover { color: var(--navy); }
+.related-meta { display: block; font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3); }
+
+/* ------------------------------------------- Pagini utilitate --- */
+.utility-page { max-width: var(--measure); margin: 0 auto; }
+.utility-hero { margin-bottom: var(--sp-32); padding-bottom: var(--sp-20); border-bottom: 2px solid var(--brass); }
+.utility-hero h1 { font-family: var(--font-display); font-size: var(--fs-2xl); font-weight: 600; margin: 0 0 var(--sp-8); }
+.utility-subtitle { color: var(--ink-2); font-size: var(--fs-md); max-width: 560px; margin: 0; }
+.utility-summary { background: var(--sunk); border-left: 4px solid var(--brass); padding: var(--sp-20); margin-bottom: var(--sp-32); border-radius: 0 var(--radius) var(--radius) 0; }
+.utility-summary h2 { margin: 0 0 var(--sp-8); font-family: var(--font-display); font-size: var(--fs-md); }
+.utility-summary p { margin: 0 0 var(--sp-12); line-height: 1.6; }
+.utility-value { margin: var(--sp-12) 0; font-family: var(--font-display); font-size: var(--fs-2xl); font-weight: 600; color: var(--brass-deep); }
+.utility-meta { display: flex; gap: var(--sp-20); flex-wrap: wrap; font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3); }
+.utility-section { margin-bottom: var(--sp-32); }
+.utility-section h2 { font-family: var(--font-display); font-size: var(--fs-lg); font-weight: 700; margin: 0 0 var(--sp-12); }
+.utility-body { font-size: var(--fs-base); line-height: 1.7; color: var(--ink); }
+.utility-body p { margin: 0 0 var(--sp-12); }
+.utility-body table { width: 100%; border-collapse: collapse; margin: var(--sp-12) 0; font-size: var(--fs-xs); }
+.utility-body th, .utility-body td { padding: var(--sp-8) var(--sp-12); border-bottom: 1px solid var(--line); text-align: left; }
+.utility-body th { font-family: var(--font-text); font-size: var(--fs-eyebrow); text-transform: uppercase; color: var(--ink-3); border-bottom: 2px solid var(--ink); }
+
+/* Calculator */
+.calculator { background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--sp-20); }
+.calc-row { margin-bottom: var(--sp-12); }
+.calc-row label { display: block; font-family: var(--font-text); font-size: var(--fs-xs); font-weight: 600; color: var(--ink-2); margin-bottom: var(--sp-4); }
+.calc-row input { width: 100%; max-width: 240px; padding: var(--sp-8) var(--sp-12); border: 1px solid var(--line-strong); border-radius: var(--radius); font: inherit; font-size: var(--fs-md); background: var(--paper); }
+.calc-row input:focus { outline: 2px solid var(--navy); outline-offset: 2px; }
+.calc-controls { display: flex; gap: var(--sp-8); align-items: center; flex-wrap: wrap; }
+.calc-results { display: flex; flex-direction: column; gap: var(--sp-4); margin-top: var(--sp-12); }
+.calc-item { display: flex; justify-content: space-between; padding: var(--sp-8) 0; border-bottom: 1px solid var(--line); font-size: var(--fs-xs); }
+.calc-total { border-bottom: 2px solid var(--brass); font-weight: 700; font-size: var(--fs-md); font-family: var(--font-display); padding-top: var(--sp-12); }
+.calc-label { color: var(--ink-2); }
+.calc-val { font-family: var(--font-text); font-weight: 600; color: var(--ink); }
+.calc-total .calc-val { color: var(--brass-deep); font-size: var(--fs-lg); }
+.calc-note { font-size: var(--fs-eyebrow); color: var(--ink-3); margin: var(--sp-8) 0 0; line-height: 1.5; }
+
+/* FAQ */
+.faq-list { display: flex; flex-direction: column; gap: var(--sp-8); }
+.faq-item { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.faq-item summary { padding: var(--sp-12) var(--sp-20); cursor: pointer; font-weight: 600; font-family: var(--font-display); font-size: var(--fs-base); color: var(--ink); background: var(--paper-2); user-select: none; }
+.faq-item summary:hover { color: var(--navy); }
+.faq-item[open] summary { border-bottom: 1px solid var(--line); color: var(--navy); }
+.faq-item p { margin: 0; padding: var(--sp-12) var(--sp-20); font-size: var(--fs-base); line-height: 1.6; }
+
+/* Utile index */
+.utility-index-intro { color: var(--ink-2); font-size: var(--fs-md); max-width: var(--measure); margin-bottom: var(--sp-32); }
+.utility-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--sp-20); margin-bottom: var(--sp-32); }
+.utility-card { display: flex; flex-direction: column; gap: var(--sp-4); background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--sp-20); text-decoration: none; transition: border-color .15s, transform .15s; }
+.utility-card:hover { border-color: var(--brass); transform: translateY(-2px); }
+.utility-card-title { font-family: var(--font-display); font-weight: 700; font-size: var(--fs-md); color: var(--ink); }
+.utility-card-desc { font-size: var(--fs-xs); color: var(--ink-2); line-height: 1.5; }
+.utility-card-updated { font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3); margin-top: auto; }
+.related-news-list { list-style: none; margin: 0; padding: 0; }
+.related-news-list li { padding: var(--sp-8) 0; border-top: 1px solid var(--line); }
+.related-news-list li:first-child { border-top: none; }
+.related-news-list a { font-family: var(--font-display); font-weight: 700; color: var(--ink); font-size: var(--fs-base); }
+.related-news-list a:hover { color: var(--navy); }
+.utility-value-sec { font-family: var(--font-display); font-size: var(--fs-lg); font-weight: 700; color: var(--ink); margin: var(--sp-4) 0; }
+.utility-note { font-size: var(--fs-xs); color: var(--ink-2); margin: var(--sp-4) 0 0; }
+/* Valori inca neconfirmate pe sursa oficiala. Trebuie sa se vada langa cifra, nu in subsol —
+   sunt sume dupa care cineva isi face un calcul. Bara aurie in loc de rosu: e o rezerva
+   onesta, nu o eroare, si ramane in paleta. */
+.utility-unverified {
+  border-left: 3px solid var(--brass); background: var(--sunk);
+  padding: var(--sp-12) var(--sp-20); margin: var(--sp-20) 0;
+  font-size: var(--fs-xs); color: var(--ink-2); max-width: var(--measure);
+}
+.utility-unverified strong { color: var(--ink); }
+.utility-card-updated.is-unverified { color: var(--brass-deep); font-weight: 700; }
+.btn-preset { font-family: var(--font-text); font-size: var(--fs-eyebrow); padding: 4px 10px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--paper); cursor: pointer; color: var(--ink-2); }
+.btn-preset:hover { background: var(--navy); color: var(--paper); border-color: var(--navy); }
+
+/* ---- orientare editoriala si transparenta provenientei ---- */
+.editorial-guide {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr);
+  gap: var(--sp-20); align-items: start; margin: 0 0 var(--sp-32);
+  padding: var(--sp-20); background: var(--paper-2); border: 1px solid var(--line);
+  border-top: 3px solid var(--brass); border-radius: var(--radius);
+}
+.editorial-guide h2 { margin: 0 0 var(--sp-8); font-family: var(--font-display); font-size: var(--fs-lg); }
+.editorial-guide p { margin: 0; color: var(--ink-2); max-width: 52ch; }
+.editorial-guide .eyebrow { margin: 0 0 var(--sp-4); color: var(--brass-deep); font-family: var(--font-text); font-size: var(--fs-eyebrow); font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.editorial-legend { display: grid; gap: var(--sp-8); color: var(--ink-2); font-size: var(--fs-xs); line-height: 1.45; }
+.editorial-legend span { padding-left: var(--sp-12); border-left: 2px solid var(--brass); }
+.editorial-legend b { color: var(--ink); }
+.trust-label { margin: 0; color: var(--ink-2); font-family: var(--font-text); font-size: var(--fs-eyebrow); font-weight: 700; letter-spacing: .3px; }
+.article-trust { margin: var(--sp-8) 0 var(--sp-12); }
+.verification-note { margin: var(--sp-20) 0; padding: var(--sp-12) var(--sp-20); color: var(--ink-2); background: var(--paper-2); border-left: 3px solid var(--brass); font-size: var(--fs-xs); line-height: 1.55; }
+@media (max-width: 720px) {
+  /* Sub 720px antetul nu mai stă lipit: primul titlu trebuie să încapă în primul ecran. */
+  .site-header-group { position: static; }
+  .editorial-guide { grid-template-columns: 1fr; padding: var(--sp-12); }
+}
+[data-theme="dark"] .editorial-guide, [data-theme="dark"] .verification-note { background: var(--paper-2); }
+
+/* Indexul tuturor rubricilor accesibil din „Mai multe secțiuni”. */
+.section-page-narrow { max-width: 960px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+.section-page-narrow h1 { margin: .35rem 0 1rem; }
+.section-intro { max-width: 62ch; color: var(--ink-2); line-height: 1.6; }
+.section-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-top: 2rem; }
+.section-tile { display: flex; flex-direction: column; gap: .55rem; padding: 1.25rem; border: 1px solid var(--line); color: inherit; text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
+.section-tile:hover, .section-tile:focus-visible { border-color: var(--brass); transform: translateY(-2px); }
+.section-tile span { color: var(--ink-2); font-size: .85rem; }
+.subnav-more summary a { color: inherit; text-decoration: none; }
+.subnav-more summary a:hover, .subnav-more summary a:focus-visible { text-decoration: underline; }
+
+/* Briefing, județ ales, timeline, citire. Fără display:none pe cardurile de acasă:
+   mobilul vede aceleași știri ca desktopul, nu o listă tăiată din CSS. */
+.briefing-azi { margin: 0 0 var(--sp-32); }
+.briefing-azi ol { margin: 0; padding-left: 1.2rem; }
+.briefing-azi li { margin: var(--sp-8) 0; }
+.briefing-azi span { color: var(--ink-3); font-family: var(--font-text); font-size: var(--fs-eyebrow); }
+/* registrul /sub-prag/: contoare, nu liste — tabel simplu, cifra aliniată la dreapta */
+.sub-prag-tabel { width: 100%; border-collapse: collapse; margin: 0 0 var(--sp-20); font-size: var(--fs-xs); }
+.sub-prag-tabel th { text-align: left; font-weight: 400; color: var(--ink-2); padding: var(--sp-4) var(--sp-8) var(--sp-4) 0; border-bottom: 1px solid var(--line-strong); }
+.sub-prag-tabel td { text-align: right; font-family: var(--font-text); font-weight: 700; padding: var(--sp-4) 0; border-bottom: 1px solid var(--line-strong); white-space: nowrap; }
+/* punctul de oprire al listei zilei (E3): lista are un capăt și îl spune, fără îndemn */
+.briefing-azi .azi-end, .home-end {
+  margin: var(--sp-20) 0 0; padding-top: var(--sp-12); border-top: 1px solid var(--line-strong);
+  color: var(--ink-2); font-size: var(--fs-xs);
+}
+.judet-pin { display: flex; flex-wrap: wrap; gap: var(--sp-8); align-items: center; margin-top: var(--sp-12); }
+.judet-pin label { font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--brass-deep); }
+.judet-pin select { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line-strong); border-radius: 4px; padding: var(--sp-4) var(--sp-8); }
+.card-al-meu { box-shadow: inset 3px 0 0 var(--brass); }
+.ghid-legat, .timeline { margin: var(--sp-20) 0; padding: var(--sp-12) var(--sp-20); background: var(--paper-2); border-left: 3px solid var(--brass); }
+.timeline ol { margin: var(--sp-8) 0 0; padding-left: 1.2rem; }
+.timeline li { margin: var(--sp-8) 0; }
+.cat-feed { margin: 0 0 var(--sp-20); font-size: var(--fs-xs); }
+.izz-citire { display: flex; flex-wrap: wrap; gap: var(--sp-8); align-items: center; }
+.izz-citire span { font-size: var(--fs-eyebrow); color: var(--ink-3); }
+.izz-citire button {
+  margin: 0; padding: var(--sp-4) var(--sp-8);
+  background: none; border: 1px solid var(--line-strong); border-radius: 4px;
+  color: var(--ink-2); font-size: var(--fs-xs); cursor: pointer;
+}
+.izz-citire button[aria-pressed="true"] { border-color: var(--navy); color: var(--navy); }
+.ranit-form { max-width: var(--measure); margin: var(--sp-20) 0; }
+.ranit-form p { margin: 0 0 var(--sp-12); }
+.ranit-form label { display: inline-block; font-weight: 600; color: var(--ink); margin-bottom: var(--sp-4); }
+.ranit-hint { display: block; font-size: var(--fs-xs); color: var(--ink-2); margin-bottom: var(--sp-4); }
+.ranit-form input, .ranit-form textarea {
+  width: 100%; font: inherit; font-size: max(1rem, 1em); color: var(--ink);
+  background: var(--paper-2); border: 1px solid var(--line-strong); border-radius: var(--radius);
+  padding: var(--sp-8) var(--sp-12); min-height: 48px;
+}
+.ranit-form input[aria-invalid="true"], .ranit-form textarea[aria-invalid="true"] { border-color: var(--danger); }
+.ranit-form button[type="submit"] {
+  font: inherit; font-weight: 700; cursor: pointer; min-height: 48px;
+  padding: var(--sp-8) var(--sp-20); border-radius: var(--radius);
+  background: var(--navy); color: var(--paper-2); border: 1px solid var(--navy);
+}
+.ranit-form button[type="submit"]:disabled { opacity: .65; cursor: wait; }
+.ranit-eroare { color: var(--danger); font-weight: 600; }
+.ranit-ok { color: var(--ok); font-weight: 600; }
+
+/* ------------------------------------ Întrebări despre această știre --- */
+/* Bara din articol + rândurile sugerate (templates/_intrebari.html, static/intreaba.js) și
+   pasajele de pe /cauta/ (static/pasaje.js). Hârtie, linie fină, un singur accent: nu e un
+   „asistent", e căutare cu sursa la vedere. Specul: specs/intreaba-stirile.md. */
+.intrebari { margin: var(--sp-56) 0 0; }
+.intrebari + .sources-box { margin-top: var(--sp-32); }
+.intrebari h2, .pasaje h2 {
+  margin: 0 0 var(--sp-12); font-family: var(--font-text); font-size: 0.6875rem;
+  text-transform: uppercase; letter-spacing: .13em; color: var(--ink-3); font-weight: 600;
+}
+/* Linkul din HTML are înălțimea barei care îi ia locul, ca pagina să nu sară. */
+.intrebari-bara, .intrebari-form { min-height: 48px; margin: 0; }
+.intrebari-bara { display: flex; align-items: center; margin-bottom: calc(var(--sp-8) + 2 * 1.55 * var(--fs-xs) + var(--sp-12)); }
+.intrebari-form {
+  display: flex; align-items: stretch; overflow: hidden;
+  border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--paper-2);
+}
+.intrebari-form:focus-within { border-color: var(--navy); outline: 2px solid var(--navy); outline-offset: 2px; }
+.intrebari-form input {
+  flex: 1 1 auto; min-width: 0; padding: 0 var(--sp-12); border: 0; outline: 0;
+  background: transparent; color: var(--ink); font: inherit;
+}
+.intrebari-form input::placeholder { color: var(--ink-3); opacity: 1; }
+.intrebari-form button {
+  flex: 0 0 auto; min-width: 72px; padding: 0 var(--sp-20); border: 0; cursor: pointer;
+  background: var(--navy); color: var(--paper); font: inherit; font-size: var(--fs-xs); font-weight: 600;
+}
+.intrebari-form button:hover { background: var(--ink); }
+.intrebari-form button:focus-visible { outline: 2px solid var(--paper); outline-offset: -5px; }
+.intrebari-nota, .pasaje-nota {
+  margin: var(--sp-8) 0 var(--sp-12); font-size: var(--fs-xs); line-height: 1.55; color: var(--ink-3);
+}
+.intrebare {
+  display: flex; align-items: center; gap: var(--sp-12); min-height: 48px; padding: var(--sp-8) 0;
+  border-top: 1px solid var(--line); color: var(--ink); cursor: pointer; list-style: none;
+}
+.intrebare::-webkit-details-marker { display: none; }
+.intrebare > span { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.intrebare > small { flex: 0 0 auto; font-size: var(--fs-eyebrow); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.intrebare::after {
+  content: ""; flex: 0 0 auto; width: 7px; height: 7px; margin-right: var(--sp-4);
+  border: solid var(--brass); border-width: 1.5px 1.5px 0 0; transform: rotate(45deg);
+}
+.intrebare:hover { color: var(--navy); }
+.intrebare-d[open] > .intrebare::after { transform: rotate(135deg); }
+.intrebare-d > p { margin: 0 0 var(--sp-12); font-size: var(--fs-base); color: var(--ink-2); }
+
+.pasaje { max-width: var(--measure); margin: var(--sp-32) 0; }
+/* Antetul lipit de sus (118px) nu acoperă locul în care sare pagina. */
+.pasaje, #surse { scroll-margin-top: calc(var(--sp-32) * 4); }
+.pasaje-lista { list-style: none; margin: 0; padding: 0; }
+.pasaj { border-top: 1px solid var(--line); padding: var(--sp-12) 0; }
+.pasaj-statut { margin: 0; font-size: var(--fs-eyebrow); font-weight: 600; color: var(--brass-deep); }
+.pasaj blockquote { margin: var(--sp-4) 0 var(--sp-8); font-family: var(--font-display); font-size: var(--fs-md); color: var(--ink); }
+.pasaj-axa { margin: var(--sp-4) 0; font-size: var(--fs-xs); font-weight: 700; color: var(--ink-2); }
+.pasaj-dupa, .pasaj-meta, .pasaj-potrivire { font-family: var(--font-text); font-size: var(--fs-eyebrow); color: var(--ink-3); }
+.pasaj-meta, .pasaj-potrivire { margin: 0; line-height: 1.55; }
+.pasaje-inapoi { margin: var(--sp-12) 0 0; font-size: var(--fs-xs); color: var(--ink-3); }
+.pasaj-meta a, .pasaje-inapoi a { text-decoration: underline; text-underline-offset: 2px; }
+
+html[data-text="mare"] { font-size: 112.5%; }
+html[data-text="spatiu"] { --lh-body: 1.85; }
+@media print {
+  .site-header-group, .subnav, .izz-install, .site-footer, .izz-citire, .progress, .back-to-top, .intrebari { display: none !important; }
+  body { background: #fff; color: #000; }
+  a { text-decoration: underline; }
+}

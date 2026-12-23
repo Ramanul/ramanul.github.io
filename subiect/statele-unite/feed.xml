@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/statele-unite/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Statele Unite pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 23 Dec 2026 10:55:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 17:35:46 +0000</lastBuildDate>
+    <item>
+      <title>Apple acordă despăgubiri utilizatorilor americani de iPhone din cauza reclamelor pentru Siri</title>
+      <link>https://izz.ro/tech/apple-acorda-despagubiri-utilizatorilor-americani-iphone-cauza-reclamelor-siri/</link>
+      <guid>https://izz.ro/tech/apple-acorda-despagubiri-utilizatorilor-americani-iphone-cauza-reclamelor-siri/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:06:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://observatornews.ro/economic/despagubiri-de-pana-la-100-de-dolari-daca-ai-cumparat-un-iphone-in-ultimii-2-ani-ce-modele-sunt-vizate-676581.html">Observator</source>
+      <description>Rezumat generat automat de IZZ.ro. Proprietarii din Statele Unite ai unor modele iPhone 15 și 16 cumpărate recent pot solicita compensații de până la 100 de dolari de la Apple. Măsura vine în urma unui proces colectiv privind promovarea înșelătoare a funcțiilor Siri.</description>
+    </item>
     <item>
       <title>CDC din SUA a lansat un plan în cinci puncte pentru a stopa epidemia de rujeolă</title>
       <link>https://izz.ro/sanatate/cdc-sua-lansat-plan-cinci-puncte-pentru-stopa-epidemia-rujeola/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://adevarul.ro/istoria-zilei/6-decembrie-ziua-in-care-bucurestiul-a-cazut-in-2576597.html">Adevărul</source>
       <description>Rezumat generat automat de IZZ.ro. Data de 6 decembrie marchează momente definitorii din istorie, precum ocuparea Bucureștiului de către trupele germane în Primul Război Mondial, proclamarea independenței Finlandei, abolirea sclaviei în SUA și lansarea faimoasei Encyclopædia Britannica.</description>
-    </item>
-    <item>
-      <title>China depinde în continuare de procesoarele americane pentru dezvoltarea inteligenței artificiale</title>
-      <link>https://izz.ro/tech/china-depinde-continuare-procesoarele-americane-dezvoltarea-inteligentei/</link>
-      <guid>https://izz.ro/tech/china-depinde-continuare-procesoarele-americane-dezvoltarea-inteligentei/</guid>
-      <pubDate>Sat, 05 Dec 2026 21:42:12 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.digi24.ro/stiri/externe/mapamond/china-in-cursa-pentru-independenta-tehnologica-de-ce-nu-poate-renunta-inca-la-cipurile-americane-pentru-inteligenta-artificiala-4063737">Digi24 Extern</source>
-      <description>Rezumat generat automat de IZZ.ro. Măsurile restrictive impuse de Statele Unite companiilor precum Nvidia îngreunează demersurile Beijingului spre autonomia tehnologică. În ciuda fondurilor substanțiale investite intern, industria chineză rămâne condiționată de lanțul mondial de producție pentru componentele AI de ultimă generație.</description>
     </item>
 </channel></rss>
