@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anm/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANM pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 23 Dec 2026 17:35:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 23:40:05 +0000</lastBuildDate>
+    <item>
+      <title>Prognoză meteo pentru Ajunul Crăciunului la Sibiu: vreme închisă, ploi slabe și polei</title>
+      <link>https://izz.ro/local/prognoza-meteo-ajunul-craciunului-sibiu-vreme-inchisa-ploi-slabe-polei/</link>
+      <guid>https://izz.ro/local/prognoza-meteo-ajunul-craciunului-sibiu-vreme-inchisa-ploi-slabe-polei/</guid>
+      <pubDate>Wed, 23 Dec 2026 18:05:59 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.turnulsfatului.ro/2026/12/23/vremea-in-ajunul-craciunului-la-sibiu-cer-noros-ploi-slabe-si-polei-izolat-la-munte-ninge/">Turnul Sfatului</source>
+      <description>Rezumat generat automat de IZZ.ro. În Ajunul Crăciunului, temperaturile din Sibiu vor ajunge la 6 grade Celsius, fiind peste media perioadei. Vor cădea precipitații slabe, care noaptea se pot transforma în polei, iar ninsorile se vor limita la zonele montane.</description>
+    </item>
     <item>
       <title>Avertizări Cod galben de ceață emise pentru județele Cluj și Constanța</title>
       <link>https://izz.ro/local/avertizari-cod-galben-ceata-emise-judetele-cluj-constanta/</link>
@@ -446,14 +455,5 @@
       <category>judetean</category>
       <source url="https://zcj.ro/utile/clujul-sub-atentionare-cod-galben-de-ger-anm-anunta-temperaturi-de-pana-la-18-grade-in-mai-multe-regiuni-ale-tarii--305060.html">Ziua de Cluj</source>
       <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis noi avertizări meteorologice valabile pentru Transilvania și alte zone ale țării. Temperaturile din următoarele zile vor scădea accentuat, ajungând până la valorile de minus 18 grade Celsius.</description>
-    </item>
-    <item>
-      <title>Viscolul a doborât gardul șantierului de pe faleza din Galați în timpul alertei meteo</title>
-      <link>https://izz.ro/local/viscolul-doborat-gardul-santierului-faleza-galati-timpul-alertei-meteo/</link>
-      <guid>https://izz.ro/local/viscolul-doborat-gardul-santierului-faleza-galati-timpul-alertei-meteo/</guid>
-      <pubDate>Sat, 28 Nov 2026 19:02:32 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.monitoruldegalati.ro/stirea-zilei/galati-viscolul-a-daramat-gardul-santierului-de-pe-faleza.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Vântul puternic a distrus parțial sau total împrejmuirea din pânză cauciucată a șantierului oprit de pe faleza Galațiului, în timp ce meteorologii au prelungit avertizarea de ninsori, iar drumarii au deszăpezit nordul județului.</description>
     </item>
 </channel></rss>

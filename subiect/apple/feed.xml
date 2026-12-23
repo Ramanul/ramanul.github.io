@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/apple/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Apple pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 23 Dec 2026 17:35:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 23:40:05 +0000</lastBuildDate>
+    <item>
+      <title>Cognition a lansat aplicația agentului de programare Devin pentru iPhone și iPad</title>
+      <link>https://izz.ro/ai/cognition-lansat-aplicatia-agentului-programare-devin-iphone-ipad/</link>
+      <guid>https://izz.ro/ai/cognition-lansat-aplicatia-agentului-programare-devin-iphone-ipad/</guid>
+      <pubDate>Wed, 23 Dec 2026 20:19:52 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.monitoruldegalati.ro/tehnologie/cognition-aduce-agentul-de-programare-devin-pe-iphone-si-ipad.html">Monitorul de Galați</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania Cognition a publicat în App Store versiunea oficială a agentului autonom de programare Devin pentru ecosistemul Apple. Aplicația le permite dezvoltatorilor să coordoneze proiecte de codare direct de pe dispozitive mobile.</description>
+    </item>
+    <item>
+      <title>Apple și Samsung ar fi redus țintele de producție pentru telefoanele pliabile</title>
+      <link>https://izz.ro/tech/apple-samsung-redus-tintele-productie-telefoanele-pliabile/</link>
+      <guid>https://izz.ro/tech/apple-samsung-redus-tintele-productie-telefoanele-pliabile/</guid>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.profit.ro/povesti-cu-profit/it-c/apple-si-samsung-ar-fi-redus-tintele-de-vanzare-ale-smartphone-urilor-pliabile-23080727?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Din cauza crizei de componente și a scăderii cererii pe piața de smartphone-uri, Apple și Samsung ar fi diminuat obiectivele de producție și vânzare stabilite pentru anul viitor în cazul modelelor de telefoane pliabile.</description>
+    </item>
     <item>
       <title>Apple acordă despăgubiri utilizatorilor americani de iPhone din cauza reclamelor pentru Siri</title>
       <link>https://izz.ro/tech/apple-acorda-despagubiri-utilizatorilor-americani-iphone-cauza-reclamelor-siri/</link>
@@ -437,23 +455,5 @@
       <category>tech</category>
       <source url="https://www.connect.ro/2026/11/13/iphone-duo-review/">Connect.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Primele impresii după utilizarea îndelungată a noului terminal pliabil iPhone Duo arată motivele pentru care unii fani vechi ai mărcii ezită totuși să renunțe la versiunea clasică Pro Max.</description>
-    </item>
-    <item>
-      <title>Sistemul macOS poate rula pe procesoare x86 cu un nou program</title>
-      <link>https://izz.ro/tech/sistemul-macos-poate-rula-procesoare-x86-nou-program/</link>
-      <guid>https://izz.ro/tech/sistemul-macos-poate-rula-procesoare-x86-nou-program/</guid>
-      <pubDate>Fri, 13 Nov 2026 14:19:27 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.connect.ro/2026/11/13/ideea-de-hackintosh-a-fost-readusa-la-viata-macos-27-ruleaza-pe-x86-multumita-unui-program-special/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Un pasionat de tehnologie a creat o aplicație numită Stela, care permite instalarea sistemului de operare macOS pe computere cu procesoare traditionale Intel, ocolind blocajele impuse de trecerea Apple la arhitectura ARM.</description>
-    </item>
-    <item>
-      <title>iFixit a analizat modul în care Apple a readus logo-ul luminos pe noul MacBook Pro</title>
-      <link>https://izz.ro/tech/ifixit-analizat-modul-apple-readus-logo-ul-luminos-noul-macbook-pro/</link>
-      <guid>https://izz.ro/tech/ifixit-analizat-modul-apple-readus-logo-ul-luminos-noul-macbook-pro/</guid>
-      <pubDate>Wed, 11 Nov 2026 15:41:40 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.connect.ro/2026/11/11/ifixit-macbook-pro-logo-luminos/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Dezasamblarea realizată de specialiștii iFixit relevă că noul MacBook Pro integrează un logo luminos pe carcasa din aluminiu, în ciuda utilizării unui ecran OLED. Sistemul folosește patru LED-uri dedicate, separate complet de panoul afișajului.</description>
     </item>
 </channel></rss>
