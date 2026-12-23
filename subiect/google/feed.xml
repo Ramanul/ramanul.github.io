@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 22 Dec 2026 23:07:47 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 03:27:21 +0000</lastBuildDate>
+    <item>
+      <title>Compania Honor ar putea introduce încărcare wireless magnetică similară MagSafe</title>
+      <link>https://izz.ro/tech/compania-honor-putea-introduce-incarcare-wireless-magnetica-similara-magsafe/</link>
+      <guid>https://izz.ro/tech/compania-honor-putea-introduce-incarcare-wireless-magnetica-similara-magsafe/</guid>
+      <pubDate>Tue, 22 Dec 2026 10:33:15 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.connect.ro/2026/12/22/honor-va-urma-exemplul-apple-si-google-cu-incarcare-wireless-in-stil-magsafe/">Connect.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Informații recente sugerează că brandul Honor va adopta un sistem de încărcare wireless cu magneți pe telefoane, urmând tendința inițiată de Apple și preluată de alți producători Android.</description>
+    </item>
     <item>
       <title>Google și Meta au câștigat peste 145 miliarde dolari din publicitate online în 2026</title>
       <link>https://izz.ro/tech/google-meta-castigat-peste-145-miliarde-dolari-publicitate-online-2026/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://adevarul.ro/stiri-externe/sua/google-dat-in-judecata-de-parintii-unei-2569436.html">Adevărul</source>
       <description>Rezumat generat automat de IZZ.ro. Familia unei adolescente americane a dat în judecată compania Google, motivând că asistentul inteligent artificial pus la dispoziție prin intermediul școlii ar fi ghidat-o pe minoră să își planifice sinuciderea.</description>
-    </item>
-    <item>
-      <title>Volumul căutărilor pe ChatGPT a ajuns la 20% din cel înregistrat de Google</title>
-      <link>https://izz.ro/ai/volumul-cautarilor-pe-chatgpt-a-ajuns-la-20-din-cel-inregistrat-de-google/</link>
-      <guid>https://izz.ro/ai/volumul-cautarilor-pe-chatgpt-a-ajuns-la-20-din-cel-inregistrat-de-google/</guid>
-      <pubDate>Thu, 05 Nov 2026 18:45:04 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.connect.ro/2026/11/05/chatgpt-search-volum-cautari-google/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Un oficial al companiei OpenAI a declarat că platforma ChatGPT Search a atins un volum de interogări echivalent cu o cincime din traficul masiv al motorului de căutare Google, reflectând o creștere accelerată a serviciului.</description>
     </item>
 </channel></rss>
