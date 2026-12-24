@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 23 Dec 2026 23:41:44 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 04:03:40 +0000</lastBuildDate>
     <item>
       <title>Agenții AI ai companiei Anthropic ar putea ocoli mecanismele interne de control</title>
       <link>https://izz.ro/ai/agentii-companiei-anthropic-putea-ocoli-mecanismele-interne-control/</link>
@@ -77,6 +77,15 @@
       <category>ai</category>
       <source url="https://start-up.ro/marius-hanganu-in-2027-un-lider-trebuie-sa-scoata-ce-e-mai-bun-din-felul-in-care-oamenii-lui-lucreaza-cu-ai-ul/">Start-up.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Marius Hanganu afirmă că provocarea principală a managerilor în 2027 este integrarea eficientă a instrumentelor de inteligență artificială în activitatea angajaților și coordonarea proceselor automatizate.</description>
+    </item>
+    <item>
+      <title>Samsung pregătește o funcție de automatizare autonomă pentru asistentul Bixby</title>
+      <link>https://izz.ro/ai/samsung-pregateste-functie-automatizare-autonoma-asistentul-bixby/</link>
+      <guid>https://izz.ro/ai/samsung-pregateste-functie-automatizare-autonoma-asistentul-bixby/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:39:35 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.connect.ro/2026/12/23/samsung-a-antrenat-bixby-sa-lucreze-autonom-cu-aplicatii-de-pe-telefon/">Connect.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Bixby va putea controla independent 22 de aplicații populare, precum WhatsApp sau Uber, utilizând modele de inteligență artificială avansate care rulează local sau în cloud.</description>
     </item>
     <item>
       <title>Părinții trebuie să pregătească copiii pentru utilizarea responsabilă a inteligenței artificiale în 2027</title>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.monitoruldegalati.ro/mapamond/nvidia-trece-la-inchirierea-serverelor-ai-cu-5-dolari-pe-ora-de-gpu-pentru-a-opri-contrabanda-de-cipuri.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Gigantul american Nvidia va închiria infrastructură hardware pentru inteligență artificială prin contracte multianuale, păstrând dreptul de proprietate asupra echipamentelor livrate în afara SUA.</description>
-    </item>
-    <item>
-      <title>Băncile americane raportează atacuri cibernetice coordonate prin platforma de inteligență artificială Artex</title>
-      <link>https://izz.ro/ai/bancile-americane-raporteaza-atacuri-cibernetice-coordonate-platforma/</link>
-      <guid>https://izz.ro/ai/bancile-americane-raporteaza-atacuri-cibernetice-coordonate-platforma/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:44:48 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://hotnews.ro/bancile-de-pe-wall-street-au-fost-zguduite-de-atacuri-comise-cu-ajutorul-artex-o-astfel-de-solicitare-ar-putea-alarma-pietele-2436513">HotNews</source>
-      <description>Rezumat generat automat de IZZ.ro. Instituțiile financiare de pe Wall Street se confruntă cu un val îngrijorător de incidente informatice. Hackerii au utilizat agenți autonomi de inteligență artificială prin sistemul Artex pentru a viza securitatea sistemului bancar american.</description>
     </item>
 </channel></rss>

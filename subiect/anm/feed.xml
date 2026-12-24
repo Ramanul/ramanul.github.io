@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/anm/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANM pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Wed, 23 Dec 2026 23:40:05 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 04:02:07 +0000</lastBuildDate>
     <item>
       <title>Prognoză meteo pentru Ajunul Crăciunului la Sibiu: vreme închisă, ploi slabe și polei</title>
       <link>https://izz.ro/local/prognoza-meteo-ajunul-craciunului-sibiu-vreme-inchisa-ploi-slabe-polei/</link>
@@ -23,6 +23,15 @@
       <category>local</category>
       <source url="https://zcj.ro/eveniment/cod-galben-de-ceata-in-cluj-vizibilitatea-poate-scadea-sub-50-de-metri-in-unele-zone--306110.html">Ziua de Cluj, Dobrogea Online</source>
       <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis o avertizare Cod galben de ceață valabilă miercuri, 23 decembrie, până la ora 20:00. Ceața va reduce vizibilitatea local sub 200 de metri și izolat sub 50 de metri. Șoferii sunt sfătuiți să circule cu viteză redusă și prudență din cauza condițiilor de vizibilitate.</description>
+    </item>
+    <item>
+      <title>ANM a emis zece avertizări de Cod galben de ceață în țară</title>
+      <link>https://izz.ro/general/anm-emis-zece-avertizari-cod-galben-ceata-tara/</link>
+      <guid>https://izz.ro/general/anm-emis-zece-avertizari-cod-galben-ceata-tara/</guid>
+      <pubDate>Wed, 23 Dec 2026 07:15:00 +0000</pubDate>
+      <category>general</category>
+      <source url="https://www.pressalert.ro/2026/12/cod-galben-de-ceata-in-mai-multe-regiuni/">PressAlert Timișoara</source>
+      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis zece avertizări nowcasting de ceață densă pentru mai multe zone, unde vizibilitatea a scăzut sub 200 de metri, iar drumurile sunt umede.</description>
     </item>
     <item>
       <title>ANM anunță temperaturi peste cele normale de Crăciun și de Anul Nou</title>
@@ -446,14 +455,5 @@
       <category>general</category>
       <source url="https://www.monitorulbt.ro/local/2026/11/29/cod-galben-de-ger-in-moldova-si-in-aproape-toata-tara-temperaturile-vor-cobori-pana-la-18-grade/">Monitorul de Botoșani, News Brașov</source>
       <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis o avertizare Cod galben de ger valabilă din 29 noiembrie până pe 2 decembrie. Atenționarea meteorologică vizează Moldova, Transilvania, Maramureș, Oltenia, Muntenia și Dobrogea continentală. Temperaturile minime prevăzute de meteorologi vor coborî până la valoarea de -18 grade Celsius.</description>
-    </item>
-    <item>
-      <title>Clujul și alte regiuni se află sub avertizare de cod galben de ger extrem</title>
-      <link>https://izz.ro/judetean/clujul-alte-regiuni-afla-avertizare-cod-galben-ger-extrem/</link>
-      <guid>https://izz.ro/judetean/clujul-alte-regiuni-afla-avertizare-cod-galben-ger-extrem/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:42:00 +0000</pubDate>
-      <category>judetean</category>
-      <source url="https://zcj.ro/utile/clujul-sub-atentionare-cod-galben-de-ger-anm-anunta-temperaturi-de-pana-la-18-grade-in-mai-multe-regiuni-ale-tarii--305060.html">Ziua de Cluj</source>
-      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis noi avertizări meteorologice valabile pentru Transilvania și alte zone ale țării. Temperaturile din următoarele zile vor scădea accentuat, ajungând până la valorile de minus 18 grade Celsius.</description>
     </item>
 </channel></rss>
