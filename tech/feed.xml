@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Tech pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 25 Dec 2026 00:23:56 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 06:42:25 +0000</lastBuildDate>
+    <item>
+      <title>Samsung reduce comenzile de ecrane OLED chinezești din cauze calitative</title>
+      <link>https://izz.ro/tech/samsung-reduce-comenzile-ecrane-oled-chinezesti-cauze-calitative/</link>
+      <guid>https://izz.ro/tech/samsung-reduce-comenzile-ecrane-oled-chinezesti-cauze-calitative/</guid>
+      <pubDate>Fri, 25 Dec 2026 05:30:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.connect.ro/2026/12/25/samsung-reduce-comenzi-oled-china-galaxy-a58/">Connect.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Samsung Electronics a diminuat comenzile de panouri OLED trimise furnizorului TCL CSOT pentru modelele Galaxy A57 și A58. Producția principală va fi preluată de Samsung Display din cauza problemelor de calitate constatate.</description>
+    </item>
     <item>
       <title>Yahoo Mail a fost indisponibil în Europa în dimineața de 24 decembrie</title>
       <link>https://izz.ro/tech/yahoo-mail-fost-indisponibil-europa-dimineata-24-decembrie/</link>
@@ -14,6 +23,15 @@
       <category>tech</category>
       <source url="https://www.libertatea.ro/stiri/yahoo-mail-a-picat-in-europa-chiar-in-ajunul-craciunului-mesajul-companiei-4z44l8c">Libertatea</source>
       <description>Rezumat generat automat de IZZ.ro. Mii de utilizatori europeni nu și-au putut accesa conturile de Yahoo Mail joi dimineață, în ajunul Crăciunului. Primele probleme au apărut la ora 8:29, iar compania a anunțat că investighează incidentul.</description>
+    </item>
+    <item>
+      <title>Doi astronauți au efectuat o ieșire neprogramată pe orbită pentru repararea ISS</title>
+      <link>https://izz.ro/tech/doi-astronauti-efectuat-iesire-neprogramata-orbita-repararea-iss/</link>
+      <guid>https://izz.ro/tech/doi-astronauti-efectuat-iesire-neprogramata-orbita-repararea-iss/</guid>
+      <pubDate>Thu, 24 Dec 2026 19:18:44 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://stirileprotv.ro/stiri/international/misiune-de-urgenta-pe-statia-spatiala-internationala-doi-astronauti-au-iesit-rapid-in-afara-iss-pentru-reparatii.html">Știrile ProTV</source>
+      <description>Rezumat generat automat de IZZ.ro. Echipajul de pe Stația Spațială Internațională a intervenit joi în afara avanpostului orbital pentru a remedia un sistem de răcire defect. Misiunea de urgență s-a desfășurat în spațiul cosmic în condiții de siguranță.</description>
     </item>
     <item>
       <title>NASA publică în Ajun imaginea unui roi de stele în formă de brad</title>
@@ -70,13 +88,13 @@
       <description>Rezumat generat automat de IZZ.ro. O întrerupere a alimentării cu energie la un centru de date din Dublin a blocat funcționarea Yahoo Mail în Europa pe 24 decembrie, împiedicând utilizatorii să trimită sau să primească mesaje.</description>
     </item>
     <item>
-      <title>Instanța din Amsterdam interzice vânzarea ochelarilor inteligenți Meta în Țările de Jos</title>
+      <title>Interzicerea vânzării ochelarilor inteligenți Meta de către un tribunal din Amsterdam</title>
       <link>https://izz.ro/tech/instanta-amsterdam-interzice-vanzarea-ochelarilor-inteligenti-meta/</link>
       <guid>https://izz.ro/tech/instanta-amsterdam-interzice-vanzarea-ochelarilor-inteligenti-meta/</guid>
       <pubDate>Thu, 24 Dec 2026 14:01:14 +0000</pubDate>
       <category>tech</category>
       <source url="https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns">The Guardian, BBC Europe, G4Media, Observatorul Prahovean</source>
-      <description>Rezumat generat automat de IZZ.ro. Un tribunal din Amsterdam a dispus interzicerea vânzării în Țările de Jos a ochelarilor inteligenți Meta echipați cu cameră video, invocând riscuri pentru viața privată. Hotărârea interzice companiei Meta să utilizeze înregistrările sau datele persoanelor care locuiesc în Țările de Jos pentru antrenarea sistemelor de inteligență artificială. Meta a anunțat că va contesta decizia instanței. În cazul nerespectării hotărârii, compania riscă penalități de până la 100.000 de euro pe zi, cu un plafon maxim de 10 milioane de euro.</description>
+      <description>Rezumat generat automat de IZZ.ro. Un tribunal din Amsterdam a interzis vânzarea ochelarilor inteligenți Meta dotați cu cameră video pe teritoriul Țărilor de Jos. Meta a fost interzisă să folosească înregistrările persoanelor din Țările de Jos pentru instruirea modelelor de inteligență artificială. Meta a anunțat că va contesta hotărârea instanței. Nerespectarea ordinului judecătoresc atrage amenzi zilnice de 100.000 de euro, până la o sumă maximă de 10 milioane de euro. Compania Meta susține că dispozitivele sale respectă normele europene privind protecția datelor.</description>
     </item>
     <item>
       <title>Procesorul Intel Core Ultra 9 4950K depășește AMD Zen 6 în testele single-core Geekbench</title>
@@ -437,23 +455,5 @@
       <category>tech</category>
       <source url="https://zonait.ro/samsung-galaxy-ai-premium-2/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Analiza codului sursă din versiunea de test One UI 9.5 arată că gigantul tehnologic sud-coreean a suspendat temporar planurile de monetizare a opțiunilor bazate pe inteligență artificială, din cauza lipsei de interes exprimate de utilizatori.</description>
-    </item>
-    <item>
-      <title>Zona IT trece în revistă cele mai bune jocuri video optimizate pentru noua serie NVIDIA</title>
-      <link>https://izz.ro/tech/zona-it-trece-revista-cele-mai-bune-jocuri-video-optimizate-noua-serie-nvidia/</link>
-      <guid>https://izz.ro/tech/zona-it-trece-revista-cele-mai-bune-jocuri-video-optimizate-noua-serie-nvidia/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:04:31 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://zonait.ro/cele-mai-bune-jocuri-din-2026-powered-by-dlss-si-seria-50-de-la-nvidia/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. O selecție a titlurilor remarcate în industria de gaming analizează performanțele grafice obținute cu tehnologiile DLSS și noua serie de plăci video GeForce. Materialul explorează potențialul vizual adus de randarea avansată și Path Tracing.</description>
-    </item>
-    <item>
-      <title>Modderii au portat tehnologia AMD FSR 4 pe plăci video Radeon mai vechi</title>
-      <link>https://izz.ro/tech/modderii-portat-tehnologia-amd-fsr-4-placi-video-radeon-mai-vechi/</link>
-      <guid>https://izz.ro/tech/modderii-portat-tehnologia-amd-fsr-4-placi-video-radeon-mai-vechi/</guid>
-      <pubDate>Tue, 22 Dec 2026 10:53:24 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.connect.ro/2026/12/22/amd-fsr-4-a-fost-portat-pe-trei-generatii-vechi-de-placi-radeon-de-modderi/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Comunitatea de modding a reușit să aducă noua tehnologie de upscaling AMD FSR 4 pe generațiile mai vechi de plăci video Radeon, deși producătorul o lansase inițial doar pentru seria nouă.</description>
     </item>
 </channel></rss>
