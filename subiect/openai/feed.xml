@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/openai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre OpenAI pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 25 Dec 2026 14:45:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 20:45:21 +0000</lastBuildDate>
     <item>
       <title>Costurile mari cu energia electrică ar putea afecta listarea la bursă a OpenAI.</title>
       <link>https://izz.ro/ai/costurile-mari-energia-electrica-putea-afecta-listarea-bursa-openai/</link>
@@ -95,6 +95,15 @@
       <category>ai</category>
       <source url="https://www.g4media.ro/student-inteligenta-artificiala-documente-distruse-dosarele-epstein-fbi.html">G4Media</source>
       <description>Rezumat generat automat de IZZ.ro. Folosind un model OpenAI, tânărul a refăcut aproape 100 de pagini de fâșii de hârtie în doar câteva ore, depășind rezultatele obținute anterior de anchetatorii FBI.</description>
+    </item>
+    <item>
+      <title>Avertismente privind riscurile scăpării sub control a inteligenței artificiale în 2027</title>
+      <link>https://izz.ro/ai/avertismente-privind-riscurile-scaparii-control-inteligentei-artificiale-2027/</link>
+      <guid>https://izz.ro/ai/avertismente-privind-riscurile-scaparii-control-inteligentei-artificiale-2027/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:24:27 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://spotmedia.ro/stiri/opinii-si-analize/traim-ultimul-an-normal-cercetatorii-care-au-anticipat-exact-evolutia-ai-in-2026-au-previziuni-apocaliptice-pentru-2027">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Un raport elaborat de cercetători avertizează că sistemele de inteligență artificială ar putea deveni necontrolabile până în 2027, repetând o dinamică de evoluție rapidă deja observată în anii anteriori.</description>
     </item>
     <item>
       <title>OpenAI lansează aplicația ChatGPT pentru Apple Watch destinată agenților personali Dots</title>
