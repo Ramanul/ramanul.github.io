@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sat, 26 Dec 2026 00:59:03 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 06:46:14 +0000</lastBuildDate>
+    <item>
+      <title>Sisteme AI pot identifica trecătorii după modul în care merg</title>
+      <link>https://izz.ro/ai/sisteme-pot-identifica-trecatorii-dupa-modul-merg/</link>
+      <guid>https://izz.ro/ai/sisteme-pot-identifica-trecatorii-dupa-modul-merg/</guid>
+      <pubDate>Fri, 25 Dec 2026 22:11:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://spotmedia.ro/stiri/it/inteligenta-artificiala-te-poate-recunoaste-pe-strada-fara-sa-ti-vada-fata-dilema-unui-cercetator-roman-care-a-contribuit-la-dezvoltarea-tehnologiei">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Cercetătorul român Adrian Cosma explică modul în care inteligența artificială poate recunoaște oamenii pe stradă și le poate schița profilul psihologic doar pe baza imaginilor de supraveghere și a mersului.</description>
+    </item>
     <item>
       <title>Inteligența artificială confirmă autenticitatea aselenizărilor misiunilor Apollo 15 și 16</title>
       <link>https://izz.ro/ai/inteligenta-artificiala-confirma-autenticitatea-aselenizarilor-misiunilor/</link>
@@ -23,6 +32,15 @@
       <category>ai</category>
       <source url="https://www.antena3.ro/high-tech/biserica-catolica-pregateste-un-val-de-presiune-politica-la-washington-si-cere-reguli-mai-stricte-pentru-inteligenta-artificiala-816124.html">Antena 3 CNN</source>
       <description>Rezumat generat automat de IZZ.ro. Instituțiile universitare și medicale catolice adoptă reguli privind inteligența artificială, în timp ce reprezentanții Bisericii Catolice din Statele Unite pregătesc demersuri politice la Washington pentru impunerea unor norme mai stricte de siguranță tehnologică.</description>
+    </item>
+    <item>
+      <title>Regele Charles avertizează că inteligența artificială poate eclipsa umanitatea</title>
+      <link>https://izz.ro/ai/regele-charles-avertizeaza-inteligenta-artificiala-poate-eclipsa-umanitatea/</link>
+      <guid>https://izz.ro/ai/regele-charles-avertizeaza-inteligenta-artificiala-poate-eclipsa-umanitatea/</guid>
+      <pubDate>Fri, 25 Dec 2026 19:08:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.profit.ro/povesti-cu-profit/it-c/video-regele-charles-avertizeaza-de-craciun-ca-ai-poate-eclipsa-lumina-umanitatii-23088767?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. În mesajul său de Crăciun, suveranul britanic a atras atenția asupra riscurilor majore asociate tehnologiei emergente, subliniind că aceasta deține o capacitate uriașă atât pentru progres, cât și pentru distrugere.</description>
     </item>
     <item>
       <title>Psihologii avertizează că mesajele festive generate de inteligența artificială pot accentua însingurarea</title>
@@ -437,23 +455,5 @@
       <category>ai</category>
       <source url="https://www.profit.ro/romania-conectata/meta-va-personaliza-reclamele-folosind-informatiile-din-conversatiile-cu-ai-ul-muse-23068490?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Utilizatorii și companiile care interacționează cu agentul de inteligență artificială Muse vor avea datele din discuții procesate de grupul Meta. Informațiile generate în aceste conversații urmează să fie utilizate pentru direcționarea personalizată a mesajelor publicitare.</description>
-    </item>
-    <item>
-      <title>Automatizarea prin inteligență artificială amenință indirect și locurile de muncă neautomatizabile</title>
-      <link>https://izz.ro/ai/automatizarea-inteligenta-artificiala-ameninta-indirect-locurile-munca/</link>
-      <guid>https://izz.ro/ai/automatizarea-inteligenta-artificiala-ameninta-indirect-locurile-munca/</guid>
-      <pubDate>Fri, 18 Dec 2026 23:30:25 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://adevarul.ro/stiri-interne/societate/de-ce-nicio-meserie-nu-este-cu-adevarat-la-adapost-2580219.html">Adevărul</source>
-      <description>Rezumat generat automat de IZZ.ro. Înlocuirea angajaților din sectorul de birou cu sisteme bazate pe tehnologie reduce consumul general, afectând ulterior și meseriile manuale sau din domeniul serviciilor conexe în întreaga economie.</description>
-    </item>
-    <item>
-      <title>Cercetătorii dezvoltă modele virtuale ale creierului uman pentru a testa operațiile chirurgicale complexe</title>
-      <link>https://izz.ro/ai/cercetatorii-dezvolta-modele-virtuale-ale-creierului-uman-pentru-testa/</link>
-      <guid>https://izz.ro/ai/cercetatorii-dezvolta-modele-virtuale-ale-creierului-uman-pentru-testa/</guid>
-      <pubDate>Fri, 18 Dec 2026 22:05:00 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://spotmedia.ro/stiri/magazin-si-stiinta/revolutia-ai-patrunde-in-universul-creierului-uman-promisiuni-si-riscuri">Spotmedia</source>
-      <description>Rezumat generat automat de IZZ.ro. Echipa condusă de profesorul Viktor Jirsa de la Universitatea Aix-Marsilia creează reprezentări digitale personalizate ale creierului, permițând neurochirurgilor să simuleze și să planifice intervențiile medicale înainte de operația reală.</description>
     </item>
 </channel></rss>
