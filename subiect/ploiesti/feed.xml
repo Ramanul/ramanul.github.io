@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Ploiesti — IZZ.ro</title>
+  <title>Ploiești — IZZ.ro</title>
   <link>https://izz.ro/subiect/ploiesti/</link>
   <atom:link href="https://izz.ro/subiect/ploiesti/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Ploiesti pe IZZ.ro</description>
+  <description>Știri despre Ploiești pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 27 Dec 2026 17:06:19 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:00:59 +0000</lastBuildDate>
+    <item>
+      <title>Șofer de TIR reținut în Ploiești după un accident mortal cu un biciclist</title>
+      <link>https://izz.ro/local/sofer-tir-retinut-ploiesti-dupa-accident-mortal-biciclist/</link>
+      <guid>https://izz.ro/local/sofer-tir-retinut-ploiesti-dupa-accident-mortal-biciclist/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:20:08 +0000</pubDate>
+      <category>local</category>
+      <source url="https://mytex.ro/112/sofer-de-tir-retinut-dupa-un-accident-mortal-in-prahova/">MyTex</source>
+      <description>Rezumat generat automat de IZZ.ro. Un bărbat de 70 de ani a fost reținut pentru 24 de ore în urma unui accident produs pe Șoseaua Vestului. Vehiculul condus de acesta a lovit mortal un biciclist în vârstă de 84 de ani.</description>
+    </item>
     <item>
       <title>Vremea la Ploiești și pe Valea Prahovei aduce precipitații mixte și temperaturi ridicate</title>
       <link>https://izz.ro/local/vremea-ploiesti-valea-prahovei-aduce-precipitatii-mixte-temperaturi-ridicate/</link>
@@ -446,14 +455,5 @@
       <category>sport</category>
       <source url="https://www.observatorulph.ro/social/2807125-emotii-la-cs-petrolul-ploiesti-gimnastele-si-au-surprins-parintii-si-antrenoarele-la-serbarea-de-sfarsit-de-an">Observatorul Prahovean</source>
       <description>Rezumat generat automat de IZZ.ro. Evenimentul de încheiere a anului competițional pentru secția de gimnastică a clubului ploieștean a avut loc sâmbătă, 12 decembrie 2026. Sportivele au fost răsplătite cu daruri pentru activitatea lor, oferind în schimb trandafiri părinților și momente speciale antrenoarelor.</description>
-    </item>
-    <item>
-      <title>Ploieștiul și localitățile din Prahova găzduiesc spectacole de teatru, muzică și folclor pe 13 decembrie</title>
-      <link>https://izz.ro/local/ploiestiul-localitatile-prahova-gazduiesc-spectacole-teatru-muzica-folclor-13/</link>
-      <guid>https://izz.ro/local/ploiestiul-localitatile-prahova-gazduiesc-spectacole-teatru-muzica-folclor-13/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:57:07 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.observatorulph.ro/lifestyle/2806864-ce-facem-duminica-in-prahova-spectacol-folcloric-teatru-pentru-copii-cats-si-comedie-la-ploiesti">Observatorul Prahovean</source>
-      <description>Rezumat generat automat de IZZ.ro. Locuitorii din Prahova pot participa duminică la diverse evenimente culturale organizate în Ploiești și în împrejurimi, oferta incluzând reprezentații teatrale pentru copii, musicalul „Cats”, comedii și momente dedicate tradițiilor populare românești.</description>
     </item>
 </channel></rss>
