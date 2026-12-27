@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 27 Dec 2026 09:53:48 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 17:06:19 +0000</lastBuildDate>
+    <item>
+      <title>Google introduce funcția Skills pentru asistentul virtual Gemini</title>
+      <link>https://izz.ro/tech/google-introduce-functia-skills-asistentul-virtual-gemini/</link>
+      <guid>https://izz.ro/tech/google-introduce-functia-skills-asistentul-virtual-gemini/</guid>
+      <pubDate>Sun, 27 Dec 2026 13:41:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.profit.ro/romania-conectata/google-anunta-oficial-ca-introduce-skills-permite-gemini-sa-aplice-automat-reguli-si-preferinte-23092823?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Gigantul tehnologic a lansat oficial o opțiune prin care inteligența artificială Gemini poate aplica în mod automat preferințele și regulile definite anterior de către fiecare utilizator în parte.</description>
+    </item>
     <item>
       <title>YouTube Music marchează piese generate de inteligența artificială fără a le bloca</title>
       <link>https://izz.ro/tech/youtube-music-marcheaza-piese-generate-inteligenta-artificiala-fara-le-bloca/</link>
@@ -14,15 +23,6 @@
       <category>tech</category>
       <source url="https://zonait.ro/youtube-music-ai-label/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Platforma de streaming a introdus etichete pentru melodiile create prin AI, dar continuă să permită distribuirea lor. Măsura este criticată deoarece favorizează conținutul sintetic automatizat în dauna muzicienilor reali.</description>
-    </item>
-    <item>
-      <title>Google lansează funcția gratuită Skills pentru memorarea preferințelor în asistentul Gemini</title>
-      <link>https://izz.ro/tech/google-lanseaza-functia-gratuita-skills-memorarea-preferintelor-asistentul/</link>
-      <guid>https://izz.ro/tech/google-lanseaza-functia-gratuita-skills-memorarea-preferintelor-asistentul/</guid>
-      <pubDate>Sun, 27 Dec 2026 07:49:09 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.g4media.ro/google-introduce-o-functie-gratuita-care-permite-asistentului-gemini-sa-aplice-automat-regulile-si-preferintele-stabilite-de-utilizator.html">G4Media</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Google înlocuiește sistemul Gems cu o nouă opțiune numită Skills, ce permite asistentului cu inteligență artificială Gemini să rețină și să aplice automat instrucțiunile și preferințele stabilite de utilizatori fără configurări repetate.</description>
     </item>
     <item>
       <title>Google avertizează asupra fraudei cu numere false de relații cu clienții</title>
@@ -394,15 +394,6 @@
       <description>Rezumat generat automat de IZZ.ro. Spre deosebire de Google, care integrează forțat funcțiile bazate pe inteligență artificială în căutări, Microsoft a lansat extensii care permit utilizatorilor să dezactiveze rezultatele generate de AI pe Bing.</description>
     </item>
     <item>
-      <title>Google introduce asistentul Gemini Live pe platforma Apple CarPlay</title>
-      <link>https://izz.ro/ai/google-introduce-asistentul-gemini-live-platforma-apple-carplay/</link>
-      <guid>https://izz.ro/ai/google-introduce-asistentul-gemini-live-platforma-apple-carplay/</guid>
-      <pubDate>Thu, 12 Nov 2026 13:02:42 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://zonait.ro/apple-carplay-gemini-live/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. Șoferii care folosesc dispozitive iPhone pot accesa acum aplicația Gemini pe sistemul Apple CarPlay pentru conversații hands-free și gestionarea sarcinilor zilnice direct din mașină.</description>
-    </item>
-    <item>
       <title>Microsoft lansează extensii pentru dezactivarea AI în Bing</title>
       <link>https://izz.ro/ai/microsoft-lanseaza-extensii-dezactivarea-bing/</link>
       <guid>https://izz.ro/ai/microsoft-lanseaza-extensii-dezactivarea-bing/</guid>
@@ -455,5 +446,14 @@
       <category>tech</category>
       <source url="https://zonait.ro/telefoane-cu-android-auto-compatibile/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Google a actualizat cerințele de sistem pentru Android Auto, lăsând fără suport multimedia generațiile mai vechi de telefoane, deși aplicațiile de navigație pot fi folosite separat.</description>
+    </item>
+    <item>
+      <title>Un artist român își expune la Sibiu lucrarea premiată internațional realizată cu inteligență artificială</title>
+      <link>https://izz.ro/local/un-artist-roman-isi-expune-la-sibiu-lucrarea-premiata-international-realizata/</link>
+      <guid>https://izz.ro/local/un-artist-roman-isi-expune-la-sibiu-lucrarea-premiata-international-realizata/</guid>
+      <pubDate>Sun, 08 Nov 2026 15:17:37 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.turnulsfatului.ro/2026/11/08/un-artist-roman-premiat-de-google-si-rijksmuseum-isi-expune-la-sibiu-lucrarea-facuta-cu-inteligenta-artificiala/">Turnul Sfatului</source>
+      <description>Rezumat generat automat de IZZ.ro. Dragoș Bădiță prezintă la Teutsch Haus din Sibiu o animație bazată pe o pictură flamandă, creație care a obținut marele premiu la o competiție organizată de Google, Artcrush și Rijksmuseum.</description>
     </item>
 </channel></rss>
