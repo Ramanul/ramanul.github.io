@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:02:17 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 01:55:04 +0000</lastBuildDate>
+    <item>
+      <title>Uniunea Europeană întâmpină dificultăți majore în strategia privind inteligența artificială</title>
+      <link>https://izz.ro/ai/uniunea-europeana-intampina-dificultati-majore-strategia-privind-inteligenta/</link>
+      <guid>https://izz.ro/ai/uniunea-europeana-intampina-dificultati-majore-strategia-privind-inteligenta/</guid>
+      <pubDate>Sun, 27 Dec 2026 23:39:25 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://adevarul.ro/stiri-externe/europa/inteligenta-artificiala-pune-europa-in-fata-unei-2582011.html">Adevărul</source>
+      <description>Rezumat generat automat de IZZ.ro. Experții avertizează că blocul comunitar riscă să rămână în urmă în cursa globală pentru inteligența artificială, în timp ce Statele Unite și China inovează rapid.</description>
+    </item>
     <item>
       <title>Argentina vrea să atragă companii de inteligență artificială prin taxe reduse și dereglementare</title>
       <link>https://izz.ro/ai/argentina-vrea-atraga-companii-inteligenta-artificiala-taxe-reduse/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.prosport.ro/diverse/inteligenta-artificiala-20-ani-mister-istoria-fotbalului-zidane-materazzi-20592420">ProSport</source>
       <description>Rezumat generat automat de IZZ.ro. Tehnologia de procesare video și citire a buzelor a fost utilizată pentru a descifra replicile dintre cei doi fotbaliști din partida decisivă a turneului final desfășurat în urmă cu două decenii.</description>
-    </item>
-    <item>
-      <title>Clubul de fotbal Catanzaro folosește inteligența artificială pentru prevenirea accidentărilor</title>
-      <link>https://izz.ro/ai/clubul-fotbal-catanzaro-foloseste-inteligenta-artificiala-prevenirea/</link>
-      <guid>https://izz.ro/ai/clubul-fotbal-catanzaro-foloseste-inteligenta-artificiala-prevenirea/</guid>
-      <pubDate>Sun, 20 Dec 2026 01:00:47 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.fcinter1908.it/ultimora/calcio-e-ai-svolta-tecnologica-un-club-italiano-monitora-i-calciatori-e-previene-gli-infortuni/">FC Inter 1908</source>
-      <description>Rezumat generat automat de IZZ.ro. Gruparea italiană Catanzaro a implementat o platformă inovatoare bazată pe inteligență artificială, dezvoltată alături de Mip Technologies, pentru monitorizarea stării fizice a jucătorilor și optimizarea performanței sportive.</description>
     </item>
 </channel></rss>
