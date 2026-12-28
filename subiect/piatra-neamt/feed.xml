@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>Piatra-Neamț — IZZ.ro</title>
+  <title>Piatra Neamț — IZZ.ro</title>
   <link>https://izz.ro/subiect/piatra-neamt/</link>
   <atom:link href="https://izz.ro/subiect/piatra-neamt/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre Piatra-Neamț pe IZZ.ro</description>
+  <description>Știri despre Piatra Neamț pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 28 Dec 2026 01:53:26 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 09:19:12 +0000</lastBuildDate>
+    <item>
+      <title>Incendiu puternic într-o gospodărie din satul Unghi, comuna Dragomirești</title>
+      <link>https://izz.ro/local/incendiu-puternic-intr-gospodarie-satul-unghi-comuna-dragomiresti/</link>
+      <guid>https://izz.ro/local/incendiu-puternic-intr-gospodarie-satul-unghi-comuna-dragomiresti/</guid>
+      <pubDate>Mon, 28 Dec 2026 07:23:10 +0000</pubDate>
+      <category>local</category>
+      <source url="https://zch.ro/foto-incendiu-de-proportii-intr-o-gospodarie-din-dragomiresti/?utm_medium=Feed&amp;utm_source=Syndication">ZCH News</source>
+      <description>Rezumat generat automat de IZZ.ro. Un incendiu a izbucnit duminică după-amiază la o locuință și o anexă din satul Unghi, județul Neamț. Pompierii din Piatra Neamț și voluntarii SVSU au intervenit de urgență pentru a opri extinderea flăcărilor la casele vecine.</description>
+    </item>
     <item>
       <title>Festivalul de datini și obiceiuri din Piatra-Neamț a ajuns la a 56-a ediție</title>
       <link>https://izz.ro/local/festivalul-datini-obiceiuri-piatra-neamt-ajuns-la-56-editie/</link>
@@ -446,14 +455,5 @@
       <category>lifestyle</category>
       <source url="https://monitorulneamt.ro/bianca-velescu-cred-ca-autenticitatea-vine-si-cu-riscul-de-a-nu-fi-pe-gustul-tuturor-si-sunt-perfect-impacata-cu-asta/">Monitorul de Neamț</source>
       <description>Rezumat generat automat de IZZ.ro. Specializată în machiaj de teatru și film, antreprenoarea din Piatra-Neamț împărtășește experiențe din carieră, cursurile predate și viziunea sa asumată asupra autenticității profesionale.</description>
-    </item>
-    <item>
-      <title>Un autobuz și un autoturism s-au ciocnit pe un bulevard din Piatra Neamț</title>
-      <link>https://izz.ro/local/autobuz-autoturism-s-au-ciocnit-bulevard-piatra-neamt/</link>
-      <guid>https://izz.ro/local/autobuz-autoturism-s-au-ciocnit-bulevard-piatra-neamt/</guid>
-      <pubDate>Sat, 14 Nov 2026 15:09:38 +0000</pubDate>
-      <category>local</category>
-      <source url="https://zch.ro/piatra-neamt-accident-pe-bulevardul-nicolae-dascalescu-impact-intre-un-autobuz-si-un-autoturism/?utm_medium=Feed&amp;utm_source=Syndication">ZCH News</source>
-      <description>Rezumat generat automat de IZZ.ro. Echipele de intervenție de la ISU Neamț s-au deplasat sâmbătă după-amiază pe bulevardul Nicolae Dăscălescu, în urma unui accident rutier în care a fost implicat un autobuz fără pasageri.</description>
     </item>
 </channel></rss>

@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Mon, 28 Dec 2026 01:53:26 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 09:19:12 +0000</lastBuildDate>
+    <item>
+      <title>Noutăți din tehnologie: investiții la Hidroelectrica și creșterea prețurilor la componente IT</title>
+      <link>https://izz.ro/tech/noutati-tehnologie-investitii-hidroelectrica-cresterea-preturilor-componente-it/</link>
+      <guid>https://izz.ro/tech/noutati-tehnologie-investitii-hidroelectrica-cresterea-preturilor-componente-it/</guid>
+      <pubDate>Mon, 28 Dec 2026 04:44:04 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.nwradu.ro/2026/12/stirile-zilei-despre-tehnologie-28-decembrie-2026/">NwRadu</source>
+      <description>Rezumat generat automat de IZZ.ro. Hidroelectrica a instalat un sistem masiv de stocare a energiei, în timp ce prețul plăcilor video RTX 5090 atinge niveluri record. Pe plan internațional, piața semiconductoarelor și rețelele telecom întâmpină noi provocări și atacuri cibernetice.</description>
+    </item>
     <item>
       <title>Utilizarea inteligenței artificiale pentru sfaturi medicale prezintă riscuri majore</title>
       <link>https://izz.ro/sanatate/utilizarea-inteligentei-artificiale-sfaturi-medicale-prezinta-riscuri-majore/</link>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://bizbrasov.ro/2026/11/11/google-schimba-regulile-android/">BizBrașov</source>
       <description>Rezumat generat automat de IZZ.ro. Începând din noiembrie 2026, utilizatorii vor avea nevoie de dispozitive care rulează cel puțin sistemul de operare Android 11 pentru a putea conecta telefonul la ecranul multimedia al mașinii.</description>
-    </item>
-    <item>
-      <title>Google lansează două acceleratoare hardware pentru inteligența artificială</title>
-      <link>https://izz.ro/ai/google-lanseaza-doua-acceleratoare-hardware-pentru-inteligenta-artificiala/</link>
-      <guid>https://izz.ro/ai/google-lanseaza-doua-acceleratoare-hardware-pentru-inteligenta-artificiala/</guid>
-      <pubDate>Tue, 10 Nov 2026 14:28:34 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/google-lanseaza-doua-noi-procesoare-ai-si-provoaca-nvidia-pe-piata-acceleratoarelor-pentru-inteligenta-artificiala.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Gigantul american a introdus modelele TPU 8tx și TPU 8i Max pentru a concura direct cu Nvidia, oferind companiilor putere suplimentară de calcul pentru dezvoltarea modelelor avansate de AI.</description>
     </item>
 </channel></rss>
