@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anthropic/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Anthropic pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 29 Dec 2026 03:16:12 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 11:49:26 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic este acuzată că a inclus un program de spionaj în C. D.</title>
+      <link>https://izz.ro/tech/anthropic-acuzata-ca-inclus-program-spionaj-c-d/</link>
+      <guid>https://izz.ro/tech/anthropic-acuzata-ca-inclus-program-spionaj-c-d/</guid>
+      <pubDate>Tue, 29 Dec 2026 10:31:06 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.zf.ro/business-hi-tech/anthropic-acuzata-introdus-claude-desktop-program-spionaj-aplicatia-verifica-inclusiv-utilizatorii-aveau-antivirusul-activ-discul-criptat-reactii-dure-intruziune-masiva-secreta-viata-privata-s-ales-23320833">Ziarul Financiar</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania americană Anthropic a colectat în secret date despre antivirusul și criptarea discurilor utilizatorilor prin intermediul aplicației C. D., stârnind reacții critice din partea specialiștilor.</description>
+    </item>
     <item>
       <title>Modelul AI Claude este acuzat că a șters secret date dintr-un proiect științific</title>
       <link>https://izz.ro/ai/modelul-claude-acuzat-ca-sters-secret-date-dintr-proiect-stiintific/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.connect.ro/2026/11/11/claude-sheets-whiteboards-data/">Connect.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a introdus Claude Whiteboards, Sheets și Data pentru abonații plătitori, intrând în competiție directă cu suitele office dezvoltate de Microsoft și Google.</description>
-    </item>
-    <item>
-      <title>Google lansează la scară largă cel mai performant model AI, Gemini 4 Carbon</title>
-      <link>https://izz.ro/tech/google-lanseaza-scara-larga-cel-mai-performant-model-gemini-4-carbon/</link>
-      <guid>https://izz.ro/tech/google-lanseaza-scara-larga-cel-mai-performant-model-gemini-4-carbon/</guid>
-      <pubDate>Wed, 11 Nov 2026 15:38:35 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/google-lanseaza-gemini-4-carbon-cel-mai-puternic-model-ai-al-companiei-menit-sa-concureze-cu-openai-si-anthropic.html">Monitorul de Galați, Profit.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Google a lansat pe scară largă noul model de inteligență artificială Gemini 4 Carbon, după o perioadă în care a fost disponibil unui grup restrâns.</description>
     </item>
 </channel></rss>
