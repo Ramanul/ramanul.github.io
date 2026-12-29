@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anthropic/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Anthropic pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 29 Dec 2026 11:49:26 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 19:28:41 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic recunoaște colectarea ascunsă de date de pe calculatoarele utilizatorilor Claude</title>
+      <link>https://izz.ro/ai/anthropic-recunoaste-colectarea-ascunsa-date-calculatoarele-utilizatorilor/</link>
+      <guid>https://izz.ro/ai/anthropic-recunoaste-colectarea-ascunsa-date-calculatoarele-utilizatorilor/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:20 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://spotmedia.ro/stiri/it/anthropic-recunoaste-ca-a-colectat-pe-ascuns-date-despre-calculatoarele-utilizatorilor-claude">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania de inteligență artificială a testat timp de aproape două săptămâni, între 15 și 27 decembrie, un instrument ascuns în aplicația desktop, fără a-i anunța pe utilizatori, promițând acum ștergerea informațiilor colectate.</description>
+    </item>
     <item>
       <title>Anthropic este acuzată că a inclus un program de spionaj în C. D.</title>
       <link>https://izz.ro/tech/anthropic-acuzata-ca-inclus-program-spionaj-c-d/</link>
@@ -446,14 +455,5 @@
       <category>economic</category>
       <source url="https://cursdeguvernare.ro/listarea-anthropic-puternic-suprasubscrisa-persista-temeri-privind-capacitatea-companiei-de-a-genera-veniturile-asteptate.html">Curs de Guvernare</source>
       <description>Rezumat generat automat de IZZ.ro. Procesul de listare a dezvoltatorului chatbotului Claude atrage un interes masiv din partea investitorilor instituționali, depășind cererea înregistrată la SpaceX. Cu toate acestea, participanții la piață își exprimă reținerile privind sustenabilitatea veniturilor în domeniul inteligenței artificiale.</description>
-    </item>
-    <item>
-      <title>Anthropic lansează instrumente de productivitate concurente Microsoft și Google</title>
-      <link>https://izz.ro/ai/anthropic-lanseaza-instrumente-productivitate-concurente-microsoft-google/</link>
-      <guid>https://izz.ro/ai/anthropic-lanseaza-instrumente-productivitate-concurente-microsoft-google/</guid>
-      <pubDate>Wed, 11 Nov 2026 15:48:28 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.connect.ro/2026/11/11/claude-sheets-whiteboards-data/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a introdus Claude Whiteboards, Sheets și Data pentru abonații plătitori, intrând în competiție directă cu suitele office dezvoltate de Microsoft și Google.</description>
     </item>
 </channel></rss>

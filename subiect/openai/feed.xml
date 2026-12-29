@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/openai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre OpenAI pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 29 Dec 2026 11:49:26 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 19:28:41 +0000</lastBuildDate>
+    <item>
+      <title>Muzica de pe discuri de vinil a fost redată prin filmare cu telefonul mobil</title>
+      <link>https://izz.ro/tech/muzica-discuri-vinil-fost-redata-filmare-telefonul-mobil/</link>
+      <guid>https://izz.ro/tech/muzica-discuri-vinil-fost-redata-filmare-telefonul-mobil/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:34:13 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.g4media.ro/muzica-extrasa-din-pixeli-discurile-de-vinil-redate-cu-telefonul-mobil-6-3-astra-poate-citi-canelurile-discurilor.html">G4Media</source>
+      <description>Rezumat generat automat de IZZ.ro. Dezvoltatorul Matt Beton a reușit să extragă semnalul audio de pe un disc de vinil filmând canelurile în mod macro cu un iPhone 17 Pro Max, folosind un cod generat cu modelul OpenAI GPT-6.3 Astra pentru analiza pixelilor.</description>
+    </item>
     <item>
       <title>Sam Altman a investit zeci de milioane într-un buncăr subteran în California</title>
       <link>https://izz.ro/ai/sam-altman-investit-zeci-milioane-intr-buncar-subteran-california/</link>
