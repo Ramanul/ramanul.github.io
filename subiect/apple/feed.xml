@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/apple/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Apple pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 15:28:26 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 18:22:35 +0000</lastBuildDate>
     <item>
       <title>Samsung pregătește modificări majore de design pentru seria de telefoane Galaxy S27</title>
       <link>https://izz.ro/tech/samsung-pregateste-modificari-majore-design-seria-telefoane-galaxy-s27/</link>
@@ -23,6 +23,15 @@
       <category>tech</category>
       <source url="https://www.connect.ro/2027/01/01/iphone-18-design-specificatii-lansare/">Connect.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Versiunea de bază a noii generații de smartphone-uri va fi prezentată în luna martie, la șase luni după apariția variantelor Pro, aducând modificări minore de design față de predecesorul său.</description>
+    </item>
+    <item>
+      <title>Noile modele Apple iPhone 18 și iPhone Air 2, dezvăluite prin schițe tehnice</title>
+      <link>https://izz.ro/tech/noile-modele-apple-iphone-18-iphone-air-2-dezvaluite-schite-tehnice/</link>
+      <guid>https://izz.ro/tech/noile-modele-apple-iphone-18-iphone-air-2-dezvaluite-schite-tehnice/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/imagini-iphone-18-18e-iphone-air-2/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Schițe CAD provenite de la producători de accesorii confirmă designul și dimensiunile viitoarelor telefoane Apple din gama 2027, care vor include modelele iPhone 18, 18e și Air 2.</description>
     </item>
     <item>
       <title>Apple conduce topul mondial al celor mai valoroase companii</title>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://alba24.ro/probleme-la-apple-si-gmail-intreruperi-la-icloud-si-app-store-sesizari-privind-primirea-e-mailurilor-1168249.html">Alba24</source>
       <description>Rezumat generat automat de IZZ.ro. Utilizatorii au semnalat numeroase probleme la accesarea iCloud, App Store și la primirea mesajelor pe Gmail. Apple a recunoscut că o actualizare internă a generat aceste disfuncționalități, echipele tehnice intervenind pentru remedierea situației.</description>
-    </item>
-    <item>
-      <title>Apple a întâmpinat o pană majoră la serviciile iCloud și App Store</title>
-      <link>https://izz.ro/tech/apple-intampinat-pana-majora-serviciile-icloud-app-store/</link>
-      <guid>https://izz.ro/tech/apple-intampinat-pana-majora-serviciile-icloud-app-store/</guid>
-      <pubDate>Tue, 17 Nov 2026 21:03:28 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.digi24.ro/stiri/externe/apple-are-probleme-music-apple-pay-app-store-icloud-si-alte-servicii-afectate-de-o-intrerupere-majora-4040823">Digi24 Extern</source>
-      <description>Rezumat generat automat de IZZ.ro. Mai multe platforme online ale companiei Apple, inclusiv Apple Music, App Store și iCloud, au fost indisponibile. Utilizatorii nu s-au putut autentifica sau activa dispozitivele noi din cauza acestor probleme tehnice.</description>
     </item>
 </channel></rss>

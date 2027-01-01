@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/oradea/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Oradea pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 15:28:26 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 18:22:34 +0000</lastBuildDate>
+    <item>
+      <title>Șapte elevi din Bihor au creat o aplicație pentru monitorizarea autobuzelor</title>
+      <link>https://izz.ro/judetean/sapte-elevi-bihor-creat-aplicatie-monitorizarea-autobuzelor/</link>
+      <guid>https://izz.ro/judetean/sapte-elevi-bihor-creat-aplicatie-monitorizarea-autobuzelor/</guid>
+      <pubDate>Fri, 01 Jan 2027 17:01:00 +0000</pubDate>
+      <category>judetean</category>
+      <source url="https://www.antena3.ro/emisiuni/romania-inteligenta/nu-mai-stau-degeaba-in-statie-o-aplicatie-facuta-de-7-elevi-navetisti-din-oradea-arata-pe-harta-unde-se-afla-autobuzele-in-timp-real-816766.html">Antena 3 CNN</source>
+      <description>Rezumat generat automat de IZZ.ro. Un grup de șapte elevi navetiști din județul Bihor a dezvoltat o aplicație mobilă care afișează poziția în timp real a mijloacelor de transport în comun, eliminând timpii de așteptare din stații.</description>
+    </item>
     <item>
       <title>Curtea de Conturi a depistat abateri financiare la Asociația pentru Promovarea Turismului din Oradea</title>
       <link>https://izz.ro/local/curtea-conturi-depistat-abateri-financiare-asociatia-promovarea-turismului/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://www.presasm.ro/primarul-kereskenyi-gabor-despre-cum-ar-putea-fi-atrase-noi-curse-aeriene-pentru-satmareni/54236">PresaSM</source>
       <description>Rezumat generat automat de IZZ.ro. Edilul Kereskényi Gábor cere o strategie comună între aeroporturile din Satu Mare, Oradea și Baia Mare pentru a spori atractivitatea regiunii și a introduce noi curse aeriene comerciale.</description>
-    </item>
-    <item>
-      <title>Compania orădeană FIORA5 s-a deschis finanțării pe platforma Growceanu</title>
-      <link>https://izz.ro/local/compania-oradeana-fiora5-s-a-deschis-finantarii-platforma-growceanu/</link>
-      <guid>https://izz.ro/local/compania-oradeana-fiora5-s-a-deschis-finantarii-platforma-growceanu/</guid>
-      <pubDate>Fri, 13 Nov 2026 10:04:43 +0000</pubDate>
-      <category>local</category>
-      <source url="https://start-up.ro/fiora5-deschisa-la-finantare-pe-growceanu-investitiile-pornesc-de-la-200-de-euro/">Start-up.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Start-up-ul din Oradea FIORA5, axat pe dezvoltarea unei arhitecturi de procesor RISC-V pentru edge computing și inteligență artificială, atrage investiții începând de la 200 de euro prin intermediul platformei Growceanu.</description>
     </item>
 </channel></rss>
