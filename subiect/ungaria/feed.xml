@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/ungaria/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Ungaria pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 09:45:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 15:28:25 +0000</lastBuildDate>
+    <item>
+      <title>Comemorări în Ungaria în memoria victimei crimei din Zalaszentbalázs</title>
+      <link>https://izz.ro/general/comemorari-ungaria-memoria-victimei-crimei-zalaszentbalazs/</link>
+      <guid>https://izz.ro/general/comemorari-ungaria-memoria-victimei-crimei-zalaszentbalazs/</guid>
+      <pubDate>Fri, 01 Jan 2027 13:57:24 +0000</pubDate>
+      <category>general</category>
+      <source url="https://szekelyhon.ro/aktualis/magyarorszag-szertenmegemlekezeseket-tartanakna-zalaszentbalazsi-gyerekgyilkossag-aldozatanak-emlekere">Székelyhon</source>
+      <description>Rezumat generat automat de IZZ.ro. Cetățenii din Ungaria participă la ceremonii de aprindere a lumânărilor și veghe în memoria copilului ucis în localitatea Zalaszentbalázs, evenimentele fiind programate pe parcursul mai multor zile la nivel național.</description>
+    </item>
     <item>
       <title>Un bărbat a fost arestat în Ungaria după uciderea unei fetițe de nouă ani</title>
       <link>https://izz.ro/extern/barbat-fost-arestat-ungaria-dupa-uciderea-fetite-noua-ani/</link>
@@ -446,14 +455,5 @@
       <category>sport</category>
       <source url="https://cvlpress.ro/06.12.2026/eurohandbal-ungaria-doar-1-punct-in-2-meciuri/">Cuvântul Libertății</source>
       <description>Rezumat generat automat de IZZ.ro. Selecționata Ungariei a obținut un singur punct în primele două meciuri de la Campionatul European de handbal feminin. După înfrângerea cu Muntenegru, unguroaicele au remizat la Oradea cu Slovenia, scor 30-30.</description>
-    </item>
-    <item>
-      <title>Danemarca și Muntenegru s-au calificat în grupele principale ale Campionatului European feminin</title>
-      <link>https://izz.ro/sport/danemarca-muntenegru-s-au-calificat-grupele-principale-ale-campionatului/</link>
-      <guid>https://izz.ro/sport/danemarca-muntenegru-s-au-calificat-grupele-principale-ale-campionatului/</guid>
-      <pubDate>Sat, 05 Dec 2026 22:05:03 +0000</pubDate>
-      <category>sport</category>
-      <source url="https://www.sport.ro/handbal/ungaria-risca-eliminarea-de-la-euro-2026-voyo-muntenegru-s-a-calificat-in-grupele-principale.html">Sport.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Naționalele Danemarcei și Muntenegrului și-au asigurat prezența în faza următoare la EHF EURO după succesele obținute sâmbătă. În schimb, reprezentativa Ungariei se află într-o situație dificilă și riscă părăsirea timpurie a competiției.</description>
     </item>
 </channel></rss>

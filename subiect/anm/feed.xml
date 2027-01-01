@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/anm/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANM pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 09:45:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 15:28:26 +0000</lastBuildDate>
     <item>
       <title>Meteorologii anunță o lună ianuarie mai caldă decât media normală</title>
       <link>https://izz.ro/general/meteorologii-anunta-luna-ianuarie-mai-calda-media-normala/</link>
@@ -23,15 +23,6 @@
       <category>local</category>
       <source url="https://www.observatorulph.ro/eveniment/2809014-temperaturi-de-peste-10-grade-la-ploiesti-cum-va-fi-vremea-in-ianuarie-in-prahova">Observatorul Prahovean</source>
       <description>Rezumat generat automat de IZZ.ro. Conform estimărilor transmise de ANM, județul Prahova va înregistra temperaturi neobișnuit de ridicate în primele săptămâni din 2027, maximele urmând să depășească zece grade Celsius la Ploiești.</description>
-    </item>
-    <item>
-      <title>Meteorologii anunță temperaturi ridicate și precipitații abundente în următoarea lună</title>
-      <link>https://izz.ro/general/meteorologii-anunta-temperaturi-ridicate-precipitatii-abundente-urmatoarea-luna/</link>
-      <guid>https://izz.ro/general/meteorologii-anunta-temperaturi-ridicate-precipitatii-abundente-urmatoarea-luna/</guid>
-      <pubDate>Fri, 01 Jan 2027 07:37:25 +0000</pubDate>
-      <category>general</category>
-      <source url="https://www.g4media.ro/meteo-vreme-mai-calda-decat-in-mod-obisnuit-in-urmatoarele-patru-saptamani-dar-cu-precipitatii-abundente.html">G4Media</source>
-      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie prognozează o vreme mai caldă decât media perioadei în toată România, între 4 ianuarie și 1 februarie 2027, însoțită de cantități însemnate de precipitații, în special la munte.</description>
     </item>
     <item>
       <title>ANM prognozează temperaturi peste medie și ninsori montane până în februarie</title>
@@ -455,5 +446,14 @@
       <category>general</category>
       <source url="https://www.antena3.ro/meteo/o-iarna-cum-nu-am-mai-vazut-de-ani-buni-anm-in-ianuarie-ar-putea-fi-si-mai-frig-sub-20-grade-vine-un-nou-val-de-ger-in-weekend-814371.html">Antena 3 CNN</source>
       <description>Rezumat generat automat de IZZ.ro. O masă de aer rece din nord va aduce temperaturi extrem de scăzute în România la sfârșitul săptămânii. Meteorologii avertizează că episodul de vreme geroasă va continua și în luna ianuarie.</description>
+    </item>
+    <item>
+      <title>Utilajele de salubrizare au intervenit la Târgu Mureș pentru combaterea poleiului în urma codului galben</title>
+      <link>https://izz.ro/local/utilajele-salubrizare-intervenit-targu-mures-combaterea-poleiului-urma-codului/</link>
+      <guid>https://izz.ro/local/utilajele-salubrizare-intervenit-targu-mures-combaterea-poleiului-urma-codului/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:41:36 +0000</pubDate>
+      <category>local</category>
+      <source url="https://www.zi-de-zi.ro/2026/12/08/primaria-targu-mures-interventii-pentru-combaterea-poleiului-contractul-cu-brai-cata-srl-prevede-ca-timpul-maxim-de-interventie-este-30-de-minute-in-situatii-de-urgenta/">Zi de Zi</source>
+      <description>Rezumat generat automat de IZZ.ro. Echipele de intervenție din Târgu Mureș au fost mobilizate pe străzi pentru a împrăștia materiale antiderapante după emiterea unei atenționări meteorologice. Firma de salubrizare are obligația de a acționa în maximum 30 de minute la urgențe.</description>
     </item>
 </channel></rss>

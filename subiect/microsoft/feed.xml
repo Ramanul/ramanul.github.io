@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 09:45:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 15:28:26 +0000</lastBuildDate>
     <item>
       <title>Șeful Microsoft AI prognozează riscuri majore de pierdere a controlului asupra inteligenței artificiale până în 2027</title>
       <link>https://izz.ro/ai/seful-microsoft-prognozeaza-riscuri-majore-pierdere-controlului-asupra/</link>
@@ -158,15 +158,6 @@
       <category>tech</category>
       <source url="https://economedia.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html">Economedia</source>
       <description>Rezumat generat automat de IZZ.ro. Autoritatea pentru Digitalizarea României a anunțat întreruperea accesului la Sistemul Electronic de Achiziții Publice. Decizia a fost luată de Directoratul Național de Securitate Cibernetică după ce compania Microsoft a identificat probleme grave de securitate.</description>
-    </item>
-    <item>
-      <title>România ocupă locul 70 mondial în topul atacurilor cibernetice, conform unui raport Microsoft</title>
-      <link>https://izz.ro/tech/romania-ocupa-locul-70-mondial-topul-atacurilor-cibernetice-conform-raport/</link>
-      <guid>https://izz.ro/tech/romania-ocupa-locul-70-mondial-topul-atacurilor-cibernetice-conform-raport/</guid>
-      <pubDate>Mon, 07 Dec 2026 19:50:20 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://economedia.ro/romania-pe-locul-70-in-lume-in-clasamentul-tarilor-afectate-de-atacuri-cibernetice-microsoft-avertizeaza-ca-ai-a-redus-durata-unui-atac-de-la-zile-la-minute.html">Economedia</source>
-      <description>Rezumat generat automat de IZZ.ro. Raportul Microsoft Digital Defense pe 2026 arată că atacurile informatice care vizau utilizatorii din România sunt tot mai rapide, instrumentele de inteligență artificială reducând durata de desfășurare a acestora de la câteva zile la doar câteva minute.</description>
     </item>
     <item>
       <title>Microsoft elimină din Windows 11 suportul pentru perifericele USB și Bluetooth vechi</title>
@@ -455,5 +446,14 @@
       <category>tech</category>
       <source url="https://zonait.ro/samsung-gallery-sincronizare-google/">ZonaIT, Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Samsung a încheiat colaborarea cu Microsoft privind integrarea serviciului OneDrive pe telefoanele Galaxy. Sincronizarea fotografiilor și videoclipurilor din aplicația Samsung Gallery se va realiza prin intermediul Google Photos. Deși Samsung deține o soluție proprie de stocare în cloud, compania preferă să lase datele utilizatorilor în seama unor furnizori externi. Sincronizarea directă este disponibilă inițial pe terminalele cu One UI 9, urmând să fie extinsă și pe modele anterioare.</description>
+    </item>
+    <item>
+      <title>Microsoft intenționează să închirieze puterea PC-urilor de gaming ale utilizatorilor pentru antrenarea modelelor AI</title>
+      <link>https://izz.ro/ai/microsoft-intentioneaza-sa-inchirieze-puterea-pc-urilor-de-gaming-ale/</link>
+      <guid>https://izz.ro/ai/microsoft-intentioneaza-sa-inchirieze-puterea-pc-urilor-de-gaming-ale/</guid>
+      <pubDate>Tue, 10 Nov 2026 09:25:08 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://zonait.ro/microsoft-antrenare-ai-gaming-pc/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft analizează posibilitatea de a utiliza calculatoarele de jocuri inactive pentru procesarea datelor de inteligență artificială. În schimbul resurselor hardware oferite, utilizatorii ar urmat să primească bani, credite de joc și diverse beneficii virtuale.</description>
     </item>
 </channel></rss>

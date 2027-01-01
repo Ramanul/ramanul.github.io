@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/anthropic/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Anthropic pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 09:45:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 15:28:25 +0000</lastBuildDate>
+    <item>
+      <title>SpaceX și Tesla au folosit în secret tehnologia AI de la Anthropic</title>
+      <link>https://izz.ro/ai/spacex-tesla-folosit-secret-tehnologia-anthropic/</link>
+      <guid>https://izz.ro/ai/spacex-tesla-folosit-secret-tehnologia-anthropic/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:26:56 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.libertatea.ro/stiri/miza-disputei-dintre-elon-musk-si-anthropic-cum-ar-fi-fost-folosit-claude-pentru-dezvoltarea-grok-x3m6y05">Libertatea</source>
+      <description>Rezumat generat automat de IZZ.ro. Companiile lui Elon Musk au pierdut accesul la modelele Claude după ce Anthropic a descoperit că acestea erau utilizate neautorizat pentru antrenarea propriului chatbot Grok, conform unei investigații jurnalistice.</description>
+    </item>
+    <item>
+      <title>Anthropic a trimis accidental titluri ale conversațiilor private cu Claude către firma Sift</title>
+      <link>https://izz.ro/ai/anthropic-trimis-accidental-titluri-ale-conversatiilor-private-claude-catre/</link>
+      <guid>https://izz.ro/ai/anthropic-trimis-accidental-titluri-ale-conversatiilor-private-claude-catre/</guid>
+      <pubDate>Fri, 01 Jan 2027 11:07:54 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.zf.ro/business-hi-tech/anthropic-incepe-anul-corzi-dupa-izbucnit-scandal-compania-trimis-timp-doi-ani-jumatate-titluri-conversatiilor-private-claude-catre-firma-antifrauda-sift-au-afectate-abonamentele-companii-23324013">Ziarul Financiar</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a recunoscut că titlurile discuțiilor private purtate de utilizatori cu asistentul Claude au fost transmise unei firme antifraudă timp de doi ani și jumătate, afectând și conturile destinate companiilor.</description>
+    </item>
     <item>
       <title>Anthropic recunoaște colectarea ascunsă de date de pe calculatoarele utilizatorilor Claude</title>
       <link>https://izz.ro/ai/anthropic-recunoaste-colectarea-ascunsa-date-calculatoarele-utilizatorilor/</link>
@@ -437,23 +455,5 @@
       <category>tech</category>
       <source url="https://www.nwradu.ro/2026/11/stirile-zilei-despre-tehnologie-19-noiembrie-2026/">NwRadu</source>
       <description>Rezumat generat automat de IZZ.ro. Sinteza din tehnologie aduce în prim-plan lansarea oficială a jocului GTA 6, debutul companiei Anthropic pe bursă și intenția Rețele Electrice România de a monitoriza liniile de înaltă tensiune prin satelit.</description>
-    </item>
-    <item>
-      <title>Fostul jurnalist Jack Clark devine multimiliardar prin listarea gigantului AI Anthropic</title>
-      <link>https://izz.ro/tech/fostul-jurnalist-jack-clark-devine-multimiliardar-listarea-gigantului-anthropic/</link>
-      <guid>https://izz.ro/tech/fostul-jurnalist-jack-clark-devine-multimiliardar-listarea-gigantului-anthropic/</guid>
-      <pubDate>Wed, 18 Nov 2026 22:08:00 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.zf.ro/burse-fonduri-mutuale/jurnalist-tehnologie-bloomberg-cale-devina-multimiliardar-jack-clark-38-ani-unul-dintre-cei-sapte-cofondatori-anthropic-gigantul-debuteaza-astazi-wall-street-intr-listare-istorica-evaluare-estimata-23284934">Ziarul Financiar</source>
-      <description>Rezumat generat automat de IZZ.ro. Co fondatorul Anthropic și fost reporter de tehnologie, Jack Clark, deține acțiuni masive evaluate la miliarde de dolari odată cu debutul istoric al companiei de inteligență artificială pe bursa NASDAQ.</description>
-    </item>
-    <item>
-      <title>Oferta publică inițială a companiei Anthropic este suprasubscrisă, dar investitorii se îndoiesc de veniturile viitoare.</title>
-      <link>https://izz.ro/economic/oferta-publica-initiala-companiei-anthropic-suprasubscrisa-dar-investitorii/</link>
-      <guid>https://izz.ro/economic/oferta-publica-initiala-companiei-anthropic-suprasubscrisa-dar-investitorii/</guid>
-      <pubDate>Mon, 16 Nov 2026 09:11:54 +0000</pubDate>
-      <category>economic</category>
-      <source url="https://cursdeguvernare.ro/listarea-anthropic-puternic-suprasubscrisa-persista-temeri-privind-capacitatea-companiei-de-a-genera-veniturile-asteptate.html">Curs de Guvernare</source>
-      <description>Rezumat generat automat de IZZ.ro. Procesul de listare a dezvoltatorului chatbotului Claude atrage un interes masiv din partea investitorilor instituționali, depășind cererea înregistrată la SpaceX. Cu toate acestea, participanții la piață își exprimă reținerile privind sustenabilitatea veniturilor în domeniul inteligenței artificiale.</description>
     </item>
 </channel></rss>

@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/moscova/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Moscova pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 09:45:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 15:28:25 +0000</lastBuildDate>
+    <item>
+      <title>Uniunea Europeană oprește importul de gaz natural lichefiat din Rusia</title>
+      <link>https://izz.ro/extern/uniunea-europeana-opreste-importul-gaz-natural-lichefiat-rusia/</link>
+      <guid>https://izz.ro/extern/uniunea-europeana-opreste-importul-gaz-natural-lichefiat-rusia/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:16:18 +0000</pubDate>
+      <category>extern</category>
+      <source url="https://spotmedia.ro/stiri/economie/europa-renunta-de-astazi-la-gazul-lichefiat-rusesc-riscul-de-a-inlocui-dependenta-de-putin-cu-una-de-trump">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Blocul comunitar interzice începând de astăzi achizițiile de GNL rusesc, riscând însă o nouă dependență majoră de livrările din Statele Unite.</description>
+    </item>
     <item>
       <title>Institutul pentru Studiul Războiului analizează ofensiva din Ucraina</title>
       <link>https://izz.ro/extern/institutul-studiul-razboiului-analizeaza-ofensiva-ucraina/</link>
@@ -446,14 +455,5 @@
       <category>politic</category>
       <source url="https://www.digi24.ro/stiri/externe/reactii-acide-de-la-moscova-dupa-afirmatiile-ministrului-german-de-externe-dmitri-peskov-il-acuza-pe-johann-wadephul-de-analfabetism-4057747">Digi24 Extern</source>
       <description>Rezumat generat automat de IZZ.ro. Purtătorul de cuvânt al Kremlinului, Dmitri Peskov, a catalogat drept analfabetism poziția adoptată de ministrul german de externe Johann Wadephul față de Rusia, escaladând tensiunile diplomatice.</description>
-    </item>
-    <item>
-      <title>Rusia susține că a interceptat peste o mie de drone ucrainene într-o singură noapte</title>
-      <link>https://izz.ro/extern/rusia-anunta-ca-interceptat-peste-mie-drone-ucrainene-intr-singura-noapte/</link>
-      <guid>https://izz.ro/extern/rusia-anunta-ca-interceptat-peste-mie-drone-ucrainene-intr-singura-noapte/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:31:17 +0000</pubDate>
-      <category>extern</category>
-      <source url="https://www.economica.net/rusii-au-interceptat-peste-1-000-de-drone-ucrainene-noaptea-trecuta_1000253.html">Economica, Adevărul</source>
-      <description>Rezumat generat automat de IZZ.ro. Rusia afirmă că a doborât peste o mie de drone ucrainene în cursul unei singure nopți. Conform primarului Moscovei, peste 500 de drone ucrainene s-ar fi îndreptat spre regiunea capitalei ruse. Autoritățile ruse au raportat distrugerea a 1.246 de drone ucrainene în noaptea de vineri spre sâmbătă. Primarul Moscovei a menționat că 105 drone au fost distruse în apropierea capitalei.</description>
     </item>
 </channel></rss>
