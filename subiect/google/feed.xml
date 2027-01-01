@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 18:22:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:01:46 +0000</lastBuildDate>
+    <item>
+      <title>Statul New York impune reguli stricte pentru companiile de inteligență artificială</title>
+      <link>https://izz.ro/ai/statul-new-york-impune-reguli-stricte-companiile-inteligenta-artificiala/</link>
+      <guid>https://izz.ro/ai/statul-new-york-impune-reguli-stricte-companiile-inteligenta-artificiala/</guid>
+      <pubDate>Fri, 01 Jan 2027 18:08:08 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.economica.net/reguli-fara-precedent-pentru-openai-google-si-anthropic-orasul-new-york-ia-masuri-dure_1009810.html">Economica</source>
+      <description>Rezumat generat automat de IZZ.ro. Giganti tehnologici precum OpenAI, Google și Anthropic trebuie să respecte noua lege RAISE privind siguranța AI, având obligații stricte de raportare a incidentelor înregistrate.</description>
+    </item>
     <item>
       <title>Google a blocat un atac informatic asupra a două modele AI de Crăciun</title>
       <link>https://izz.ro/ai/google-blocat-atac-informatic-asupra-doua-modele-craciun/</link>
@@ -41,6 +50,15 @@
       <category>tech</category>
       <source url="https://www.nwradu.ro/2026/12/stirile-zilei-despre-tehnologie-28-decembrie-2026/">NwRadu</source>
       <description>Rezumat generat automat de IZZ.ro. Hidroelectrica a instalat un sistem masiv de stocare a energiei, în timp ce prețul plăcilor video RTX 5090 atinge niveluri record. Pe plan internațional, piața semiconductoarelor și rețelele telecom întâmpină noi provocări și atacuri cibernetice.</description>
+    </item>
+    <item>
+      <title>Utilizarea inteligenței artificiale pentru sfaturi medicale prezintă riscuri majore</title>
+      <link>https://izz.ro/sanatate/utilizarea-inteligentei-artificiale-sfaturi-medicale-prezinta-riscuri-majore/</link>
+      <guid>https://izz.ro/sanatate/utilizarea-inteligentei-artificiale-sfaturi-medicale-prezinta-riscuri-majore/</guid>
+      <pubDate>Sun, 27 Dec 2026 22:03:00 +0000</pubDate>
+      <category>sanatate</category>
+      <source url="https://spotmedia.ro/stiri/it/doctor-ai-ma-simt-rau-cand-ne-ajuta-inteligenta-artificiala-si-cand-ne-poate-pune-viata-in-pericol">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Tot mai mulți oameni apelează la chatboturi pentru diagnostic rapid în situații de Urgență, însă specialiștii avertizează asupra limitelor și pericolelor asociate acestor răspunsuri automate.</description>
     </item>
     <item>
       <title>Preferințele românilor pe Google în materie de divertisment</title>
@@ -421,6 +439,15 @@
       <description>Rezumat generat automat de IZZ.ro. Hackeri vorbitori de limba rusă au utilizat sisteme de inteligență artificială pentru a lansa un atac cibernetic automatizat asupra unor site-uri din Franța, fără nicio intervenție umană pe parcurs.</description>
     </item>
     <item>
+      <title>Construcția centrelor de date pentru inteligență artificială a crescut vânzările de rulote în SUA</title>
+      <link>https://izz.ro/ai/constructia-centrelor-date-inteligenta-artificiala-crescut-vanzarile-rulote-sua/</link>
+      <guid>https://izz.ro/ai/constructia-centrelor-date-inteligenta-artificiala-crescut-vanzarile-rulote-sua/</guid>
+      <pubDate>Sun, 15 Nov 2026 21:38:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.antena3.ro/externe/mapamond/cum-a-salvat-inteligenta-artificiala-industria-rulotelor-mii-de-americani-traiesc-in-case-pe-roti-ca-sa-construiasca-centre-de-date-810800.html">Antena 3 CNN</source>
+      <description>Rezumat generat automat de IZZ.ro. Cererea masivă de centre de date necesare tehnologiei AI a revitalizat piața americană a rulotelor. Mii de muncitori angajați în șantierele companiilor Google și Meta aleg să locuiască temporar în case mobilate pe roți pentru a fi aproape de proiecte.</description>
+    </item>
+    <item>
       <title>Google înlocuiește comanda vocală Hey Google cu expresia Hey Gemini pe noile dispozitive</title>
       <link>https://izz.ro/tech/google-inlocuieste-comanda-vocala-hey-google-expresia-hey-gemini-noile/</link>
       <guid>https://izz.ro/tech/google-inlocuieste-comanda-vocala-hey-google-expresia-hey-gemini-noile/</guid>
@@ -428,32 +455,5 @@
       <category>tech</category>
       <source url="https://zonait.ro/hey-google-hey-gemini/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Compania Google a început eliminarea treptată a frazei de activare vocală Hey Google în favoarea Hey Gemini. Schimbarea a fost introdusă inițial pe ochelarii inteligenți cu sistem Android XR, marcând trecerea către asistentul bazat pe inteligență artificială.</description>
-    </item>
-    <item>
-      <title>Microsoft introduce opțiunea de dezactivare a răspunsurilor AI în motorul Bing</title>
-      <link>https://izz.ro/ai/microsoft-introduce-optiunea-dezactivare-raspunsurilor-motorul-bing/</link>
-      <guid>https://izz.ro/ai/microsoft-introduce-optiunea-dezactivare-raspunsurilor-motorul-bing/</guid>
-      <pubDate>Thu, 12 Nov 2026 15:30:53 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.monitoruldegalati.ro/tehnologie/microsoft-le-permite-utilizatorilor-sa-dezactiveze-raspunsurile-ai-din-bing-google-merge-in-directia-opusa.html">Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Spre deosebire de Google, care integrează forțat funcțiile bazate pe inteligență artificială în căutări, Microsoft a lansat extensii care permit utilizatorilor să dezactiveze rezultatele generate de AI pe Bing.</description>
-    </item>
-    <item>
-      <title>Microsoft lansează extensii pentru dezactivarea AI în Bing</title>
-      <link>https://izz.ro/ai/microsoft-lanseaza-extensii-dezactivarea-bing/</link>
-      <guid>https://izz.ro/ai/microsoft-lanseaza-extensii-dezactivarea-bing/</guid>
-      <pubDate>Thu, 12 Nov 2026 09:22:29 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://zonait.ro/microsoft-extensii-chrome-bing/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft oferă o extensie nouă pentru browserele Chrome și Edge care permite utilizatorilor să elimine definitiv rezultatele generate de inteligența artificială în căutările Bing.</description>
-    </item>
-    <item>
-      <title>Anthropic lansează instrumente de productivitate concurente Microsoft și Google</title>
-      <link>https://izz.ro/ai/anthropic-lanseaza-instrumente-productivitate-concurente-microsoft-google/</link>
-      <guid>https://izz.ro/ai/anthropic-lanseaza-instrumente-productivitate-concurente-microsoft-google/</guid>
-      <pubDate>Wed, 11 Nov 2026 15:48:28 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.connect.ro/2026/11/11/claude-sheets-whiteboards-data/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a introdus Claude Whiteboards, Sheets și Data pentru abonații plătitori, intrând în competiție directă cu suitele office dezvoltate de Microsoft și Google.</description>
     </item>
 </channel></rss>

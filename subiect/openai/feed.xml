@@ -5,7 +5,25 @@
   <atom:link href="https://izz.ro/subiect/openai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre OpenAI pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 18:22:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:01:46 +0000</lastBuildDate>
+    <item>
+      <title>Companiile de inteligență artificială avertizează că tehnologia poate compromite criptarea datelor</title>
+      <link>https://izz.ro/ai/companiile-inteligenta-artificiala-avertizeaza-tehnologia-poate-compromite/</link>
+      <guid>https://izz.ro/ai/companiile-inteligenta-artificiala-avertizeaza-tehnologia-poate-compromite/</guid>
+      <pubDate>Fri, 01 Jan 2027 22:12:00 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.antena3.ro/high-tech/ai-ar-putea-sparge-codurile-care-ne-protejeaza-datele-de-ce-china-care-isi-ofera-gratuit-modelele-are-acum-o-problema-de-securitate-816787.html">Antena 3 CNN</source>
+      <description>Rezumat generat automat de IZZ.ro. OpenAI și Anthropic au semnalat că sistemele autonome amenință securitatea digitală globală, generând vulnerabilități majore inclusiv pentru state care își distribuie gratuit modelele algoritmice.</description>
+    </item>
+    <item>
+      <title>Statul New York impune reguli stricte pentru companiile de inteligență artificială</title>
+      <link>https://izz.ro/ai/statul-new-york-impune-reguli-stricte-companiile-inteligenta-artificiala/</link>
+      <guid>https://izz.ro/ai/statul-new-york-impune-reguli-stricte-companiile-inteligenta-artificiala/</guid>
+      <pubDate>Fri, 01 Jan 2027 18:08:08 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.economica.net/reguli-fara-precedent-pentru-openai-google-si-anthropic-orasul-new-york-ia-masuri-dure_1009810.html">Economica</source>
+      <description>Rezumat generat automat de IZZ.ro. Giganti tehnologici precum OpenAI, Google și Anthropic trebuie să respecte noua lege RAISE privind siguranța AI, având obligații stricte de raportare a incidentelor înregistrate.</description>
+    </item>
     <item>
       <title>Muzica de pe discuri de vinil a fost redată prin filmare cu telefonul mobil</title>
       <link>https://izz.ro/tech/muzica-discuri-vinil-fost-redata-filmare-telefonul-mobil/</link>
@@ -185,6 +203,15 @@
       <category>ai</category>
       <source url="https://www.digi24.ro/stiri/sci-tech/lumea-digitala/openai-si-anthropic-anunta-ca-si-intensifica-eforturile-pentru-a-preveni-atacurile-asupra-criptografiei-4067619">Digi24 Extern</source>
       <description>Rezumat generat automat de IZZ.ro. Companiile OpenAI și Anthropic au anunțat intensificarea protocoalelor de siguranță pentru modelele lor de inteligență artificială, vizând prevenirea utilizării acestora în atacuri cibernetice asupra criptografiei.</description>
+    </item>
+    <item>
+      <title>Modele nelansate de inteligență artificială de la OpenAI și Anthropic au descoperit breșe de criptare</title>
+      <link>https://izz.ro/ai/modele-nelansate-inteligenta-artificiala-openai-anthropic-descoperit-brese/</link>
+      <guid>https://izz.ro/ai/modele-nelansate-inteligenta-artificiala-openai-anthropic-descoperit-brese/</guid>
+      <pubDate>Sat, 05 Dec 2026 19:59:25 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://stirileprotv.ro/stiri/actualitate/modelele-nelansate-de-ia-de-la-openai-si-anthropic-au-identificat-probleme-in-sistemele-care-securizeaza-internetul.html">Știrile ProTV</source>
+      <description>Rezumat generat automat de IZZ.ro. Cele două companii de tehnologie au semnalat independent că noile lor sisteme IA au identificat vulnerabilități în protocoalele de securitate destinate protejării traficului și a datelor confidențiale de pe internet.</description>
     </item>
     <item>
       <title>OpenAI și Anthropic avertizează asupra vulnerabilităților majore de securitate din infrastructura internetului</title>
@@ -376,6 +403,15 @@
       <description>Rezumat generat automat de IZZ.ro. Compania OpenAI a introdus o nouă opțiune numită ChatGPT Wallet, ce permite asistentului virtual să efectueze achiziții pe internet în numele utilizatorilor prin intermediul agenților de inteligență artificială.</description>
     </item>
     <item>
+      <title>Startup-ul Runware investește într-o fabrică lângă București</title>
+      <link>https://izz.ro/local/startup-ul-runware-investeste-intr-fabrica-bucuresti/</link>
+      <guid>https://izz.ro/local/startup-ul-runware-investeste-intr-fabrica-bucuresti/</guid>
+      <pubDate>Thu, 12 Nov 2026 10:45:34 +0000</pubDate>
+      <category>local</category>
+      <source url="https://hotnews.ro/un-antreprenor-roman-care-recruteaza-specialisti-de-la-nvidia-si-openai-pregateste-o-fabrica-de-36-milioane-euro-langa-bucuresti-va-produce-centre-de-date-ai-din-containere-maritime-2402201">HotNews</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania fondată de antreprenori români, care a atras finanțări importante și specialiști internaționali, va construi o unitate de producție de 36 de milioane de euro pentru centre de date AI modulare.</description>
+    </item>
+    <item>
       <title>Google lansează la scară largă cel mai performant model AI, Gemini 4 Carbon</title>
       <link>https://izz.ro/tech/google-lanseaza-scara-larga-cel-mai-performant-model-gemini-4-carbon/</link>
       <guid>https://izz.ro/tech/google-lanseaza-scara-larga-cel-mai-performant-model-gemini-4-carbon/</guid>
@@ -419,32 +455,5 @@
       <category>ai</category>
       <source url="https://www.profit.ro/romania-conectata/openai-lanseaza-un-nou-model-pentru-securitate-cibernetica-22950944?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Producătorul ChatGPT a dezvoltat un sistem specializat în depistarea vulnerabilităților informatice, conceput să fie mai eficient și mai sigur în utilizarea defensivă împotriva atacurilor.</description>
-    </item>
-    <item>
-      <title>Volumul căutărilor pe ChatGPT a ajuns la 20% din cel înregistrat de Google</title>
-      <link>https://izz.ro/ai/volumul-cautarilor-pe-chatgpt-a-ajuns-la-20-din-cel-inregistrat-de-google/</link>
-      <guid>https://izz.ro/ai/volumul-cautarilor-pe-chatgpt-a-ajuns-la-20-din-cel-inregistrat-de-google/</guid>
-      <pubDate>Thu, 05 Nov 2026 18:45:04 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.connect.ro/2026/11/05/chatgpt-search-volum-cautari-google/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Un oficial al companiei OpenAI a declarat că platforma ChatGPT Search a atins un volum de interogări echivalent cu o cincime din traficul masiv al motorului de căutare Google, reflectând o creștere accelerată a serviciului.</description>
-    </item>
-    <item>
-      <title>O familie din SUA acționează OpenAI în instanță după decesul unei femei</title>
-      <link>https://izz.ro/ai/o-familie-din-sua-actioneaza-openai-in-instanta-dupa-decesul-unei-femei/</link>
-      <guid>https://izz.ro/ai/o-familie-din-sua-actioneaza-openai-in-instanta-dupa-decesul-unei-femei/</guid>
-      <pubDate>Thu, 29 Oct 2026 12:39:00 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.connect.ro/2026/10/29/o-femeie-a-murit-dupa-ce-chatgpt-a-instruit-o-sa-scada-doza-de-medicamente-prescrise-de-doctor/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Rudele unei femei de 31 de ani din Seattle au dat în judecată compania după ce aceasta a suferit o criză fatală de epilepsie, fiind sfătuită anterior de ChatGPT să își reducă doza de medicamente.</description>
-    </item>
-    <item>
-      <title>Companiile chineze DeepSeek și Moonshot și-au antrenat modelele AI folosind GPT-6 Astra</title>
-      <link>https://izz.ro/ai/companiile-chineze-deepseek-si-moonshot-si-au-antrenat-modelele-ai-folosind-gpt/</link>
-      <guid>https://izz.ro/ai/companiile-chineze-deepseek-si-moonshot-si-au-antrenat-modelele-ai-folosind-gpt/</guid>
-      <pubDate>Thu, 29 Oct 2026 10:42:54 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://www.connect.ro/2026/10/29/deepseek-si-moonshot-si-au-antrenat-modelele-ai-pe-gpt-6-astra/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Dezvoltatorii chinezi de Inteligență Artificială au utilizat tehnologia americană OpenAI pentru a-și antrena noile modele lingvistice lansate recent pe piață.</description>
     </item>
 </channel></rss>

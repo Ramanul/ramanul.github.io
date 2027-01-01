@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 18:22:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:01:46 +0000</lastBuildDate>
     <item>
       <title>Șeful Microsoft AI prognozează riscuri majore de pierdere a controlului asupra inteligenței artificiale până în 2027</title>
       <link>https://izz.ro/ai/seful-microsoft-prognozeaza-riscuri-majore-pierdere-controlului-asupra/</link>
@@ -14,6 +14,15 @@
       <category>ai</category>
       <source url="https://www.connect.ro/2027/01/01/seful-microsoft-ai-arunca-bomba-pentru-2027-va-fi-umanitatea-versus-inteligenta-artificiala/">Connect.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Mustafa Suleyman a publicat o listă de previziuni îngrijorătoare privind competiția dintre oameni și sistemele autonome avansate, avertizând asupra posibilității unor incidente critice legate de limitarea tehnologiei.</description>
+    </item>
+    <item>
+      <title>Microsoft recomandă reinstalarea sistemului după ce un update a blocat Windows Updates</title>
+      <link>https://izz.ro/tech/microsoft-recomanda-reinstalarea-sistemului-dupa-update-blocat-windows-updates/</link>
+      <guid>https://izz.ro/tech/microsoft-recomanda-reinstalarea-sistemului-dupa-update-blocat-windows-updates/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:14:03 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://zonait.ro/microsoft-reinstalare-windows-11/">ZonaIT</source>
+      <description>Rezumat generat automat de IZZ.ro. O actualizare recentă pentru Windows 11 a dezactivat funcția de update pe anumite calculatoare, iar compania Microsoft nu a găsit o altă soluție tehnică pentru utilizatori decât reinstalarea completă a sistemului de operare.</description>
     </item>
     <item>
       <title>Jocul Solitaire pentru Windows solicită un abonament anual de 19,99 dolari</title>
@@ -133,6 +142,15 @@
       <description>Rezumat generat automat de IZZ.ro. Actualizarea de securitate KB5135566 pentru Windows 11 a afectat profilul Bluetooth Hands-Free, dezactivând apelurile telefonice prin calculator. Compania a lansat deja un patch corector.</description>
     </item>
     <item>
+      <title>Președintele Microsoft avertizează că inteligența artificială poate afecta infrastructura critică în două luni</title>
+      <link>https://izz.ro/ai/presedintele-microsoft-avertizeaza-inteligenta-artificiala-poate-afecta/</link>
+      <guid>https://izz.ro/ai/presedintele-microsoft-avertizeaza-inteligenta-artificiala-poate-afecta/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:32:45 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://spotmedia.ro/stiri/magazin-si-stiinta/inteligenta-artificiala-ar-putea-lovi-infrastructura-critica-in-urmatoarele-doua-luni-traim-pe-timp-imprumutat">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Brad Smith, președintele Microsoft, susține într-un interviu pentru Fortune că rețelele electrice, de apă și distribuția alimentelor riscă un incident cibernetic legat de AI. Acesta cere atenție pentru pericolele imediate, nu scenariile privind dispariția omenirii.</description>
+    </item>
+    <item>
       <title>Autoritatea pentru Energie Atomică din Regatul Unit a restricționat serviciile Microsoft după un atac cibernetic</title>
       <link>https://izz.ro/extern/autoritatea-energie-atomica-regatul-unit-restrictionat-serviciile-microsoft/</link>
       <guid>https://izz.ro/extern/autoritatea-energie-atomica-regatul-unit-restrictionat-serviciile-microsoft/</guid>
@@ -160,6 +178,15 @@
       <description>Rezumat generat automat de IZZ.ro. Autoritatea pentru Digitalizarea României a anunțat întreruperea accesului la Sistemul Electronic de Achiziții Publice. Decizia a fost luată de Directoratul Național de Securitate Cibernetică după ce compania Microsoft a identificat probleme grave de securitate.</description>
     </item>
     <item>
+      <title>România ocupă locul 70 mondial în topul atacurilor cibernetice, conform unui raport Microsoft</title>
+      <link>https://izz.ro/tech/romania-ocupa-locul-70-mondial-topul-atacurilor-cibernetice-conform-raport/</link>
+      <guid>https://izz.ro/tech/romania-ocupa-locul-70-mondial-topul-atacurilor-cibernetice-conform-raport/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:50:20 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://economedia.ro/romania-pe-locul-70-in-lume-in-clasamentul-tarilor-afectate-de-atacuri-cibernetice-microsoft-avertizeaza-ca-ai-a-redus-durata-unui-atac-de-la-zile-la-minute.html">Economedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Raportul Microsoft Digital Defense pe 2026 arată că atacurile informatice care vizau utilizatorii din România sunt tot mai rapide, instrumentele de inteligență artificială reducând durata de desfășurare a acestora de la câteva zile la doar câteva minute.</description>
+    </item>
+    <item>
       <title>Microsoft elimină din Windows 11 suportul pentru perifericele USB și Bluetooth vechi</title>
       <link>https://izz.ro/tech/microsoft-elimina-windows-11-suportul-perifericele-usb-bluetooth-vechi/</link>
       <guid>https://izz.ro/tech/microsoft-elimina-windows-11-suportul-perifericele-usb-bluetooth-vechi/</guid>
@@ -176,6 +203,15 @@
       <category>tech</category>
       <source url="https://zonait.ro/directx-12-1-621/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Noua versiune a API-ului DirectX 12 oferă dezvoltatorilor de jocuri instrumente avansate de randare neuronală. Tehnologiile incluse în Shader Model 6.10 pot crește de până la zece ori viteza motoarelor grafice moderne.</description>
+    </item>
+    <item>
+      <title>Startup-ul Outcome1.AI a obținut o finanțare de un milion de euro</title>
+      <link>https://izz.ro/economic/startup-ul-outcome1-ai-obtinut-finantare-milion-euro/</link>
+      <guid>https://izz.ro/economic/startup-ul-outcome1-ai-obtinut-finantare-milion-euro/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:30:24 +0000</pubDate>
+      <category>economic</category>
+      <source url="https://cursdeguvernare.ro/outcome1-ai-runda-finantare-condusa-de-catalyst.html">Curs de Guvernare</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania românească specializată în inteligență artificială a atrs fonduri printr-o rundă condusă de Catalyst România, atingând o evaluare inițială de nouă milioane de euro.</description>
     </item>
     <item>
       <title>ASUS consideră că 8GB RAM sunt suficienți pentru laptopurile din gama de buget</title>
@@ -419,41 +455,5 @@
       <category>ai</category>
       <source url="https://www.connect.ro/2026/11/11/claude-sheets-whiteboards-data/">Connect.ro</source>
       <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a introdus Claude Whiteboards, Sheets și Data pentru abonații plătitori, intrând în competiție directă cu suitele office dezvoltate de Microsoft și Google.</description>
-    </item>
-    <item>
-      <title>Microsoft înlocuiește interfețele vechi de tip Windows 95 din sistemul Windows 11</title>
-      <link>https://izz.ro/tech/microsoft-inlocuieste-interfetele-vechi-tip-windows-95-sistemul-windows-11/</link>
-      <guid>https://izz.ro/tech/microsoft-inlocuieste-interfetele-vechi-tip-windows-95-sistemul-windows-11/</guid>
-      <pubDate>Wed, 11 Nov 2026 15:33:30 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.connect.ro/2026/11/11/windows-11-modernizare-interfata/">Connect.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Gigantul american lucrează la modernizarea ferestrelor de dialog și a instrumentelor administrative învechite care persistă în Windows 11, conform anunțului făcut de oficialul companiei Marcus Ash.</description>
-    </item>
-    <item>
-      <title>GTA VI va fi disponibil prin Xbox Cloud Gaming din 19 noiembrie</title>
-      <link>https://izz.ro/tech/gta-vi-va-disponibil-xbox-cloud-gaming-19-noiembrie/</link>
-      <guid>https://izz.ro/tech/gta-vi-va-disponibil-xbox-cloud-gaming-19-noiembrie/</guid>
-      <pubDate>Wed, 11 Nov 2026 10:03:39 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://start-up.ro/gta-6-va-putea-fi-jucat-prin-xbox-cloud-gaming-de-pe-19-noiembrie/">Start-up.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Microsoft a confirmat că mult așteptatul joc Grand Theft Auto VI va putea fi accesat în cloud prin platforma Xbox chiar din ziua lansării, fiind compatibil inclusiv cu vechea consolă Xbox One.</description>
-    </item>
-    <item>
-      <title>Samsung înlocuiește integrarea serviciului OneDrive cu Google Photos în aplicația Gallery</title>
-      <link>https://izz.ro/tech/samsung-inlocuieste-integrarea-serviciului-onedrive-google-photos-aplicatia/</link>
-      <guid>https://izz.ro/tech/samsung-inlocuieste-integrarea-serviciului-onedrive-google-photos-aplicatia/</guid>
-      <pubDate>Wed, 11 Nov 2026 07:50:59 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://zonait.ro/samsung-gallery-sincronizare-google/">ZonaIT, Monitorul de Galați</source>
-      <description>Rezumat generat automat de IZZ.ro. Samsung a încheiat colaborarea cu Microsoft privind integrarea serviciului OneDrive pe telefoanele Galaxy. Sincronizarea fotografiilor și videoclipurilor din aplicația Samsung Gallery se va realiza prin intermediul Google Photos. Deși Samsung deține o soluție proprie de stocare în cloud, compania preferă să lase datele utilizatorilor în seama unor furnizori externi. Sincronizarea directă este disponibilă inițial pe terminalele cu One UI 9, urmând să fie extinsă și pe modele anterioare.</description>
-    </item>
-    <item>
-      <title>Microsoft intenționează să închirieze puterea PC-urilor de gaming ale utilizatorilor pentru antrenarea modelelor AI</title>
-      <link>https://izz.ro/ai/microsoft-intentioneaza-sa-inchirieze-puterea-pc-urilor-de-gaming-ale/</link>
-      <guid>https://izz.ro/ai/microsoft-intentioneaza-sa-inchirieze-puterea-pc-urilor-de-gaming-ale/</guid>
-      <pubDate>Tue, 10 Nov 2026 09:25:08 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://zonait.ro/microsoft-antrenare-ai-gaming-pc/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft analizează posibilitatea de a utiliza calculatoarele de jocuri inactive pentru procesarea datelor de inteligență artificială. În schimbul resurselor hardware oferite, utilizatorii ar urmat să primească bani, credite de joc și diverse beneficii virtuale.</description>
     </item>
 </channel></rss>
