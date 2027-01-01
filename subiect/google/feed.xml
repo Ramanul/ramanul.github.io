@@ -5,7 +5,7 @@
   <atom:link href="https://izz.ro/subiect/google/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Google pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 29 Dec 2026 19:28:41 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:45:34 +0000</lastBuildDate>
     <item>
       <title>Google a blocat un atac informatic asupra a două modele AI de Crăciun</title>
       <link>https://izz.ro/ai/google-blocat-atac-informatic-asupra-doua-modele-craciun/</link>
@@ -41,15 +41,6 @@
       <category>tech</category>
       <source url="https://www.nwradu.ro/2026/12/stirile-zilei-despre-tehnologie-28-decembrie-2026/">NwRadu</source>
       <description>Rezumat generat automat de IZZ.ro. Hidroelectrica a instalat un sistem masiv de stocare a energiei, în timp ce prețul plăcilor video RTX 5090 atinge niveluri record. Pe plan internațional, piața semiconductoarelor și rețelele telecom întâmpină noi provocări și atacuri cibernetice.</description>
-    </item>
-    <item>
-      <title>Utilizarea inteligenței artificiale pentru sfaturi medicale prezintă riscuri majore</title>
-      <link>https://izz.ro/sanatate/utilizarea-inteligentei-artificiale-sfaturi-medicale-prezinta-riscuri-majore/</link>
-      <guid>https://izz.ro/sanatate/utilizarea-inteligentei-artificiale-sfaturi-medicale-prezinta-riscuri-majore/</guid>
-      <pubDate>Sun, 27 Dec 2026 22:03:00 +0000</pubDate>
-      <category>sanatate</category>
-      <source url="https://spotmedia.ro/stiri/it/doctor-ai-ma-simt-rau-cand-ne-ajuta-inteligenta-artificiala-si-cand-ne-poate-pune-viata-in-pericol">Spotmedia</source>
-      <description>Rezumat generat automat de IZZ.ro. Tot mai mulți oameni apelează la chatboturi pentru diagnostic rapid în situații de Urgență, însă specialiștii avertizează asupra limitelor și pericolelor asociate acestor răspunsuri automate.</description>
     </item>
     <item>
       <title>Preferințele românilor pe Google în materie de divertisment</title>
@@ -455,5 +446,14 @@
       <category>ai</category>
       <source url="https://zonait.ro/microsoft-extensii-chrome-bing/">ZonaIT</source>
       <description>Rezumat generat automat de IZZ.ro. Compania Microsoft oferă o extensie nouă pentru browserele Chrome și Edge care permite utilizatorilor să elimine definitiv rezultatele generate de inteligența artificială în căutările Bing.</description>
+    </item>
+    <item>
+      <title>Anthropic lansează instrumente de productivitate concurente Microsoft și Google</title>
+      <link>https://izz.ro/ai/anthropic-lanseaza-instrumente-productivitate-concurente-microsoft-google/</link>
+      <guid>https://izz.ro/ai/anthropic-lanseaza-instrumente-productivitate-concurente-microsoft-google/</guid>
+      <pubDate>Wed, 11 Nov 2026 15:48:28 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.connect.ro/2026/11/11/claude-sheets-whiteboards-data/">Connect.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Compania Anthropic a introdus Claude Whiteboards, Sheets și Data pentru abonații plătitori, intrând în competiție directă cu suitele office dezvoltate de Microsoft și Google.</description>
     </item>
 </channel></rss>

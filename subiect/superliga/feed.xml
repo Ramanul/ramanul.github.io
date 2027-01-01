@@ -1,11 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-  <title>SuperLiga — IZZ.ro</title>
+  <title>Superliga — IZZ.ro</title>
   <link>https://izz.ro/subiect/superliga/</link>
   <atom:link href="https://izz.ro/subiect/superliga/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Știri despre SuperLiga pe IZZ.ro</description>
+  <description>Știri despre Superliga pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 29 Dec 2026 19:28:41 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:45:34 +0000</lastBuildDate>
+    <item>
+      <title>Echipa de fotbal Petrolul Ploiești a încheiat anul 2026 pe locul opt în Superliga</title>
+      <link>https://izz.ro/sport/echipa-fotbal-petrolul-ploiesti-incheiat-anul-2026-locul-opt-superliga/</link>
+      <guid>https://izz.ro/sport/echipa-fotbal-petrolul-ploiesti-incheiat-anul-2026-locul-opt-superliga/</guid>
+      <pubDate>Fri, 01 Jan 2027 08:29:19 +0000</pubDate>
+      <category>sport</category>
+      <source url="https://www.observatorulph.ro/sport/2808997-surpriza-de-care-au-avut-parte-fotbalistii-petrolului-inaintea-petrecerii-de-revelion-exclusiv">Observatorul Prahovean</source>
+      <description>Rezumat generat automat de IZZ.ro. Formația Petrolul se află pe poziția a opta în clasamentul primei ligi de fotbal cu 33 de puncte acumulate, vizând calificarea în play-off după meciurile programate în perioada de primăvară a sezonului.</description>
+    </item>
+    <item>
+      <title>FCSB renunță la patru jucători străini pentru a elibera locuri în lot</title>
+      <link>https://izz.ro/sport/fcsb-renunta-patru-jucatori-straini-pentru-elibera-locuri-lot/</link>
+      <guid>https://izz.ro/sport/fcsb-renunta-patru-jucatori-straini-pentru-elibera-locuri-lot/</guid>
+      <pubDate>Fri, 01 Jan 2027 06:55:17 +0000</pubDate>
+      <category>sport</category>
+      <source url="https://spotmedia.ro/stiri/sport/fcsb-ia-o-decizie-radicala-la-inceput-de-an">Spotmedia</source>
+      <description>Rezumat generat automat de IZZ.ro. Conducerea clubului FCSB a decis excluderea a patru fotbalisti străini din planurile pentru Superligă. Măsura a fost luată pentru a face loc noilor transferuri pe lista oficială transmisă la Liga Profesionistă de Fotbal.</description>
+    </item>
     <item>
       <title>Valeriu Iftime anunță că are datorii mari după remiza cu FCSB</title>
       <link>https://izz.ro/sport/valeriu-iftime-anunta-are-datorii-mari-dupa-remiza-fcsb/</link>
@@ -437,23 +455,5 @@
       <category>sport</category>
       <source url="https://zcj.ro/sport/cfr-cluj-comunicat-oficial-dupa-depunctare-care-e-pozitia-oficiala-a-clubului--305538.html">Ziua de Cluj</source>
       <description>Rezumat generat automat de IZZ.ro. Clubul de fotbal din Superligă a reacționat printr-un comunicat de presă transmis miercuri, după ce a fost penalizat cu scăderea de puncte în clasament. Conducerea echipei își exprimă punctul de vedere referitor la decizia luată împotriva sa.</description>
-    </item>
-    <item>
-      <title>Ringier Sportal a publicat regulamentul oficial al concursului cu premii în mingi din SuperLigă</title>
-      <link>https://izz.ro/discounturi/ringier-sportal-publicat-regulamentul-oficial-al-concursului-premii-mingi/</link>
-      <guid>https://izz.ro/discounturi/ringier-sportal-publicat-regulamentul-oficial-al-concursului-premii-mingi/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:13:07 +0000</pubDate>
-      <category>discounturi</category>
-      <source url="https://www.gsp.ro/gspro/fans-united/regulament-concurs-castiga-doua-mingi-oficiale-superliga-1007737.html">GSP</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Ringier Sportal a lansat o campanie promoțională prin care oferă participanților două mingi oficiale din SuperLigă. Regulamentul complet stabilește condițiile legale de participare și modul în care se vor desemna câștigătorii întrecerii.</description>
-    </item>
-    <item>
-      <title>Mihai Stoica laudă performanțele unui antrenor din Superliga românească de fotbal</title>
-      <link>https://izz.ro/sport/mihai-stoica-lauda-performantele-antrenor-superliga-romaneasca-fotbal/</link>
-      <guid>https://izz.ro/sport/mihai-stoica-lauda-performantele-antrenor-superliga-romaneasca-fotbal/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:45:32 +0000</pubDate>
-      <category>sport</category>
-      <source url="https://www.sport.ro/liga-1/mm-stoica-isi-scoate-palaria-pentru-un-antrenor-din-superliga-se-vorbeste-prea-putin-despre-el.html">Sport.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Oficialul clubului FCSB, Mihai Stoica, a atras atenția asupra rezultatelor obținute de un tehnician din Superliga. Acesta consideră că antrenorul respectiv este subapreciat de presă și public, în ciuda evoluțiilor bune ale echipei sale.</description>
     </item>
 </channel></rss>

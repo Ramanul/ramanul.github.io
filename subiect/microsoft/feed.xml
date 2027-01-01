@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/microsoft/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Microsoft pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Tue, 29 Dec 2026 19:28:42 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:45:34 +0000</lastBuildDate>
+    <item>
+      <title>Șeful Microsoft AI prognozează riscuri majore de pierdere a controlului asupra inteligenței artificiale până în 2027</title>
+      <link>https://izz.ro/ai/seful-microsoft-prognozeaza-riscuri-majore-pierdere-controlului-asupra/</link>
+      <guid>https://izz.ro/ai/seful-microsoft-prognozeaza-riscuri-majore-pierdere-controlului-asupra/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:29 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://www.connect.ro/2027/01/01/seful-microsoft-ai-arunca-bomba-pentru-2027-va-fi-umanitatea-versus-inteligenta-artificiala/">Connect.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Mustafa Suleyman a publicat o listă de previziuni îngrijorătoare privind competiția dintre oameni și sistemele autonome avansate, avertizând asupra posibilității unor incidente critice legate de limitarea tehnologiei.</description>
+    </item>
     <item>
       <title>Jocul Solitaire pentru Windows solicită un abonament anual de 19,99 dolari</title>
       <link>https://izz.ro/tech/jocul-solitaire-windows-solicita-abonament-anual-1999-dolari/</link>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://zonait.ro/samsung-gallery-sincronizare-google/">ZonaIT, Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Samsung a încheiat colaborarea cu Microsoft privind integrarea serviciului OneDrive pe telefoanele Galaxy. Sincronizarea fotografiilor și videoclipurilor din aplicația Samsung Gallery se va realiza prin intermediul Google Photos. Deși Samsung deține o soluție proprie de stocare în cloud, compania preferă să lase datele utilizatorilor în seama unor furnizori externi. Sincronizarea directă este disponibilă inițial pe terminalele cu One UI 9, urmând să fie extinsă și pe modele anterioare.</description>
-    </item>
-    <item>
-      <title>Microsoft intenționează să închirieze puterea PC-urilor de gaming ale utilizatorilor pentru antrenarea modelelor AI</title>
-      <link>https://izz.ro/ai/microsoft-intentioneaza-sa-inchirieze-puterea-pc-urilor-de-gaming-ale/</link>
-      <guid>https://izz.ro/ai/microsoft-intentioneaza-sa-inchirieze-puterea-pc-urilor-de-gaming-ale/</guid>
-      <pubDate>Tue, 10 Nov 2026 09:25:08 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://zonait.ro/microsoft-antrenare-ai-gaming-pc/">ZonaIT</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Microsoft analizează posibilitatea de a utiliza calculatoarele de jocuri inactive pentru procesarea datelor de inteligență artificială. În schimbul resurselor hardware oferite, utilizatorii ar urmat să primească bani, credite de joc și diverse beneficii virtuale.</description>
     </item>
 </channel></rss>
