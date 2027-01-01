@@ -5,15 +5,15 @@
   <atom:link href="https://izz.ro/tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Tech pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:03:23 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:48:35 +0000</lastBuildDate>
     <item>
-      <title>Producătorul de anvelope Michelin a suferit un atac cibernetic</title>
-      <link>https://izz.ro/tech/producatorul-anvelope-michelin-suferit-atac-cibernetic/</link>
-      <guid>https://izz.ro/tech/producatorul-anvelope-michelin-suferit-atac-cibernetic/</guid>
-      <pubDate>Fri, 01 Jan 2027 21:10:00 +0000</pubDate>
+      <title>Cercetătorii au inventat prima baterie comestibilă în formă de tăiței</title>
+      <link>https://izz.ro/tech/cercetatorii-inventat-prima-baterie-comestibila-forma-taitei/</link>
+      <guid>https://izz.ro/tech/cercetatorii-inventat-prima-baterie-comestibila-forma-taitei/</guid>
+      <pubDate>Fri, 01 Jan 2027 21:45:39 +0000</pubDate>
       <category>tech</category>
-      <source url="https://www.profit.ro/povesti-cu-profit/auto-transporturi/incident-de-securitate-cibernetica-la-michelin-23110745?utm_source=Rss&amp;utm_medium=Referral&amp;utm_campaign=Cross">Profit.ro</source>
-      <description>Rezumat generat automat de IZZ.ro. Compania Michelin, care are afaceri importante și pe piața din România, a anunțat că o parte din infrastructura sa IT a fost compromisă în urma unui incident de securitate.</description>
+      <source url="https://www.stiripesurse.ro/electricitate-la-meniu-cercetatorii-au-creat-baterii-comestibile-in-forma-de-taitei-care-alimenteaza-dispozitivele-medicale-din-organism_3947853">Știri pe surse</source>
+      <description>Rezumat generat automat de IZZ.ro. O echipă de cercetători a dezvoltat primul prototip de baterie care poate fi înghițită, inovație ce va putea alimenta în siguranță viitoarele dispozitive medicale implantabile.</description>
     </item>
     <item>
       <title>Compania Tesla a testat doi roboți care joacă fotbal autonom</title>
@@ -23,6 +23,15 @@
       <category>tech</category>
       <source url="https://www.prosport.ro/diverse/tesla-uimeste-pe-toata-lumea-elon-musk-a-pus-doi-roboti-sa-joace-fotbal-unu-la-unu-20599110">ProSport</source>
       <description>Rezumat generat automat de IZZ.ro. Inginerii lui Elon Musk au prezentat modelele Optimus Gen 3 concurând într-un meci direct de fotbal, utilizând exclusiv camerele proprii și unitățile de procesare AI integrate.</description>
+    </item>
+    <item>
+      <title>Pro producătorul de anvelope Michelin a fost vizat de un atac cibernetic</title>
+      <link>https://izz.ro/tech/producatorul-anvelope-michelin-fost-vizat-atac-cibernetic/</link>
+      <guid>https://izz.ro/tech/producatorul-anvelope-michelin-fost-vizat-atac-cibernetic/</guid>
+      <pubDate>Fri, 01 Jan 2027 19:39:22 +0000</pubDate>
+      <category>tech</category>
+      <source url="https://www.g4media.ro/michelin-anunta-un-incident-de-securitate-cibernetica-grupul-francez-detine-trei-fabrici-in-romania.html">G4Media, Profit.ro</source>
+      <description>Rezumat generat automat de IZZ.ro. Producătorul de anvelope Michelin a suferit un atac cibernetic. Echipele Michelin au intervenit pentru a izola sistemele afectate și a implementa măsuri de securitate. Compania nu a prezentat detalii privind natura incidentului sau posibila compromitere a unor date.</description>
     </item>
     <item>
       <title>Atac cibernetic asupra datelor clienților lanțului de magazine Animax</title>
@@ -446,14 +455,5 @@
       <category>tech</category>
       <source url="https://piataauto.md/Stiri/2026/12/Inginerii-chinezi-au-rotit-un-pod-feroviar-de-196-metri-si-12500-de-tone-pe-un-singur-pilon-pentru-a-l-amplasa-deasupra-unor-cai-ferate-functionale/">Piata Auto MD</source>
       <description>Rezumat generat automat de IZZ.ro. Specialiștii din China au mutat și poziționat un pod metalic lung de 196 de metri direct deasupra unor linii de cale ferată active, folosind o singură coloană de susținere.</description>
-    </item>
-    <item>
-      <title>Actorii de dublaj din Germania refuză colaborarea cu Netflix din cauza inteligenței artificiale</title>
-      <link>https://izz.ro/tech/actorii-dublaj-germania-refuza-colaborarea-netflix-cauza-inteligentei/</link>
-      <guid>https://izz.ro/tech/actorii-dublaj-germania-refuza-colaborarea-netflix-cauza-inteligentei/</guid>
-      <pubDate>Sun, 27 Dec 2026 22:09:00 +0000</pubDate>
-      <category>tech</category>
-      <source url="https://www.antena3.ro/life/timp-liber/film/actorii-de-dublaj-din-germania-se-revolta-impotriva-netflix-se-tem-ca-vocile-lor-vor-fi-inlocuite-de-inteligenta-artificiala-816260.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. Mai mulți actori de dublaj germani au întrerupt activitatea pentru platforma Netflix, nemulțumiți de introducerea unor clauze contractuale care permit înlocuirea vocilor umane cu tehnologii de inteligență artificială.</description>
     </item>
 </channel></rss>
