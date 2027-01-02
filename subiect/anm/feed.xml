@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/anm/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre ANM pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:46:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:07:20 +0000</lastBuildDate>
+    <item>
+      <title>Schimbare accentuată a vremii în România din cauza furtunii Eric</title>
+      <link>https://izz.ro/general/furtuna-eric-aduce-ninsori-vant-puternic-scaderi-drastice-temperatura/</link>
+      <guid>https://izz.ro/general/furtuna-eric-aduce-ninsori-vant-puternic-scaderi-drastice-temperatura/</guid>
+      <pubDate>Fri, 01 Jan 2027 21:40:16 +0000</pubDate>
+      <category>general</category>
+      <source url="https://www.bzi.ro/furtuna-eric-impinge-ninsorile-si-vantul-puternic-spre-romania-temperaturile-sar-de-la-18-la-8-grade-5669858">BZI Iași, Dobrogea Online</source>
+      <description>Rezumat generat automat de IZZ.ro. Furtuna Eric va aduce în România ninsori, intensificări puternice ale vântului și o răcire accentuată a vremii.</description>
+    </item>
     <item>
       <title>Meteorologii anunță o lună ianuarie mai caldă decât media normală</title>
       <link>https://izz.ro/general/meteorologii-anunta-luna-ianuarie-mai-calda-media-normala/</link>
@@ -176,6 +185,15 @@
       <category>general</category>
       <source url="https://servuspress.ro/informare-meteo-de-ploi-ninsori-la-munte-si-vant-pana-sambata-seara_354297.html">Servuspress</source>
       <description>Rezumat generat automat de IZZ.ro. Meteorologii avertizează că în sudul și sud-estul țării vor fi ploi moderate, iar la munte se vor înregistra ninsori și intensificări ale vântului până sâmbătă seară, fiind așteptate acumulări de apă.</description>
+    </item>
+    <item>
+      <title>Avertizări cod galben de ceață și ghețuș emise de meteorologi</title>
+      <link>https://izz.ro/local/cod-galben-ceata-polei-judetele-suceava-iasi-constanta-tulcea/</link>
+      <guid>https://izz.ro/local/cod-galben-ceata-polei-judetele-suceava-iasi-constanta-tulcea/</guid>
+      <pubDate>Thu, 24 Dec 2026 19:21:40 +0000</pubDate>
+      <category>local</category>
+      <source url="https://hotnews.ro/cod-galben-de-ceata-si-ghetus-in-sute-de-localitati-avertisment-pentru-soferi-2441703">HotNews, G4Media</source>
+      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis avertizări de cod galben de ceață densă valabile în mai multe județe, printre care Suceava și Iași. Șoferii sunt sfătuiți să circule cu atenție din cauza condițiilor meteorologice nefavorabile.</description>
     </item>
     <item>
       <title>ANM a emis o informare de ninsori, viscol și polei de Crăciun</title>
@@ -437,23 +455,5 @@
       <category>general</category>
       <source url="https://focuspress.ro/anm-anunta-precipitatii-mixte-polei-si-intensificari-ale-vantului-in-sudul-si-centrul-teritoriului-pana-luni-seara-634e0beeb/">FocusPress</source>
       <description>Rezumat generat automat de IZZ.ro. Meteorologii au emis o informare valabilă între 12 și 14 decembrie, ora 20:00. În jumătatea nordică a țării vor cădea precipitații mixte care vor forma polei, iar sudul și centrul vor fi afectate de intensificări ale vântului.</description>
-    </item>
-    <item>
-      <title>Val de aer rece și cinci alerte de viscol și ninsori în România</title>
-      <link>https://izz.ro/general/val-aer-rece-cinci-alerte-viscol-ninsori-romania/</link>
-      <guid>https://izz.ro/general/val-aer-rece-cinci-alerte-viscol-ninsori-romania/</guid>
-      <pubDate>Fri, 11 Dec 2026 09:10:00 +0000</pubDate>
-      <category>general</category>
-      <source url="https://www.antena3.ro/meteo/un-nou-val-de-frig-cuprinde-romania-sefa-anm-anunta-unde-vor-fi-ninsori-viscol-si-vijelii-in-weekend-vorbim-de-5-alerte-meteo-814547.html">Antena 3 CNN</source>
-      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie a emis cinci avertizări de vreme rea în toată țara. În weekend sunt așteptate ninsori abundente, temperaturi foarte scăzute și rafale puternice de vânt de până la 120 km/h.</description>
-    </item>
-    <item>
-      <title>ANM a emis cod galben de vreme rea pentru județele Neamț și Suceava până duminică</title>
-      <link>https://izz.ro/local/anm-emis-cod-galben-vreme-rea-judetele-neamt-suceava-pana-duminica/</link>
-      <guid>https://izz.ro/local/anm-emis-cod-galben-vreme-rea-judetele-neamt-suceava-pana-duminica/</guid>
-      <pubDate>Fri, 11 Dec 2026 08:27:09 +0000</pubDate>
-      <category>local</category>
-      <source url="https://zch.ro/vreme-de-iarna-pana-la-finalul-saptamanii-cod-galben-in-neamt-si-suceava/?utm_medium=Feed&amp;utm_source=Syndication">ZCH News</source>
-      <description>Rezumat generat automat de IZZ.ro. Administrația Națională de Meteorologie avertizează că în întreaga țară vor fi precipitații mixte, depuneri de polei și ninsori însoțite de rafale de vânt puternic până pe 13 decembrie, la ora 20:00.</description>
     </item>
 </channel></rss>

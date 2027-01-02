@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/subiect/maramures/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri despre Maramureș pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:46:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:07:20 +0000</lastBuildDate>
+    <item>
+      <title>Vreme neobișnuit de caldă și temperaturi de primăvară în România</title>
+      <link>https://izz.ro/regional/vreme-neobisnuit-calda-temperaturi-primavara-romania/</link>
+      <guid>https://izz.ro/regional/vreme-neobisnuit-calda-temperaturi-primavara-romania/</guid>
+      <pubDate>Sat, 02 Jan 2027 05:52:36 +0000</pubDate>
+      <category>regional</category>
+      <source url="https://stirileprotv.ro/stiri/vremea/vremea-azi-2-ianuarie-temperaturi-peste-normalul-perioadei-orasele-unde-va-fi-cel-mai-cald.html">Știrile ProTV</source>
+      <description>Rezumat generat automat de IZZ.ro. Prima zi a lunii ianuarie aduce temperaturi mult peste media perioadei în toată țara. În timp ce vestul și nord-vestul înregistrează ploi, sudul Munteniei și Dobrogea ating maxime termice de până la 16 grade Celsius.</description>
+    </item>
     <item>
       <title>Crește numărul anunțurilor cu animale pierdute în județul Maramureș</title>
       <link>https://izz.ro/local/creste-numarul-anunturilor-animale-pierdute-judetul-maramures/</link>
@@ -446,14 +455,5 @@
       <category>local</category>
       <source url="https://actualmm.ro/administrare-digitala-in-firmele-din-maramuresc-cum-scapi-de-munca-dubla-dintre-facturare-depozit-si-raportarile-anaf/">actualMM</source>
       <description>Rezumat generat automat de IZZ.ro. Antreprenorii din județul Maramureș, inclusiv din zonele Baia Mare și Șomcuta Mare, pierd timp semnificativ la final de an verificând și introducând aceleași informații în aplicații separate pentru gestiunea depozitului, facturare și raportările către fisc.</description>
-    </item>
-    <item>
-      <title>Un maramureșean a fost trimis în judecată pentru amenințarea unui polițist din Satu Mare</title>
-      <link>https://izz.ro/local/maramuresean-fost-trimis-judecata-amenintarea-politist-satu-mare/</link>
-      <guid>https://izz.ro/local/maramuresean-fost-trimis-judecata-amenintarea-politist-satu-mare/</guid>
-      <pubDate>Wed, 16 Dec 2026 18:40:00 +0000</pubDate>
-      <category>local</category>
-      <source url="https://www.presasm.ro/politist-amenintat-chiar-in-sediul-politiei-in-judetul-satu-mare-te-bat-stiu-unde-locuiesti/54833">PresaSM</source>
-      <description>Rezumat generat automat de IZZ.ro. Un bărbat din Maramureș este judecat pentru ultraj după ce a adresat amenințări cu bătaia unui agent de poliție în interiorul postului comunal din Culciu, județul Satu Mare, susținând totodată că știe unde locuiește acesta.</description>
     </item>
 </channel></rss>

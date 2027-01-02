@@ -5,7 +5,16 @@
   <atom:link href="https://izz.ro/ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Știri din Inteligență artificială pe IZZ.ro</description>
   <language>ro</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:48:33 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:08:37 +0000</lastBuildDate>
+    <item>
+      <title>Băncile din SUA limitează accesul agenților AI la conturile clienților</title>
+      <link>https://izz.ro/ai/bancile-sua-limiteaza-accesul-agentilor-conturile-clientilor/</link>
+      <guid>https://izz.ro/ai/bancile-sua-limiteaza-accesul-agentilor-conturile-clientilor/</guid>
+      <pubDate>Sat, 02 Jan 2027 05:53:53 +0000</pubDate>
+      <category>ai</category>
+      <source url="https://stirileprotv.ro/stiri/financiar/agentii-ia-sunt-o-amenintare-pentru-securitatea-financiara-bancile-americane-le-restrictioneaza-accesul-la-conturi.html">Știrile ProTV</source>
+      <description>Rezumat generat automat de IZZ.ro. Instituțiile financiare americane restricționează accesul la conturi pentru agenții personali bazați pe inteligență artificială. Măsura vine pe fondul riscurilor de securitate financiară generate de automatizarea excesivă a plăților.</description>
+    </item>
     <item>
       <title>Companiile de inteligență artificială avertizează că tehnologia poate compromite criptarea datelor</title>
       <link>https://izz.ro/ai/companiile-inteligenta-artificiala-avertizeaza-tehnologia-poate-compromite/</link>
@@ -446,14 +455,5 @@
       <category>ai</category>
       <source url="https://www.monitoruldegalati.ro/tehnologie/startup-ul-friend-isi-reinventeaza-pandantivul-ai-cu-un-abonament-de-999-de-dolari-pe-luna.html">Monitorul de Galați</source>
       <description>Rezumat generat automat de IZZ.ro. Compania fondată de Avi Schiffmann renunță la conceptul de simplu companion conversațional și lansează un dispozitiv capabil să navigheze pe internet și să facă cumpărături, la un tarif lunar de 999 de dolari.</description>
-    </item>
-    <item>
-      <title>România se află pe ultimul loc din Uniunea Europeană la adoptarea inteligenței artificiale</title>
-      <link>https://izz.ro/ai/romania-afla-ultimul-loc-uniunea-europeana-adoptarea-inteligentei-artificiale/</link>
-      <guid>https://izz.ro/ai/romania-afla-ultimul-loc-uniunea-europeana-adoptarea-inteligentei-artificiale/</guid>
-      <pubDate>Wed, 23 Dec 2026 14:18:10 +0000</pubDate>
-      <category>ai</category>
-      <source url="https://cursdeguvernare.ro/business-2027-elisabeta-moraru-google-de-la-explorarea-ai-la-integrarea-companiilor.html">Curs de Guvernare</source>
-      <description>Rezumat generat automat de IZZ.ro. Datele oficiale arată că doar 12% dintre firmele autohtone folosesc tehnologii AI. Reprezentanții Google estimează că anul 2027 va marca tranziția companiilor locale de la testarea acestor instrumente la integrarea lor operațională.</description>
     </item>
 </channel></rss>
